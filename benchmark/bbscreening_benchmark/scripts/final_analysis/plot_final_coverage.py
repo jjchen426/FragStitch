@@ -3,6 +3,7 @@
 import argparse
 import csv
 import json
+import os
 from pathlib import Path
 import sys
 
@@ -292,12 +293,33 @@ def draw(mean, sd, lengths, metadata, destination, work_dir, stem):
     write_csv(destination / f"{stem}.csv", figure_rows(mean, sd, lengths))
 
 
+def _guard_final_publish(destination: Path, allow_final_publish: bool) -> None:
+    repo_root = Path(__file__).resolve().parents[4]
+    final_root = (repo_root / "final").resolve()
+    resolved = destination.expanduser().resolve()
+    if (resolved == final_root or resolved.is_relative_to(final_root)) and not (
+        allow_final_publish or os.environ.get("FRAGSTITCH_ALLOW_FINAL_PUBLISH") == "1"
+    ):
+        raise PermissionError(
+            f"Refusing to publish inside repo final/ ({resolved}) without explicit "
+            "--allow-final-publish or FRAGSTITCH_ALLOW_FINAL_PUBLISH=1"
+        )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--work-dir", type=Path, required=True)
+    parser.add_argument("--output-dir", type=Path, default=None, help="Override figure output dir (defaults to <input>/figures)")
     parser.add_argument("--baseline", type=Path)
+    parser.add_argument("--allow-final-publish", action="store_true", help="Explicitly authorize writing inside repo final/")
     args = parser.parse_args()
+    destination = (
+        args.output_dir.expanduser().resolve()
+        if args.output_dir is not None
+        else (args.input.expanduser().resolve() / "figures")
+    )
+    _guard_final_publish(destination, args.allow_final_publish)
     models = sorted({load_bundle(p)["metadata"]["model"] for p in args.input.glob("*/complete_rmsd.npz")})
     if not models:
         parser.error("No compact NPZ model directories found")
@@ -306,7 +328,6 @@ def main():
         mean, sd, rows, metadata = analyze_model(args.input, model, args.baseline)
         write_csv(args.work_dir / f"{model}_resamples.csv", rows)
         (args.work_dir / f"{model}_metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
-        destination = args.input / "figures"
         destination.mkdir(parents=True, exist_ok=True)
         draw(mean, sd, (1,), metadata, destination, args.work_dir, "backbone_coverage")
         draw(mean, sd, tuple(metadata["lengths"][1:]), metadata, destination, args.work_dir, "window_coverage")

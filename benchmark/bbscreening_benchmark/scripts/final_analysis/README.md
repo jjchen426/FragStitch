@@ -154,7 +154,7 @@ python -B final_analysis/plot_combined_seed_coverage.py \
 
 [plot_rfd4_crop_comparison.py](plot_rfd4_crop_comparison.py)重新读取两组原始结构，以同一组裁剪后保留的受体N/CA/C/O对齐，再计算天然肽逐残基四原子RMSD；多肽不单独拟合。热点限定为共同≤5 Å且SASA>0的位点，每热点保留全部100个生成槽位，跨热点及样本对界面位置取并集。界面分母由天然肽与完整参考受体重原子距离<5 Å定义。
 
-当前27个裁剪靶点中，18例有完整全长对照，为第10.6节17例加6b27；每条件328个热点、32,800个有效骨架，共164个界面位置。1w80和5crw没有全长输出表；4dg3、5e33、5v3r、6g5g没有共同热点的全长输出；4pge、5huw、5njc全长预算未完成，九例均不进入配对均值。[队列清单](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/crop_comparison/rfd4_crop_comparison_cohort.csv)保存全部27例及完整性计数。
+当前27个裁剪靶点中，18例有完整全长对照，为第10.6节17例加6b27；每条件328个热点、32,800个有效骨架，共164个界面位置。1w80和5crw没有全长输出表；4dg3、5e33、5v3r、6g5g没有共同热点的全长输出；4pge、5huw、5njc全长预算未完成，九例均不进入配对均值。[队列清单](../../../../runs/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/crop_comparison/rfd4_crop_comparison_cohort.csv)保存全部27例及完整性计数。
 
 | RMSD cutoff (Å) | Full-length (%) | Cropped (%) | Difference (pp) | Improved / Equal / Decreased |
 | --- | ---: | ---: | ---: | --- |
@@ -165,13 +165,13 @@ python -B final_analysis/plot_combined_seed_coverage.py \
 
 四个阈值下复合物等权均值变化均小于1个百分点。2.5 Å时唯一降低的3h1z由14/14变为13/14，天然肽L:H15的最佳RMSD由1.3421 Å变为2.8050 Å。上述数字为已有运行池的描述性比较；两组权重、seed42、recycle策略和每热点预算相同，16/18例的实际批量不同，原热点迭代范围也有历史差异。
 
-[散点柱状图PDF](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/crop_comparison/rfd4_crop_comparison.pdf)以每个靶点为一个点，用线连接同一靶点两种条件；柱为18个靶点的等权均值，误差线为靶点间SEM。图内保留坐标、标题与图例；1 Å下有低于50%的点，纵轴从0开始完整展示。PNG、SVG、[逐靶点数据](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/crop_comparison/rfd4_crop_comparison.csv)、汇总和逐残基最佳误差位于同一figures目录。使用既有chembio环境运行上述脚本即可复现，采用4个CPU进程，不启动模型。
+[散点柱状图PDF](../../../../runs/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/crop_comparison/rfd4_crop_comparison.pdf)以每个靶点为一个点，用线连接同一靶点两种条件；柱为18个靶点的等权均值，误差线为靶点间SEM。图内保留坐标、标题与图例；1 Å下有低于50%的点，纵轴从0开始完整展示。PNG、SVG、[逐靶点数据](../../../../runs/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/crop_comparison/rfd4_crop_comparison.csv)、汇总和逐残基最佳误差位于同一figures目录。使用既有chembio环境运行上述脚本即可复现，采用4个CPU进程，不启动模型。
 
 两组共65,600份有效结构通过序列、5肽长度、共同受体原子及有限坐标检查；裁剪组72项覆盖计数与原分析完全一致。源代码检查无失败，PDF最小文字10 pt，碰撞检查0失败、0警告；人工预览确认配对连线、误差线与图例可读。PNG为300 dpi预览，PDF/SVG保留矢量及可编辑文字。
 
 ### Historical resampling curves
 
-2026-11-18 17:38更新BoltzGen：使用seed42复测后的全部67例、1,329个热点及605个天然肽界面位置，132,900个输出中132,538个有效、362个不可评价；不可评价样本保留预算并计零覆盖。采样点为10、20、30、50、75、100，每个热点进行5次无放回随机重采样，分析seed为42–46，全部采样量使用同一队列。两张图分别为[逐残基覆盖曲线](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/sampling_coverage/boltzgen_sampling_coverage.pdf)和[2 Å下连续2–5残基覆盖曲线](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/sampling_coverage/boltzgen_sampling_continuous_coverage_2A.pdf)，沿用均值±样本标准差阴影和50%/40%的纵轴起点，无小字注释。当前两模型曲线均为同一67例队列。
+2026-11-18 17:38更新BoltzGen：使用seed42复测后的全部67例、1,329个热点及605个天然肽界面位置，132,900个输出中132,538个有效、362个不可评价；不可评价样本保留预算并计零覆盖。采样点为10、20、30、50、75、100，每个热点进行5次无放回随机重采样，分析seed为42–46，全部采样量使用同一队列。两张图分别为[逐残基覆盖曲线](../../../../runs/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/sampling_coverage/boltzgen_sampling_coverage.pdf)和[2 Å下连续2–5残基覆盖曲线](../../../../runs/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/results/sampling_coverage/boltzgen_sampling_continuous_coverage_2A.pdf)，沿用均值±样本标准差阴影和50%/40%的纵轴起点，无小字注释。当前两模型曲线均为同一67例队列。
 
 BoltzGen每热点100个样本时，逐残基宏平均覆盖在RMSD<2.5、2、1.5、1 Å下分别为85.2769%、80.3451%、72.0506%、62.0415%；2 Å下连续2、3、4、5残基分别为74.6672%、70.9028%、65.3634%、60.8702%。已核对48个均值/标准差汇总行及240个重采样行，100样本处标准差均为0，覆盖计数与当前逐例分析一致。PDF最小文字9 pt；连续片段图碰撞检查通过，逐残基图3处填充边界提示经实际预览确认来自曲线阴影包围盒，图例与实际阴影分离。PNG、SVG、PDF、汇总CSV及`_resamples.csv`均已更新；本次仅使用既有输出重绘，未调整RFD任务。
 

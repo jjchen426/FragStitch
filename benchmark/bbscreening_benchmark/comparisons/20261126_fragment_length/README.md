@@ -14,8 +14,8 @@
 - 启动脚本：[run.sh](run.sh)
 - 分析实现：[analyze.py](analyze.py)
 - 单元测试：[test_analyze.py](test_analyze.py)
-- 完整运行目录与结果：[runs/.../20261126_fragment_length](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length)
-- 运行配置与状态：[settings.yaml](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length/settings.yaml)、[run.yaml](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length/run.yaml)
+- 完整运行目录与结果：[runs/.../20261126_fragment_length](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length)
+- 运行配置与状态：[settings.yaml](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length/settings.yaml)、[run.yaml](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length/run.yaml)
 
 ```bash
 bash run.sh
@@ -38,7 +38,7 @@ bash run.sh
 | Linear (n=67) | 7 | 87.71 | 80.67 | 85.71 | 91.48 | 84.96 | 89.41 | 66.40 |
 | Linear (n=67) | 8 | 90.01 | 80.35 | 86.79 | 93.03 | 84.15 | 91.20 | 67.27 |
 
-注：`Fixed-interior 5mer` 对 5mer 取 `[0:5]`、7mer 取唯一正中 `[1:6]`、6mer 取 `[0:5]` 与 `[1:6]` 固定单偏移均值、8mer 取内核 `[1:6]` 与 `[2:7]` 固定单偏移均值，彻底剥离窗口数量与偏移混合多样性。完整明细见 [deconfound_5mer_summary.csv](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length/results/deconfound_5mer_summary.csv) 与 [deconfound_3mer_summary.csv](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length/results/deconfound_3mer_summary.csv)。
+注：`Fixed-interior 5mer` 对 5mer 取 `[0:5]`、7mer 取唯一正中 `[1:6]`、6mer 取 `[0:5]` 与 `[1:6]` 固定单偏移均值、8mer 取内核 `[1:6]` 与 `[2:7]` 固定单偏移均值，彻底剥离窗口数量与偏移混合多样性。完整明细见 [deconfound_5mer_summary.csv](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length/results/deconfound_5mer_summary.csv) 与 [deconfound_3mer_summary.csv](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length/results/deconfound_3mer_summary.csv)。
 
 ### 2. 受体碰撞准入、接触密度与末端悬空（3–8mer）
 
@@ -57,7 +57,7 @@ bash run.sh
 | Linear | 7 | 96.62 | 91.62 | 88.52 | 94.26 | 1.39 | 26.20 | 62.37 |
 | Linear | 8 | 96.18 | 90.81 | 87.33 | 94.47 | 1.30 | 33.95 | 55.10 |
 
-完整表见 [admission_and_contact_summary.csv](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length/results/admission_and_contact_summary.csv)、[position_profile_summary.csv](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length/results/position_profile_summary.csv) 及 [equal_residue_budget_summary.csv](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length/results/equal_residue_budget_summary.csv)。
+完整表见 [admission_and_contact_summary.csv](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length/results/admission_and_contact_summary.csv)、[position_profile_summary.csv](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length/results/position_profile_summary.csv) 及 [equal_residue_budget_summary.csv](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length/results/equal_residue_budget_summary.csv)。
 
 ### 3. 二级结构分层（pooled 界面覆盖，geom_only）
 
@@ -65,4 +65,4 @@ bash run.sh
 - **$\beta$-Strand 在 5mer 即基本饱和**：线性队列（n=95 界面残基）L1 <1.5 Å 在 5/6/7/8mer 为 95.8% / 95.8% / 95.8% / 96.8%，盲切内核 5mer L5 覆盖维持在 93.7–94.7%。
 - **Turn/Coil 呈温和增长并在 6–7mer 趋平**：单段内核质量在 6mer 完成主要抬升，更长片段的额外收益主要来自锚点周围更广的覆盖半径。
 
-完整表与图件见 [ss_stratified_summary.csv](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length/results/ss_stratified_summary.csv) 与 [results/figures](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length/results/figures)。
+完整表与图件见 [ss_stratified_summary.csv](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length/results/ss_stratified_summary.csv) 与 [results/figures](../../../../runs/bbscreening_benchmark/comparisons/20261126_fragment_length/results/figures)。

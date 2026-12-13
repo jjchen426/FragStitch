@@ -31,10 +31,18 @@ ROOT = HERE.parents[3]
 sys.path.insert(0, str(ROOT / 'screening_model/esmfold2-fast'))
 sys.path.insert(0, str(ROOT / 'doc/project/AFscreening/reports/data/20260923_pepset_representative_selection'))
 from benchmark_common import read_csv, timestamp
-from common import (BACKBONE_ATOMS, SIDECHAIN_ATOMS,
-                    heavy_atom_coordinates, native_interface_positions,
-                    read_native_complex, sequence)
-from check_structures import chain_qc, CN_LIMIT, SINGLE_MIN
+try:
+    from common import (BACKBONE_ATOMS, SIDECHAIN_ATOMS,
+                        heavy_atom_coordinates, native_interface_positions,
+                        read_native_complex, sequence)
+    from check_structures import chain_qc, CN_LIMIT, SINGLE_MIN
+except ModuleNotFoundError as exc:
+    raise ModuleNotFoundError(
+        "select_dataset.py is a frozen historical 2026-11-16 dataset-selection script "
+        "(outputs archived in runs/bbscreening_benchmark/shared/20261116_linear_dataset/) "
+        "whose upstream PepSet helpers live in AFscreening@84a4879 "
+        "(screening_model/esmfold2-fast and dataset/pepset/clean)."
+    ) from exc
 
 
 def write_csv(path, rows):

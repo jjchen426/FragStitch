@@ -47,4 +47,4 @@
 - [20261126_linear_9mer_bb_ca_tsr_k16](20261126_linear_9mer_bb_ca_tsr_k16/README.md)
 - [20261126_linear_10mer_bb_ca_tsr_k16](20261126_linear_10mer_bb_ca_tsr_k16/README.md)
 
-2026-11-23暂停的侧链约束条件保留[共享输入和来源记录](../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/)。原记录见[环肽k1历史说明](20261123_cyclic_5mer_bb_ca_tsr_k1/merlin/original_definition/README.md)。
+2026-11-23暂停的侧链约束条件保留[共享输入和来源记录](../../../runs/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/)。原记录见[环肽k1历史说明](20261123_cyclic_5mer_bb_ca_tsr_k1/merlin/original_definition/README.md)。

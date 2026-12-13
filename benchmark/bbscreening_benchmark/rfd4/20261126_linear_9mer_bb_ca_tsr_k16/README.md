@@ -15,7 +15,7 @@
 
 Merlin 原任务于 2026-11-27T03:22:49+08:00 完成；全部 107 个 HDFS 归档已按顺序恢复，输入、热点、每热点 0–99 样本槽位及结构路径检查通过。共 67 个靶点、1329 个热点、132900 个样本。`restoration.json` 与实例配置保存在本目录 `merlin/22cb9dc83a17295e/`；完整历史代码与逐任务 `run_records` 快照保留于 Git 提交 `0c31f358e`。
 
-本次 final 已按完整受体 `0.70` VDW 碰撞口径（2026-12-08）刷新导出，权威通过/不合格计数以 [filter_summary.csv](../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261126_linear_9mer_bb_ca_tsr_k16_filtered/filter_summary.csv) 为准（不合格样本保留原预算分母并贡献零覆盖；`0.70` 前旧口径归档于 `legacy_pre070/`）。raw 与 filtered 的 PNG/PDF 已通过字体和碰撞检查。
+本次 final 已按完整受体 `0.70` VDW 碰撞口径（2026-12-08）刷新导出，权威通过/不合格计数以 [filter_summary.csv](../../../../final/bbscreening_benchmark/rfd4/20261126_linear_9mer_bb_ca_tsr_k16_filtered/filter_summary.csv) 为准（不合格样本保留原预算分母并贡献零覆盖；`0.70` 前旧口径归档于 `legacy_pre070/`）。raw 与 filtered 的 PNG/PDF 已通过字体和碰撞检查。
 
 运行入口 run.sh 仍执行至 analysis。需要手动重建本次 final 时：
 

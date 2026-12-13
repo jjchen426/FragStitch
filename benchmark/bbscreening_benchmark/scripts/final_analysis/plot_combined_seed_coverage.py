@@ -30,7 +30,7 @@ def _guard_final_publish(destination, allow_final_publish):
         )
 
 
-def main(reference=None, config_path=None, *, output_dir=None, allow_final_publish=False):
+def main(reference=None, config_path=None, *, output_dir=None, work_dir=None, allow_final_publish=False):
     config = None
     if config_path is not None:
         config_path = Path(config_path).resolve()
@@ -54,6 +54,10 @@ def main(reference=None, config_path=None, *, output_dir=None, allow_final_publi
                 for seed in (42, 142)]
     if output_dir is not None:
         FINAL = Path(output_dir).expanduser().resolve()
+        if work_dir is None:
+            WORK = FINAL / "_work"
+    if work_dir is not None:
+        WORK = Path(work_dir).expanduser().resolve()
     _guard_final_publish(FINAL, allow_final_publish)
     pools = [complete_paths(arm) for arm in arms]
     if not pools[0] or set(pools[0]) != set(pools[1]):
@@ -167,6 +171,7 @@ if __name__ == "__main__":
     parser.add_argument("--reference", choices=("linear", "cyclic"))
     parser.add_argument("--config", type=Path)
     parser.add_argument("--output-dir", type=Path, default=None, help="Override output_dir (defaults to config.yaml)")
+    parser.add_argument("--work-dir", type=Path, default=None, help="Override work_dir (defaults to <output-dir>/_work when --output-dir is set)")
     parser.add_argument("--allow-final-publish", action="store_true", help="Explicitly authorize writing inside repo final/")
     args = parser.parse_args()
-    main(args.reference, args.config, output_dir=args.output_dir, allow_final_publish=args.allow_final_publish)
+    main(args.reference, args.config, output_dir=args.output_dir, work_dir=args.work_dir, allow_final_publish=args.allow_final_publish)

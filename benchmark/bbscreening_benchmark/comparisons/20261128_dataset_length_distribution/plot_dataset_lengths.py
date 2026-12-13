@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 import csv
+import os
 from pathlib import Path
 
 import matplotlib
@@ -135,18 +136,33 @@ def draw(lengths: list[int], linear: Counter[int], cyclic: Counter[int], out_dir
     plt.close(fig)
 
 
+def _guard_final_publish(destination: Path, allow_final_publish: bool) -> None:
+    final_root = (REPO_ROOT / "final").resolve()
+    resolved = destination.expanduser().resolve()
+    if (resolved == final_root or resolved.is_relative_to(final_root)) and not (
+        allow_final_publish or os.environ.get("FRAGSTITCH_ALLOW_FINAL_PUBLISH") == "1"
+    ):
+        raise PermissionError(
+            f"Refusing to publish inside repo final/ ({resolved}) without explicit "
+            "--allow-final-publish or FRAGSTITCH_ALLOW_FINAL_PUBLISH=1"
+        )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--linear-csv", type=Path, default=DEFAULT_LINEAR_CSV)
     parser.add_argument("--cyclic-csv", type=Path, default=DEFAULT_CYCLIC_CSV)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUT_DIR)
+    parser.add_argument("--allow-final-publish", action="store_true", help="Explicitly authorize writing inside repo final/")
     args = parser.parse_args()
+
+    out_dir = args.output_dir.expanduser().resolve()
+    _guard_final_publish(out_dir, args.allow_final_publish)
 
     linear = read_lengths(args.linear_csv)
     cyclic = read_lengths(args.cyclic_csv)
     lengths = list(range(min(*linear, *cyclic), max(*linear, *cyclic) + 1))
 
-    out_dir = args.output_dir.resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
     write_counts_csv(out_dir / "dataset_native_peptide_length.csv", lengths, linear, cyclic)
     draw(lengths, linear, cyclic, out_dir)

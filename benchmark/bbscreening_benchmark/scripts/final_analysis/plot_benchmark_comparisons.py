@@ -162,7 +162,7 @@ def _guard_final_publish(destination, allow_final_publish):
         )
 
 
-def main(config_path, *, output_dir=None, allow_final_publish=False):
+def main(config_path, *, output_dir=None, work_dir=None, allow_final_publish=False):
     config_path = Path(config_path).resolve()
     config = yaml.safe_load(config_path.read_text())
     group = config["group"]
@@ -174,7 +174,12 @@ def main(config_path, *, output_dir=None, allow_final_publish=False):
         else (config_path.parent / config["output_dir"]).resolve()
     )
     _guard_final_publish(destination, allow_final_publish)
-    work = (config_path.parent / config["work_dir"]).resolve()
+    if work_dir is not None:
+        work = Path(work_dir).expanduser().resolve()
+    elif output_dir is not None:
+        work = destination / "_work"
+    else:
+        work = (config_path.parent / config["work_dir"]).resolve()
     summary = {}
     for dataset, records in config["datasets"].items():
         arms = [{**arm, "input": (config_path.parent / arm["input"]).resolve()} for arm in records]
@@ -201,6 +206,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, default=None, help="Override output_dir (defaults to config.yaml)")
+    parser.add_argument("--work-dir", type=Path, default=None, help="Override work_dir (defaults to <output-dir>/_work when --output-dir is set)")
     parser.add_argument("--allow-final-publish", action="store_true", help="Explicitly authorize writing inside repo final/")
     args = parser.parse_args()
-    main(args.config, output_dir=args.output_dir, allow_final_publish=args.allow_final_publish)
+    main(args.config, output_dir=args.output_dir, work_dir=args.work_dir, allow_final_publish=args.allow_final_publish)

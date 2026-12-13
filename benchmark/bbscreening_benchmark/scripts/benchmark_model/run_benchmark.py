@@ -261,7 +261,11 @@ def run(config_path, *, prepare_only=False, output_dir=None):
             config["final_dir"] = str(new_root / Path(config["final_dir"]).resolve().relative_to(old_root))
         if Path(config["inputs_dir"]).resolve().is_relative_to(old_root):
             config["inputs_dir"] = str(new_root / Path(config["inputs_dir"]).resolve().relative_to(old_root))
-    root = Path(config["output_dir"])
+    root = Path(config["output_dir"]).expanduser().resolve()
+    if len(HERE.parents) > 3 and (HERE.parents[3] / ".git").exists():
+        repo_final = (HERE.parents[3] / "final").resolve()
+        if root == repo_final or root.is_relative_to(repo_final):
+            raise PermissionError(f"Refusing to create benchmark run directory inside repo final/: {root}")
     scripts = HERE
     work = root / "_work"
     work.mkdir(parents=True, exist_ok=True)

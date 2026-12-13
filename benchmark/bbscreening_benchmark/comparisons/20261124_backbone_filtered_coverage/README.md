@@ -7,8 +7,8 @@
 人工定义为`config.yaml`；`run.sh`调用公共目录中对应的专用实现，依次完成该研究声明的流程与可读结果导出。
 
 - [原始方法与结果说明](merlin/original_definition/README.md)
-- [完整运行与分析证据](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_backbone_filtered_coverage)
-- [已有分析（RUNS）](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_backbone_filtered_coverage/results)
+- [完整运行与分析证据](../../../../runs/bbscreening_benchmark/comparisons/20261124_backbone_filtered_coverage)
+- [已有分析（RUNS）](../../../../runs/bbscreening_benchmark/comparisons/20261124_backbone_filtered_coverage/results)
 
 ```bash
 bash run.sh

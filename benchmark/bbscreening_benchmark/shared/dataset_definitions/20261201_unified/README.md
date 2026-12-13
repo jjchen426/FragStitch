@@ -69,6 +69,6 @@
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /home/junjiechen/miniforge3/envs/chembio/bin/python -B method_development/rfdscreening/bbscreening_benchmark/shared/dataset_definitions/20261201_unified/build_tables.py
 ```
 
-[完整运行目录](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_separate_le25_dataset/)保存逐残基距离、UniProt/序列关系、结构配对、最终关系图、生效配置和状态。本轮核对受体输入一致后，复用[此前 <2.5 Å 分类去冗余运行](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_separate_dataset/)已计算的受体关系，更新分辨率判定与代表选择；`run.json` 记录关系来源。元数据复用已逐例核对的原始 mmCIF/RCSB 快照，坐标取现有原始结构。[此前联合分组记录](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_unified_dataset/)保留当时的证据和两张 CSV。
+[完整运行目录](../../../../../runs/bbscreening_benchmark/shared/20261201_separate_le25_dataset/)保存逐残基距离、UniProt/序列关系、结构配对、最终关系图、生效配置和状态。本轮核对受体输入一致后，复用[此前 <2.5 Å 分类去冗余运行](../../../../../runs/bbscreening_benchmark/shared/20261201_separate_dataset/)已计算的受体关系，更新分辨率判定与代表选择；`run.json` 记录关系来源。元数据复用已逐例核对的原始 mmCIF/RCSB 快照，坐标取现有原始结构。[此前联合分组记录](../../../../../runs/bbscreening_benchmark/shared/20261201_unified_dataset/)保留当时的证据和两张 CSV。
 
 长度、分辨率、接触边界、截短 UniProt、传递分组、跨类型关系隔离及分辨率优先的 8 项测试已通过，明确覆盖 2.5 Å 通过、2.5001 Å 排除。此前完成的 90% 序列边界、TM 刚体变换和长度上界规则保持一致。两表公共列、281 条分辨率判定、每组一个代表及组内最佳合格分辨率均独立核对。`all.csv` 与上一版逐字节一致，分组编号保持一致；5 条分辨率边界记录的判定更新，最终新增入选 5JZU。10,209 对 TM-score 复用已核验的关系证据。

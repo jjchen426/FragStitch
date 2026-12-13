@@ -51,12 +51,12 @@
 OPENBLAS_NUM_THREADS=1 /home/junjiechen/miniforge3/envs/chembio/bin/python -B method_development/rfdscreening/bbscreening_benchmark/shared/dataset_definitions/20261201_linear/filter_dataset.py
 ```
 
-完整结果位于[独立运行目录](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/)：
+完整结果位于[独立运行目录](../../../../../runs/bbscreening_benchmark/shared/20261201_linear_selection/)：
 
-- [130 例入选名单](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/selected_complexes.csv)：结构路径、全部筛选条件、质量标签、AF3 标签和旧名单身份。
-- [可供下游读取的结构路径清单](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/selected_pdb_paths.txt)：每行一个原始完整复合物，路径相对此清单所在目录解析。
-- [170 例完整筛选表](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/all_complexes.csv)：包含逐例排除原因。
-- [同源组](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/groups.csv)、[成员到代表的对应](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/member_matches.csv)及[满足同源条件的配对表](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/matching_target_pairs.csv)：最后一表为空结果，保留表头。
-- [统计与新增 63 例编号](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/summary.json)。
+- [130 例入选名单](../../../../../runs/bbscreening_benchmark/shared/20261201_linear_selection/selected_complexes.csv)：结构路径、全部筛选条件、质量标签、AF3 标签和旧名单身份。
+- [可供下游读取的结构路径清单](../../../../../runs/bbscreening_benchmark/shared/20261201_linear_selection/selected_pdb_paths.txt)：每行一个原始完整复合物，路径相对此清单所在目录解析。
+- [170 例完整筛选表](../../../../../runs/bbscreening_benchmark/shared/20261201_linear_selection/all_complexes.csv)：包含逐例排除原因。
+- [同源组](../../../../../runs/bbscreening_benchmark/shared/20261201_linear_selection/groups.csv)、[成员到代表的对应](../../../../../runs/bbscreening_benchmark/shared/20261201_linear_selection/member_matches.csv)及[满足同源条件的配对表](../../../../../runs/bbscreening_benchmark/shared/20261201_linear_selection/matching_target_pairs.csv)：最后一表为空结果，保留表头。
+- [统计与新增 63 例编号](../../../../../runs/bbscreening_benchmark/shared/20261201_linear_selection/summary.json)。
 
 `source_structure` 也相对本次运行目录解析；130 条结构链接均已核对存在。`settings.json` 保存生效条件与同源参数，`run.json` 保存执行状态。6 项筛选与元数据测试、9 项既有归组测试以及独立输出核对均通过。原 67 例生成输入和模型结果继续对应历史实验条件。

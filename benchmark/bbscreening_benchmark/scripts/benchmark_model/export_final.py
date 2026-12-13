@@ -51,10 +51,13 @@ def _percent(values, threshold):
     return 100 * float(np.count_nonzero(values < threshold)) / len(values) if len(values) else ""
 
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
+_PARENTS = Path(__file__).resolve().parents
+REPO_ROOT = _PARENTS[4] if len(_PARENTS) > 4 and (_PARENTS[4] / ".git").exists() else None
 
 
 def _guard_final_publish(destination, allow_final_publish):
+    if REPO_ROOT is None:
+        return
     final_root = (REPO_ROOT / "final").resolve()
     resolved = Path(destination).expanduser().resolve()
     if (resolved == final_root or resolved.is_relative_to(final_root)) and not (
@@ -330,6 +333,8 @@ if __name__ == "__main__":
         parser.error("--supplement-run requires --recompute")
     if args.filtered and args.recompute:
         parser.error("Run geometric_filter.py on the run directory before exporting --filtered")
+    if args.destination is not None:
+        _guard_final_publish(args.destination, args.allow_final_publish)
     if args.recompute:
         recompute(args.run, supplement_runs=args.supplement_run, workers=args.workers)
     export_final(args.run, args.destination, filtered=args.filtered, allow_final_publish=args.allow_final_publish)

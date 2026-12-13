@@ -7,14 +7,14 @@ cfg_run="$("$python" -c 'from pathlib import Path; import sys,yaml; p=Path(sys.a
 if [[ -n "${RUN_DIR:-}" ]]; then
   run="$RUN_DIR"
 elif [[ -n "${RUN_ID:-}" ]]; then
-  run="${cfg_run}_runs/${RUN_ID}"
+  run="$here/../../../../runs/$(date +%Y-%m)/bbscreening_20261117_cyclic_5mer/${RUN_ID}"
 else
   run="$cfg_run"
-  if [[ -d "$run" && "${FRAGSTITCH_ALLOW_LOCKED_RERUN:-0}" != "1" ]]; then
-    echo "Refusing to overwrite historical/locked run directory: $run" >&2
-    echo "Pass RUN_ID=<r001> or RUN_DIR=<new_run_dir> for an isolated new run (or FRAGSTITCH_ALLOW_LOCKED_RERUN=1 to resume)." >&2
-    exit 2
-  fi
+fi
+if [[ -d "$run" && "${FRAGSTITCH_ALLOW_LOCKED_RERUN:-0}" != "1" ]]; then
+  echo "Refusing to overwrite existing run directory: $run" >&2
+  echo "Pass a fresh RUN_ID=<r001> or RUN_DIR=<new_run_dir> (or FRAGSTITCH_ALLOW_LOCKED_RERUN=1 to explicitly resume)." >&2
+  exit 2
 fi
 final="$here/../../../../final/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer"
 "$python" -B -u "$scripts/benchmark_model/run_benchmark.py" --config "$here/config.yaml" --output-dir "$run" "$@"

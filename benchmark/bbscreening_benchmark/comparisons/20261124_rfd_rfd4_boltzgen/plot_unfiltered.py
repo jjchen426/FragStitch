@@ -1,7 +1,9 @@
 """Refresh full-cohort unfiltered per-residue model comparisons."""
 
+import argparse
 import csv
 import json
+import os
 from pathlib import Path
 import shutil
 import sys
@@ -53,10 +55,35 @@ def draw(rows, dataset, stage, work):
     plt.close(fig)
 
 
-def main():
+REPO_ROOT = HERE.parents[3]
+
+
+def _guard_final_publish(destination: Path, allow_final_publish: bool) -> None:
+    final_root = (REPO_ROOT / "final").resolve()
+    resolved = destination.expanduser().resolve()
+    if (resolved == final_root or resolved.is_relative_to(final_root)) and not (
+        allow_final_publish or os.environ.get("FRAGSTITCH_ALLOW_FINAL_PUBLISH") == "1"
+    ):
+        raise PermissionError(
+            f"Refusing to publish inside repo final/ ({resolved}) without explicit "
+            "--allow-final-publish or FRAGSTITCH_ALLOW_FINAL_PUBLISH=1"
+        )
+
+
+def main(output_dir=None, work_dir=None, allow_final_publish=False):
     config = yaml.safe_load((HERE / "config.yaml").read_text())
-    destination = (HERE / config["output_dir"]).resolve()
-    work = (HERE / config["work_dir"]).resolve() / "unfiltered"
+    destination = (
+        Path(output_dir).expanduser().resolve()
+        if output_dir is not None
+        else (HERE / config["output_dir"]).resolve()
+    )
+    _guard_final_publish(destination, allow_final_publish)
+    if work_dir is not None:
+        work = Path(work_dir).expanduser().resolve()
+    elif output_dir is not None:
+        work = destination / "_work"
+    else:
+        work = (HERE / config["work_dir"]).resolve() / "unfiltered"
     stage = work / "figures"
     stage.mkdir(parents=True, exist_ok=True)
     for dataset, arms in config["datasets"].items():
@@ -106,4 +133,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-dir", type=Path, default=None, help="Override output directory (defaults to config.yaml)")
+    parser.add_argument("--work-dir", type=Path, default=None, help="Override work directory (defaults to <output-dir>/_work when --output-dir is set)")
+    parser.add_argument("--allow-final-publish", action="store_true", help="Explicitly authorize writing inside repo final/")
+    args = parser.parse_args()
+    main(output_dir=args.output_dir, work_dir=args.work_dir, allow_final_publish=args.allow_final_publish)

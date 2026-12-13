@@ -16,7 +16,7 @@
 - 受体使用原始结构中所有标为 receptor 的链及其全部观测氨基酸残基，接触计算在裁剪前进行，包含 SASA 为零的接触。替代构象沿用现有解析器的占有率选择。
 - AF3、内部断键和 Cys 均不作为环肽排除条件。Cys 限制适用于另行整理的线性肽。
 
-方法及分辨率来自 2026-11-17 保存的 RCSB 元数据与成员表；7BB7 的电子显微镜方法及 4.4 Å 分辨率另经 RCSB Data API 实时核对，[本次查询结果](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_cyclic_selection/7BB7_rcsb_verification.json)保存于运行目录。每个环肽残基的接触距离由原始 PDB 坐标重新计算。
+方法及分辨率来自 2026-11-17 保存的 RCSB 元数据与成员表；7BB7 的电子显微镜方法及 4.4 Å 分辨率另经 RCSB Data API 实时核对，[本次查询结果](../../../../../runs/bbscreening_benchmark/shared/20261201_cyclic_selection/7BB7_rcsb_verification.json)保存于运行目录。每个环肽残基的接触距离由原始 PDB 坐标重新计算。
 
 ## 结果
 
@@ -42,11 +42,11 @@
 OPENBLAS_NUM_THREADS=1 /home/junjiechen/miniforge3/envs/chembio/bin/python -B method_development/rfdscreening/bbscreening_benchmark/shared/dataset_definitions/20261201_cyclic/audit.py
 ```
 
-唯一人工配置为 [config.json](config.json)，实现为 [audit.py](audit.py)。完整结果保存于[独立运行目录](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_cyclic_selection/)：
+唯一人工配置为 [config.json](config.json)，实现为 [audit.py](audit.py)。完整结果保存于[独立运行目录](../../../../../runs/bbscreening_benchmark/shared/20261201_cyclic_selection/)：
 
-- [23 例名单](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_cyclic_selection/selected_complexes.csv)
-- [38 个代表的逐例条件与排除原因](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_cyclic_selection/representatives.csv)
-- [逐残基最小距离](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_cyclic_selection/peptide_residue_contacts.csv)
-- [统计与名单差异](../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261201_cyclic_selection/summary.json)
+- [23 例名单](../../../../../runs/bbscreening_benchmark/shared/20261201_cyclic_selection/selected_complexes.csv)
+- [38 个代表的逐例条件与排除原因](../../../../../runs/bbscreening_benchmark/shared/20261201_cyclic_selection/representatives.csv)
+- [逐残基最小距离](../../../../../runs/bbscreening_benchmark/shared/20261201_cyclic_selection/peptide_residue_contacts.csv)
+- [统计与名单差异](../../../../../runs/bbscreening_benchmark/shared/20261201_cyclic_selection/summary.json)
 
 表中结构路径相对 `dataset/cyclic_targets/` 解析。`settings.json` 记录生效条件与来源日期，`run.json` 记录本次执行状态。历史生成输入及其 24 例结果仍对应原实验条件。
