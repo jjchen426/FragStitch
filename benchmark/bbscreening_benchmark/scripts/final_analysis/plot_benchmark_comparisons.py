@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import os
 import yaml
 from pathlib import Path
 import sys
@@ -149,13 +150,30 @@ def compare(group, dataset, arms, *, destination=None, work=None):
     return counts
 
 
-def main(config_path):
+def _guard_final_publish(destination, allow_final_publish):
+    final_root = (ROOT / "final").resolve()
+    resolved = Path(destination).expanduser().resolve()
+    if (resolved == final_root or resolved.is_relative_to(final_root)) and not (
+        allow_final_publish or os.environ.get("FRAGSTITCH_ALLOW_FINAL_PUBLISH") == "1"
+    ):
+        raise PermissionError(
+            f"Refusing to publish inside repo final/ ({resolved}) without explicit "
+            "--allow-final-publish or FRAGSTITCH_ALLOW_FINAL_PUBLISH=1"
+        )
+
+
+def main(config_path, *, output_dir=None, allow_final_publish=False):
     config_path = Path(config_path).resolve()
     config = yaml.safe_load(config_path.read_text())
     group = config["group"]
     if group not in TITLES:
         raise ValueError(f"Unknown comparison group: {group}")
-    destination = (config_path.parent / config["output_dir"]).resolve()
+    destination = (
+        Path(output_dir).expanduser().resolve()
+        if output_dir is not None
+        else (config_path.parent / config["output_dir"]).resolve()
+    )
+    _guard_final_publish(destination, allow_final_publish)
     work = (config_path.parent / config["work_dir"]).resolve()
     summary = {}
     for dataset, records in config["datasets"].items():
@@ -182,4 +200,7 @@ def main(config_path):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, required=True)
-    main(parser.parse_args().config)
+    parser.add_argument("--output-dir", type=Path, default=None, help="Override output_dir (defaults to config.yaml)")
+    parser.add_argument("--allow-final-publish", action="store_true", help="Explicitly authorize writing inside repo final/")
+    args = parser.parse_args()
+    main(args.config, output_dir=args.output_dir, allow_final_publish=args.allow_final_publish)

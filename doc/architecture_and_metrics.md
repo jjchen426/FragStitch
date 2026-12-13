@@ -15,7 +15,7 @@
 | **`benchmark/audit_replay.py`** | 跨实验共用 P0 统一回放、核心重聚与 AF3 失败分项审计模块 | [audit_replay.py](../benchmark/audit_replay.py) · 单测 [test_audit_replay.py](../benchmark/tests/test_audit_replay.py)（`6/6` 离线单测）。 |
 | **`experiments/<YYYY-MM>/<exp>/`** | 当前活跃拼接实验定义（只放 `README.md`、精简 `settings.json`、入口脚本与清单，禁止放运行产物） | 当前活跃：[20261212_streamlined_v3_14target_10k_benchmark](../experiments/2026-12/20261212_streamlined_v3_14target_10k_benchmark/README.md)。 |
 | **`runs/`**（根级 Git 忽略） | 全部原始运行产物、缓存与状态账本（新运行按 `<R>` 目录隔离，已完成运行禁止覆盖） | 已承接 `runs/bbscreening_benchmark/`（436 GiB 实体，旧仓留相对兼容软链）。 |
-| **`final/`** | 经用户明确授权后发布的正式报告、图表与基准交付附件（`export_final.py` 与 29 份基准 `run.sh` 均默认拦截未授权写入） | 已承接 [final/bbscreening_benchmark/](../final/bbscreening_benchmark/README.md)（`9,021` 跟踪文件，含 `2,323` 份 `complete_rmsd.npz`）。 |
+| **`final/`** | 经用户明确授权后发布的正式报告、图表与基准交付附件（`export_final.py` 与 全部 42 份非归档基准 `run.sh` 均默认拦截未授权写入） | 已承接 [final/bbscreening_benchmark/](../final/bbscreening_benchmark/README.md)（`9,021` 跟踪文件，含 `2,323` 份 `complete_rmsd.npz`）。 |
 
 ---
 
@@ -73,4 +73,4 @@
 
 1. **单元测试紧跟代码**：`engine/tests/`（`foundry` 环境）、`benchmark/tests/`（`foundry` 环境）、`benchmark/bbscreening_benchmark/scripts/tests/`（`chembio` 环境）。
 2. **开发与正式运行隔离**：临时 smoke 写入 `runs/_work/`；正式运行写入 `runs/<YYYY-MM>/<exp>/<R>/` 或 `runs/bbscreening_benchmark/<...>_runs/<RUN_ID>/`，且必须使用干净提交（`dirty=false`），由 `run.json` 自动记录 `{engine, parent_repo}` 双仓版本。
-3. **`final/` 发布门禁**：`export_final.py` 与 29 份非归档基准 `run.sh` 均禁止默认覆盖历史 `locked` 运行与直接写入 `FragStitch/final/`，仅在显式授权并设置 `FRAGSTITCH_ALLOW_FINAL_PUBLISH=1`（或 `--allow-final-publish`）时发布。
+3. **`final/` 发布门禁**：`export_final.py` 与 全部 42 份非归档基准 `run.sh` 均禁止默认覆盖历史 `locked` 运行与直接写入 `FragStitch/final/`，仅在显式授权并设置 `FRAGSTITCH_ALLOW_FINAL_PUBLISH=1`（或 `--allow-final-publish`）时发布。

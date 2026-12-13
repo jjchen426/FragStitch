@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import os
 import yaml
 from pathlib import Path
 
@@ -17,7 +18,19 @@ POINTS = (10, 20, 30, 50, 75, 100, 125, 150, 175, 200)
 LENGTHS = (1, 2, 3, 4, 5)
 
 
-def main(reference=None, config_path=None):
+def _guard_final_publish(destination, allow_final_publish):
+    final_root = (ROOT / "final").resolve()
+    resolved = Path(destination).expanduser().resolve()
+    if (resolved == final_root or resolved.is_relative_to(final_root)) and not (
+        allow_final_publish or os.environ.get("FRAGSTITCH_ALLOW_FINAL_PUBLISH") == "1"
+    ):
+        raise PermissionError(
+            f"Refusing to publish inside repo final/ ({resolved}) without explicit "
+            "--allow-final-publish or FRAGSTITCH_ALLOW_FINAL_PUBLISH=1"
+        )
+
+
+def main(reference=None, config_path=None, *, output_dir=None, allow_final_publish=False):
     config = None
     if config_path is not None:
         config_path = Path(config_path).resolve()
@@ -39,6 +52,9 @@ def main(reference=None, config_path=None):
         arms = [dict(model="rfd4", length=5, k=16, seed=seed,
                      input=(config_path.parent / config["sources"][seed]).resolve())
                 for seed in (42, 142)]
+    if output_dir is not None:
+        FINAL = Path(output_dir).expanduser().resolve()
+    _guard_final_publish(FINAL, allow_final_publish)
     pools = [complete_paths(arm) for arm in arms]
     if not pools[0] or set(pools[0]) != set(pools[1]):
         raise ValueError("Both seed pools must contain the same complete target set")
@@ -150,5 +166,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--reference", choices=("linear", "cyclic"))
     parser.add_argument("--config", type=Path)
+    parser.add_argument("--output-dir", type=Path, default=None, help="Override output_dir (defaults to config.yaml)")
+    parser.add_argument("--allow-final-publish", action="store_true", help="Explicitly authorize writing inside repo final/")
     args = parser.parse_args()
-    main(args.reference, args.config)
+    main(args.reference, args.config, output_dir=args.output_dir, allow_final_publish=args.allow_final_publish)
