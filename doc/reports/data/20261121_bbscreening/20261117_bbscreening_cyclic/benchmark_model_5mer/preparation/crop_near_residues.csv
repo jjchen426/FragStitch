@@ -1,0 +1,3 @@
+pdb_id,chain,residue,resname,distance_A,allowed_exception
+4Z0D,A,189,LYS,7.718993522474286,True
+4OU3,A,792,GLN,7.402551181856161,True

@@ -1,0 +1,58 @@
+geometry_settings:
+  backbone_atom_order:
+  - N
+  - CA
+  - C
+  - O
+  junction:
+    c_n_A:
+    - 1.2
+    - 1.45
+    ca_trans_A:
+    - 3.5
+    - 4.1
+    ca_cis_A:
+    - 2.7
+    - 3.4
+    alpha_degrees:
+    - 105.0
+    - 130.0
+    beta_degrees:
+    - 110.0
+    - 135.0
+    omega_cis_center_degrees: 0.0
+    omega_trans_center_degrees: 180.0
+    omega_max_deviation_degrees: 30.0
+    tau_c_center_degrees: 180.0
+    tau_c_max_deviation_degrees: 35.0
+    cis_requires_proline: false
+  intraresidue_bonds_A:
+    n_ca:
+    - 1.35
+    - 1.55
+    ca_c:
+    - 1.4
+    - 1.65
+    c_o:
+    - 1.15
+    - 1.35
+  adjacent_nonbonded_min_A: 1.65
+  nonadjacent_min_A: 1.8
+  receptor_min_A: 1.8
+  receptor_contact_cutoff_A: 5.0
+  endpoint_radius_A: 1.45
+  cost:
+    r_center_A: 1.33
+    r_scale_A: 0.125
+    alpha_center_degrees: 117.5
+    alpha_scale_degrees: 12.5
+    beta_center_degrees: 122.5
+    beta_scale_degrees: 12.5
+    omega_scale_degrees: 30.0
+    tau_c_scale_degrees: 35.0
+    per_bond_transform: J_e / (1 + J_e)
+    backbone_aggregation: sum_over_all_retained_peptide_bonds
+  backbone_vdw_fraction: 0.7
+scoring:
+  clash_cutoff_A: 1.8
+  vdw_overlap_cutoff_A: 1.0

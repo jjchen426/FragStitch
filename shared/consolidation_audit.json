@@ -1,0 +1,1457 @@
+{
+  "completed_at": "2026-12-03T06:12:21.835002+00:00",
+  "workers": 16,
+  "pool_count": 17,
+  "pools": [
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261128_linear_100k_top100/af3_pool",
+      "entries": 549,
+      "symlinks": 5
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261128_linear_panel_benchmark/af3",
+      "entries": 436,
+      "symlinks": 0
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261129_puct_bbvdw07_ablation50k/af3_pool",
+      "entries": 2979,
+      "symlinks": 190
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261130_first_principles_redesign/part2_r1_d1_af3/af3_pool",
+      "entries": 2002,
+      "symlinks": 1699
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261130_first_principles_redesign/stage1_12targets_p1_trans/af3_pool",
+      "entries": 2460,
+      "symlinks": 1850
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261130_phase4_stage2_11targets/af3_pool",
+      "entries": 1139,
+      "symlinks": 13
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261130_phase4_stage2_11targets/preflight_6g5g/af3_single_seq_check",
+      "entries": 1,
+      "symlinks": 0
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261130_physics_u1_u4_validation/af3_prospective/af3_pool",
+      "entries": 1661,
+      "symlinks": 1187
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261201_direct_rfd4_linear_baseline/af3_pool",
+      "entries": 2421,
+      "symlinks": 144
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool",
+      "entries": 1282,
+      "symlinks": 744
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/af3_pool",
+      "entries": 5994,
+      "symlinks": 563
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool",
+      "entries": 1545,
+      "symlinks": 600
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/17_route1_10k_e2e_af3/af3_pool",
+      "entries": 4804,
+      "symlinks": 1648
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave1_decoupling_af3/af3_pool",
+      "entries": 10627,
+      "symlinks": 3740
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave2_tight_factorial_10k/stage2_run/af3_pool",
+      "entries": 5652,
+      "symlinks": 4432
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave3a_scale_split_10k/stage2_run/af3_pool",
+      "entries": 5577,
+      "symlinks": 3909
+    },
+    {
+      "root": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave3b_seed_confirm_10k/stage2_run/af3_pool",
+      "entries": 7571,
+      "symlinks": 5039
+    }
+  ],
+  "additional_pools": [
+    "runs/rfdscreening/fragment_stitch/trials/20261130_phase4_stage2_11targets/preflight_6g5g/af3_single_seq_check",
+    "runs/rfdscreening/fragment_stitch_v2/trials/ablation/17_route1_10k_e2e_af3/af3_pool",
+    "runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave1_decoupling_af3/af3_pool",
+    "runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave2_tight_factorial_10k/stage2_run/af3_pool",
+    "runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave3a_scale_split_10k/stage2_run/af3_pool",
+    "runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave3b_seed_confirm_10k/stage2_run/af3_pool"
+  ],
+  "excluded_non_panel": [],
+  "target_count": 23,
+  "unique_pairs": 30893,
+  "physical_copies": 30937,
+  "accepted_pairs": 30892,
+  "duplicate_pairs": 44,
+  "duplicate_copies": 44,
+  "quarantined_copies": 1,
+  "duplicates": [
+    {
+      "pdb": "1czy",
+      "tag": "lin_hiadced",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1czy/lin_hiadced",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/1czy/lin_hiadced",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/1czy/lin_hiadced.json"
+          ],
+          "completed_mtime_ns": 1796058005844243441,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1czy/lin_hiadced",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/1czy/lin_hiadced.json"
+          ],
+          "completed_mtime_ns": 1796150725511341064,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "1czy",
+      "tag": "lin_piqqeed",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1czy/lin_piqqeed",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/1czy/lin_piqqeed",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/1czy/lin_piqqeed.json"
+          ],
+          "completed_mtime_ns": 1796057977427929728,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1czy/lin_piqqeed",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/1czy/lin_piqqeed.json"
+          ],
+          "completed_mtime_ns": 1796150831428526883,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "1czy",
+      "tag": "lin_shiaqce",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1czy/lin_shiaqce",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/1czy/lin_shiaqce",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/1czy/lin_shiaqce.json"
+          ],
+          "completed_mtime_ns": 1796057963395774828,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1czy/lin_shiaqce",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/1czy/lin_shiaqce.json"
+          ],
+          "completed_mtime_ns": 1796150917749493306,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "1czy",
+      "tag": "lin_viseces",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1czy/lin_viseces",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/1czy/lin_viseces",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/1czy/lin_viseces.json"
+          ],
+          "completed_mtime_ns": 1796058034180556295,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1czy/lin_viseces",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/1czy/lin_viseces.json"
+          ],
+          "completed_mtime_ns": 1796151730054369420,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "1ywo",
+      "tag": "lin_appppppp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_appppppp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/af3_pool/1ywo/lin_appppppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/_work_af3_pool/prepared_inputs/1ywo/lin_appppppp.json"
+          ],
+          "completed_mtime_ns": 1796077943977835196,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_appppppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/1ywo/lin_appppppp.json"
+          ],
+          "completed_mtime_ns": 1796152770109562251,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "1ywo",
+      "tag": "lin_lpprppnp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_lpprppnp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/1ywo/lin_lpprppnp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/1ywo/lin_lpprppnp.json"
+          ],
+          "completed_mtime_ns": 1796059115448548255,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_lpprppnp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/1ywo/lin_lpprppnp.json"
+          ],
+          "completed_mtime_ns": 1796152826974181511,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "1ywo",
+      "tag": "lin_pppppppf",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_pppppppf",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/1ywo/lin_pppppppf",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/1ywo/lin_pppppppf.json"
+          ],
+          "completed_mtime_ns": 1796059172869185237,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_pppppppf",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/1ywo/lin_pppppppf.json"
+          ],
+          "completed_mtime_ns": 1796152854450480740,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "1ywo",
+      "tag": "lin_ppppsppp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_ppppsppp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/1ywo/lin_ppppsppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/1ywo/lin_ppppsppp.json"
+          ],
+          "completed_mtime_ns": 1796059191509391951,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_ppppsppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/1ywo/lin_ppppsppp.json"
+          ],
+          "completed_mtime_ns": 1796152873550688749,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "1ywo",
+      "tag": "lin_rppppspp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_rppppspp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_direct_rfd4_linear_baseline/af3_pool/1ywo/lin_rppppspp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_direct_rfd4_linear_baseline/_work_af3_pool/prepared_inputs/1ywo/lin_rppppspp.json"
+          ],
+          "completed_mtime_ns": 1796099550013914062,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/1ywo/lin_rppppspp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/1ywo/lin_rppppspp.json"
+          ],
+          "completed_mtime_ns": 1796152868554634340,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "2cny",
+      "tag": "lin_ssssqwtsiimvstdvtft",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/2cny/lin_ssssqwtsiimvstdvtft",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/2cny/lin_ssssqwtsiimvstdvtft",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/2cny/lin_ssssqwtsiimvstdvtft.json"
+          ],
+          "completed_mtime_ns": 1796058701359950800,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/2cny/lin_ssssqwtsiimvstdvtft",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/2cny/lin_ssssqwtsiimvstdvtft.json"
+          ],
+          "completed_mtime_ns": 1796151966080924038,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "2vzg",
+      "tag": "lin_slaediassplpild",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/2vzg/lin_slaediassplpild",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/af3_pool/2vzg/lin_slaediassplpild",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/_work_af3_pool/prepared_inputs/2vzg/lin_slaediassplpild.json"
+          ],
+          "completed_mtime_ns": 1796076377908655204,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/2vzg/lin_slaediassplpild",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/2vzg/lin_slaediassplpild.json"
+          ],
+          "completed_mtime_ns": 1796152186891267381,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "3obq",
+      "tag": "lin_sppvpgsap",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/3obq/lin_sppvpgsap",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/af3_pool/3obq/lin_sppvpgsap",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/_work_af3_pool/prepared_inputs/3obq/lin_sppvpgsap.json"
+          ],
+          "completed_mtime_ns": 1796075645824614838,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/3obq/lin_sppvpgsap",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/3obq/lin_sppvpgsap.json"
+          ],
+          "completed_mtime_ns": 1796151760062694470,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "4lzf",
+      "tag": "lin_pslrpqlsdpei",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/4lzf/lin_pslrpqlsdpei",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/4lzf/lin_pslrpqlsdpei",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/4lzf/lin_pslrpqlsdpei.json"
+          ],
+          "completed_mtime_ns": 1796058248342920970,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/4lzf/lin_pslrpqlsdpei",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/4lzf/lin_pslrpqlsdpei.json"
+          ],
+          "completed_mtime_ns": 1796151119723729369,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "4lzf",
+      "tag": "lin_ptlrpplpdpel",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/4lzf/lin_ptlrpplpdpel",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/4lzf/lin_ptlrpplpdpel",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/4lzf/lin_ptlrpplpdpel.json"
+          ],
+          "completed_mtime_ns": 1796058287963359717,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/4lzf/lin_ptlrpplpdpel",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/4lzf/lin_ptlrpplpdpel.json"
+          ],
+          "completed_mtime_ns": 1796151108411604808,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "4lzf",
+      "tag": "lin_pvlrpplpdpel",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/4lzf/lin_pvlrpplpdpel",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/4lzf/lin_pvlrpplpdpel",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/4lzf/lin_pvlrpplpdpel.json"
+          ],
+          "completed_mtime_ns": 1796058243954872516,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/4lzf/lin_pvlrpplpdpel",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/4lzf/lin_pvlrpplpdpel.json"
+          ],
+          "completed_mtime_ns": 1796151277457460756,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "4lzf",
+      "tag": "lin_tlelpppapplp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/4lzf/lin_tlelpppapplp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/4lzf/lin_tlelpppapplp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/4lzf/lin_tlelpppapplp.json"
+          ],
+          "completed_mtime_ns": 1796058313027637274,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/4lzf/lin_tlelpppapplp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/4lzf/lin_tlelpppapplp.json"
+          ],
+          "completed_mtime_ns": 1796151238429036482,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5gu4",
+      "tag": "lin_flslfd",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_flslfd",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/af3_pool/5gu4/lin_flslfd",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/_work_af3_pool/prepared_inputs/5gu4/lin_flslfd.json"
+          ],
+          "completed_mtime_ns": 1796070714902861796,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_flslfd",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5gu4/lin_flslfd.json"
+          ],
+          "completed_mtime_ns": 1796150634806324578,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5gu4",
+      "tag": "lin_fslfep",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_fslfep",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_direct_rfd4_linear_baseline/af3_pool/5gu4/lin_fslfep",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_direct_rfd4_linear_baseline/_work_af3_pool/prepared_inputs/5gu4/lin_fslfep.json"
+          ],
+          "completed_mtime_ns": 1796094488833165249,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_fslfep",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5gu4/lin_fslfep.json"
+          ],
+          "completed_mtime_ns": 1796150727179359741,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5gu4",
+      "tag": "lin_myelle",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_myelle",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/5gu4/lin_myelle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/5gu4/lin_myelle.json"
+          ],
+          "completed_mtime_ns": 1796058117053471271,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_myelle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5gu4/lin_myelle.json"
+          ],
+          "completed_mtime_ns": 1796150750727623380,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5gu4",
+      "tag": "lin_pipelp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_pipelp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/5gu4/lin_pipelp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/5gu4/lin_pipelp.json"
+          ],
+          "completed_mtime_ns": 1796057970399852146,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_pipelp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5gu4/lin_pipelp.json"
+          ],
+          "completed_mtime_ns": 1796150658514590265,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5gu4",
+      "tag": "lin_pydffe",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_pydffe",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/5gu4/lin_pydffe",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/5gu4/lin_pydffe.json"
+          ],
+          "completed_mtime_ns": 1796058039888619316,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_pydffe",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5gu4/lin_pydffe.json"
+          ],
+          "completed_mtime_ns": 1796150728307372370,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5gu4",
+      "tag": "lin_ssysif",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_ssysif",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/5gu4/lin_ssysif",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/5gu4/lin_ssysif.json"
+          ],
+          "completed_mtime_ns": 1796058109489387758,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_ssysif",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5gu4/lin_ssysif.json"
+          ],
+          "completed_mtime_ns": 1796150729975391044,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5gu4",
+      "tag": "lin_wawlep",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_wawlep",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/5gu4/lin_wawlep",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/5gu4/lin_wawlep.json"
+          ],
+          "completed_mtime_ns": 1796058021772419300,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_wawlep",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5gu4/lin_wawlep.json"
+          ],
+          "completed_mtime_ns": 1796150777347921413,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5gu4",
+      "tag": "lin_wdifep",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_wdifep",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/5gu4/lin_wdifep",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/5gu4/lin_wdifep.json"
+          ],
+          "completed_mtime_ns": 1796058045160677523,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5gu4/lin_wdifep",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5gu4/lin_wdifep.json"
+          ],
+          "completed_mtime_ns": 1796152701256812469,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5j3q",
+      "tag": "lin_fppdppeppppppy",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5j3q/lin_fppdppeppppppy",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/5j3q/lin_fppdppeppppppy",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/5j3q/lin_fppdppeppppppy.json"
+          ],
+          "completed_mtime_ns": 1796058850437606584,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5j3q/lin_fppdppeppppppy",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5j3q/lin_fppdppeppppppy.json"
+          ],
+          "completed_mtime_ns": 1796152190719307907,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5j3q",
+      "tag": "lin_fppdpslppppppl",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5j3q/lin_fppdpslppppppl",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/5j3q/lin_fppdpslppppppl",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/5j3q/lin_fppdpslppppppl.json"
+          ],
+          "completed_mtime_ns": 1796058920374383054,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5j3q/lin_fppdpslppppppl",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5j3q/lin_fppdpslppppppl.json"
+          ],
+          "completed_mtime_ns": 1796152226791689792,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "5j3q",
+      "tag": "lin_lppdpppppppppl",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5j3q/lin_lppdpppppppppl",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/5j3q/lin_lppdpppppppppl",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/5j3q/lin_lppdpppppppppl.json"
+          ],
+          "completed_mtime_ns": 1796058933438528102,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/5j3q/lin_lppdpppppppppl",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/5j3q/lin_lppdpppppppppl.json"
+          ],
+          "completed_mtime_ns": 1796152258564026153,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6e5x",
+      "tag": "lin_lrtwaanwpp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_lrtwaanwpp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6e5x/lin_lrtwaanwpp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6e5x/lin_lrtwaanwpp.json"
+          ],
+          "completed_mtime_ns": 1796058970314937533,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_lrtwaanwpp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6e5x/lin_lrtwaanwpp.json"
+          ],
+          "completed_mtime_ns": 1796152540939070862,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6e5x",
+      "tag": "lin_ppfvypsppp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_ppfvypsppp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_direct_rfd4_linear_baseline/af3_pool/6e5x/lin_ppfvypsppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_direct_rfd4_linear_baseline/_work_af3_pool/prepared_inputs/6e5x/lin_ppfvypsppp.json"
+          ],
+          "completed_mtime_ns": 1796098957451277421,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_ppfvypsppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6e5x/lin_ppfvypsppp.json"
+          ],
+          "completed_mtime_ns": 1796152553043202263,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6e5x",
+      "tag": "lin_rsfrypsppp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_rsfrypsppp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6e5x/lin_rsfrypsppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6e5x/lin_rsfrypsppp.json"
+          ],
+          "completed_mtime_ns": 1796059022959522024,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_rsfrypsppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6e5x/lin_rsfrypsppp.json"
+          ],
+          "completed_mtime_ns": 1796152614011864128,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6e5x",
+      "tag": "lin_spvpppptpp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_spvpppptpp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/af3_pool/6e5x/lin_spvpppptpp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/_work_af3_pool/prepared_inputs/6e5x/lin_spvpppptpp.json"
+          ],
+          "completed_mtime_ns": 1796077417612062275,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_spvpppptpp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6e5x/lin_spvpppptpp.json"
+          ],
+          "completed_mtime_ns": 1796152641340160799,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6e5x",
+      "tag": "lin_ssfhyppppp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_ssfhyppppp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6e5x/lin_ssfhyppppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6e5x/lin_ssfhyppppp.json"
+          ],
+          "completed_mtime_ns": 1796059064071978195,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_ssfhyppppp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6e5x/lin_ssfhyppppp.json"
+          ],
+          "completed_mtime_ns": 1796152640500151680,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6e5x",
+      "tag": "lin_svppppdytp",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_svppppdytp",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/af3_pool/6e5x/lin_svppppdytp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_paired_seq_routes_af3/_work_af3_pool/prepared_inputs/6e5x/lin_svppppdytp.json"
+          ],
+          "completed_mtime_ns": 1796077502080988993,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6e5x/lin_svppppdytp",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6e5x/lin_svppppdytp.json"
+          ],
+          "completed_mtime_ns": 1796153197382205138,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6g5g",
+      "tag": "lin_qedmfaklkeklfneink",
+      "selected_source": "runs/rfdscreening/fragment_stitch/trials/20261130_phase4_stage2_11targets/preflight_6g5g/af3_single_seq_check/6g5g/lin_qedmfaklkeklfneink",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261128_linear_panel_benchmark/af3/6g5g/lin_qedmfaklkeklfneink",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261128_linear_panel_benchmark/_work_af3/inputs/6g5g_s3_gpu3/lin_qedmfaklkeklfneink.json"
+          ],
+          "completed_mtime_ns": 1795802533822883025,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261130_phase4_stage2_11targets/preflight_6g5g/af3_single_seq_check/6g5g/lin_qedmfaklkeklfneink",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261130_phase4_stage2_11targets/preflight_6g5g/_work_af3_single_seq_check/prepared_inputs/6g5g/lin_qedmfaklkeklfneink.json"
+          ],
+          "completed_mtime_ns": 1796007619508159876,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_gkssvfekyle",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_gkssvfekyle",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_gkssvfekyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_gkssvfekyle.json"
+          ],
+          "completed_mtime_ns": 1796059185789328518,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_gkssvfekyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_gkssvfekyle.json"
+          ],
+          "completed_mtime_ns": 1796152950247522856,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_gkssvferyle",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_gkssvferyle",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_gkssvferyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_gkssvferyle.json"
+          ],
+          "completed_mtime_ns": 1796059195241433338,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_gkssvferyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_gkssvferyle.json"
+          ],
+          "completed_mtime_ns": 1796152959519623432,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_glaavferyle",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glaavferyle",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_glaavferyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glaavferyle.json"
+          ],
+          "completed_mtime_ns": 1796059204541536473,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glaavferyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glaavferyle.json"
+          ],
+          "completed_mtime_ns": 1796152957875605598,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_glfahlfepft",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glfahlfepft",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_glfahlfepft",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glfahlfepft.json"
+          ],
+          "completed_mtime_ns": 1796059153560971116,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glfahlfepft",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glfahlfepft.json"
+          ],
+          "completed_mtime_ns": 1796152929459297361,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_glfahliepwd",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glfahliepwd",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_glfahliepwd",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glfahliepwd.json"
+          ],
+          "completed_mtime_ns": 1796059172513181289,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glfahliepwd",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glfahliepwd.json"
+          ],
+          "completed_mtime_ns": 1796152939099401928,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_glfshliedwh",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glfshliedwh",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_glfshliedwh",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glfshliedwh.json"
+          ],
+          "completed_mtime_ns": 1796059172449180580,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glfshliedwh",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glfshliedwh.json"
+          ],
+          "completed_mtime_ns": 1796153021972300871,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_glfshliepwh",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glfshliepwh",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_glfshliepwh",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glfshliepwh.json"
+          ],
+          "completed_mtime_ns": 1796059191369390399,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glfshliepwh",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glfshliepwh.json"
+          ],
+          "completed_mtime_ns": 1796152963475666344,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_glravfeeyle",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glravfeeyle",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_glravfeeyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glravfeeyle.json"
+          ],
+          "completed_mtime_ns": 1796059210401601460,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glravfeeyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glravfeeyle.json"
+          ],
+          "completed_mtime_ns": 1796153028884375848,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_glsevferyle",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glsevferyle",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_glsevferyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glsevferyle.json"
+          ],
+          "completed_mtime_ns": 1796059160585049011,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glsevferyle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glsevferyle.json"
+          ],
+          "completed_mtime_ns": 1796152987447926377,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "pdb": "6h7b",
+      "tag": "lin_glvavleryle",
+      "selected_source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glvavleryle",
+      "all_protocols_equal": true,
+      "copies": [
+        {
+          "source": "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/af3_pool/6h7b/lin_glvavleryle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch/trials/20261201_oxy_true_stage1_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glvavleryle.json"
+          ],
+          "completed_mtime_ns": 1796059198129465365,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        },
+        {
+          "source": "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/af3_pool/6h7b/lin_glvavleryle",
+          "input_paths": [
+            "runs/rfdscreening/fragment_stitch_v2/trials/ablation/04_p0_b_optionA_50k_af3/_work_af3_pool/prepared_inputs/6h7b/lin_glvavleryle.json"
+          ],
+          "completed_mtime_ns": 1796153042568524283,
+          "complete": true,
+          "protocol_match": true,
+          "reason": ""
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "pdb": "2cny",
+      "tag": "lin_wtssgswtsikrvstdvtf",
+      "source": "runs/rfdscreening/fragment_stitch/trials/20261129_puct_bbvdw07_ablation50k/af3_pool/2cny/lin_wtssgswtsikrvstdvtf",
+      "aliases": [
+        "runs/rfdscreening/fragment_stitch/trials/20261129_puct_bbvdw07_ablation50k/af3_pool/2cny/lin_wtssgswtsikrvstdvtf",
+        "runs/rfdscreening/fragment_stitch/trials/20261130_first_principles_redesign/part2_r1_d1_af3/af3_pool/2cny/lin_wtssgswtsikrvstdvtf",
+        "runs/rfdscreening/fragment_stitch/trials/20261130_first_principles_redesign/stage1_12targets_p1_trans/af3_pool/2cny/lin_wtssgswtsikrvstdvtf",
+        "runs/rfdscreening/fragment_stitch/trials/20261130_physics_u1_u4_validation/af3_prospective/af3_pool/2cny/lin_wtssgswtsikrvstdvtf"
+      ],
+      "input_paths": [
+        "runs/rfdscreening/fragment_stitch/trials/20261129_puct_bbvdw07_ablation50k/_work_af3_pool/prepared_inputs/2cny/lin_wtssgswtsikrvstdvtf.json"
+      ],
+      "completed_mtime_ns": 1795972975485845057,
+      "complete": false,
+      "reason": "Expected one CIF in /home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch/trials/20261129_puct_bbvdw07_ablation50k/af3_pool/2cny/lin_wtssgswtsikrvstdvtf/seed-42_sample-0, found 2",
+      "sample_count": 0,
+      "protocol_match": true,
+      "quarantine": "runs/rfdscreening/shared/_incompatible/incomplete/fragment_stitch/trials/20261129_puct_bbvdw07_ablation50k/af3_pool/2cny/lin_wtssgswtsikrvstdvtf"
+    }
+  ],
+  "prediction_hardlink_count": 1019470,
+  "prediction_logical_bytes": 16918963512,
+  "new_prediction_file_content_bytes": 0,
+  "provenance_hardlink_count": 30892,
+  "canonical_path_checks": 30892,
+  "shared_entry": "method_development/rfdscreening/shared/af3",
+  "shared_entry_target": "../../../runs/rfdscreening/shared/af3",
+  "resolved_pool": "runs/rfdscreening/shared/af3",
+  "resolved_provenance_root": "runs/rfdscreening/shared/_work_af3",
+  "v1_dry_run": {
+    "command": [
+      "/home/junjiechen/work/NCpep/test/fragPDB/.venv/bin/python",
+      "/home/junjiechen/work/AFscreening/method_development/rfdscreening/fragment_stitch/trials/20261129_puct_bbvdw07_ablation50k/2_run_af3.py",
+      "--config",
+      "/home/junjiechen/work/AFscreening/runs/rfdscreening/shared/_work/consolidation/v1_dry_run/config_eval.yaml",
+      "--output",
+      "/home/junjiechen/work/AFscreening/runs/rfdscreening/shared/_work/consolidation/v1_dry_run",
+      "--dry-run"
+    ],
+    "seconds": 74.1240837648511,
+    "arms": [
+      "V2_optionA_torsion",
+      "V2_optionA_se3"
+    ],
+    "targets": [
+      "5gu4",
+      "1czy",
+      "1ywo",
+      "3obq",
+      "6e5x",
+      "6h7b",
+      "4lzf",
+      "1f47",
+      "5j3q",
+      "2vzg",
+      "3plu",
+      "2cny"
+    ],
+    "total_unique_pairs": 1545,
+    "reused_pairs": 1545,
+    "complete_pairs": 1545,
+    "pending_pairs": 0,
+    "single_seq_check": null,
+    "gpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "planned_shards": [],
+    "estimated_gpu_token_squared_loads": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "rejected_caches": [],
+    "scheduling": "Largest-cost-first jobs; next-free-GPU queue; at most 8 sequences/job"
+  },
+  "historical_symlinks": {
+    "before": 25763,
+    "after": 25763,
+    "broken_before": 0,
+    "broken_after": 0,
+    "newly_broken": 0,
+    "all_link_targets_unchanged": true
+  },
+  "disk_before": {
+    "owned_allocated_bytes": 1911607296,
+    "directory_allocated_bytes": 1861296128,
+    "directories": 453863,
+    "shared_file_inodes": 964298,
+    "hardlinked_logical_bytes": 15881481988
+  },
+  "git_ignored_probe": "runs/rfdscreening/shared/af3/probe",
+  "evidence_directory": "runs/rfdscreening/shared/_work/consolidation",
+  "elapsed_seconds": 420.9491924252361,
+  "disk_after": {
+    "owned_allocated_bytes": 2083385344,
+    "directory_allocated_bytes": 2027458560,
+    "directories": 494375,
+    "shared_file_inodes": 1050386,
+    "hardlinked_logical_bytes": 17133543677
+  },
+  "disk_net_owned_allocated_bytes": 171778048
+}
