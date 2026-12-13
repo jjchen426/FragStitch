@@ -9,6 +9,7 @@ FragStitch/
 ├── AGENTS.md                        协作规则、运行规范与 final/ 收尾要求
 ├── README.md                        仓库说明、依赖与常用入口
 ├── INDEX.md                         当前主线、基准与检索导航
+├── doc/                             演进决策链、历史结论总表与统一评价口径
 ├── .gitignore                       整目录忽略 /runs/，保留 final/ 交付物跟踪
 ├── .gitmodules                      引擎子模块配置（engine）
 ├── engine/                          核心片段拼接引擎（独立 Git 子模块）
