@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 from scipy.spatial import cKDTree
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
+ROOT = HERE.parents[4]
 sys.path.insert(0, str(ROOT / "dataset/cyclic_targets/hotspots"))
 from analyze_hotspots import coordinates, heavy_atoms, load_complexes, read_csv, residue_id, write_csv
 

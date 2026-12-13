@@ -14,13 +14,13 @@ from Bio.Data.PDBData import protein_letters_3to1_extended
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
-sys.path.insert(0, str(ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"))
+ROOT = HERE.parents[4]
+sys.path.insert(0, str(ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"))
 
 from benchmark_common import STANDARD_AA3_TO_AA1, heavy_atoms, read_structure
 from prepare_cyclic import nearest_distances
 
-OUT_DIR = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261207_unified_dedup"
+OUT_DIR = ROOT / "runs/bbscreening_benchmark/shared/20261207_unified_dedup"
 
 
 def fetch_json(url: str, timeout: float = 15.0):

@@ -17,8 +17,8 @@ import numpy as np
 from scipy.spatial import cKDTree
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
-sys.path.insert(0, str(ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"))
+ROOT = HERE.parents[4]
+sys.path.insert(0, str(ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"))
 
 from benchmark_common import (
     STANDARD_AA3_TO_AA1,
@@ -31,7 +31,7 @@ from benchmark_common import (
 from prepare_cyclic import nearest_distances
 from receptor_inputs import receptor_sasa
 
-OUT_DIR = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261207_unified_dedup"
+OUT_DIR = ROOT / "runs/bbscreening_benchmark/shared/20261207_unified_dedup"
 REP_CSV = OUT_DIR / "representatives_final.csv"
 BUDGET_CSV = OUT_DIR / "reuse_and_budget_final.csv"
 
@@ -233,7 +233,7 @@ def verify_target_reuse_full(rep, retained_intervals, expected_hotspots: int, co
 
     notes = []
     if ptype == "linear":
-        inp_pdb = ROOT / f"runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/{pdb_l}.pdb"
+        inp_pdb = ROOT / f"runs/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/{pdb_l}.pdb"
         inp_rec = backbone_residues(read_structure(inp_pdb)[0]["A"])
         h_rfd = hist_maps["lin_rfd"][pdb]
         h_rfd4 = hist_maps["lin_rfd4"][pdb]
@@ -244,12 +244,12 @@ def verify_target_reuse_full(rep, retained_intervals, expected_hotspots: int, co
             for r in h_rfd4
         }
         raw_dirs = {
-            "RFD": ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd/20261116_linear_5mer/results/{pdb_l}",
-            "RFD4_k16": ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16/results/{pdb_l}",
-            "BoltzGen": ROOT / f"runs/rfdscreening/bbscreening_benchmark/boltzgen/20261116_linear_5mer/results/{pdb_l}",
+            "RFD": ROOT / f"runs/bbscreening_benchmark/rfd/20261116_linear_5mer/results/{pdb_l}",
+            "RFD4_k16": ROOT / f"runs/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16/results/{pdb_l}",
+            "BoltzGen": ROOT / f"runs/bbscreening_benchmark/boltzgen/20261116_linear_5mer/results/{pdb_l}",
         }
     else:
-        inp_pdb = ROOT / f"runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/{pdb_l}/receptor.pdb"
+        inp_pdb = ROOT / f"runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/{pdb_l}/receptor.pdb"
         inp_m = read_structure(inp_pdb)[0]
         inp_rec = [r for ch in inp_m for r in backbone_residues(ch)]
         h_rfd = hist_maps["cyc_rfd"][pdb]
@@ -261,9 +261,9 @@ def verify_target_reuse_full(rep, retained_intervals, expected_hotspots: int, co
             for r in h_rfd4
         }
         raw_dirs = {
-            "RFD": ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd/20261117_cyclic_5mer/results/{pdb_l}",
-            "RFD4_k16": ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16/results/{pdb_l}",
-            "BoltzGen": ROOT / f"runs/rfdscreening/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer/results/{pdb_l}",
+            "RFD": ROOT / f"runs/bbscreening_benchmark/rfd/20261117_cyclic_5mer/results/{pdb_l}",
+            "RFD4_k16": ROOT / f"runs/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16/results/{pdb_l}",
+            "BoltzGen": ROOT / f"runs/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer/results/{pdb_l}",
         }
 
     coord_diff = float(np.max(np.abs(heavy_xyz(src_kept) - heavy_xyz(inp_rec)))) if len(src_kept) == len(inp_rec) else 999.0
@@ -298,7 +298,7 @@ def verify_target_reuse_full(rep, retained_intervals, expected_hotspots: int, co
     reuse_3_10 = reuse_5mer
     for L in range(3, 11):
         date_tag = "20261122" if L <= 8 else "20261126"
-        res_dir = ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd4/{date_tag}_{ptype}_{L}mer_bb_ca_tsr_k16/results/{pdb_l}"
+        res_dir = ROOT / f"runs/bbscreening_benchmark/rfd4/{date_tag}_{ptype}_{L}mer_bb_ca_tsr_k16/results/{pdb_l}"
         files = list(res_dir.rglob("*_generated.cif*")) if res_dir.exists() else []
         exp = expected_hotspots * 100
         if len(files) == exp:
@@ -543,18 +543,18 @@ def main():
         "cyc_rfd": defaultdict(list),
         "cyc_rfd4": defaultdict(list),
     }
-    for row in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv"):
+    for row in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv"):
         hist_maps["lin_rfd"][row["complex_id"].upper()].append(row)
-    for row in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs/hotspots_mapping.csv"):
+    for row in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs/hotspots_mapping.csv"):
         hist_maps["lin_rfd4"][row["complex_id"].upper()].append(row)
-    for row in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/hotspots_mapping.csv"):
+    for row in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/hotspots_mapping.csv"):
         hist_maps["cyc_rfd"][row["complex_id"].upper()].append(row)
-    for row in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/inputs/hotspots_mapping.csv"):
+    for row in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/inputs/hotspots_mapping.csv"):
         hist_maps["cyc_rfd4"][row["complex_id"].upper()].append(row)
 
     comp_meta = {}
     for kind in ("linear", "cyclic"):
-        d = json.loads((ROOT / f"runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/{kind}/metadata.json").read_text())
+        d = json.loads((ROOT / f"runs/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/{kind}/metadata.json").read_text())
         comp_meta[kind] = {arm: {p["target"].upper(): p for p in info["provenance"]} for arm, info in d["arms"].items()}
 
     budget_rows = []

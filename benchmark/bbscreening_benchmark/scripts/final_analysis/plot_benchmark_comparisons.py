@@ -8,7 +8,7 @@ import sys
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[5]
+ROOT = Path(__file__).resolve().parents[4]
 METHOD = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(METHOD / "final_analysis"), str(METHOD / "benchmark_model")]
 from geometric_filter import THRESHOLDS as GEOMETRY_THRESHOLDS, receptor_clash_source
@@ -16,8 +16,8 @@ from plot_final_coverage import analyze_model, load_bundle, retained_indices, wr
 from plot_rfd_tsr_comparison import draw
 
 NAME = "comparisons/20261124_rfd_rfd4_boltzgen"
-FINAL = ROOT / "final/rfdscreening/bbscreening_benchmark"
-WORK = ROOT / "runs/rfdscreening/bbscreening_benchmark" / NAME
+FINAL = ROOT / "final/bbscreening_benchmark"
+WORK = ROOT / "runs/bbscreening_benchmark" / NAME
 COLORS = {
     "models": ("#236192", "#9B743D", "#528779"),
     "tsr_k": ("#528779", "#8A779F", "#9B743D"),
@@ -126,7 +126,7 @@ def compare(group, dataset, arms, *, destination=None, work=None):
     results = [analyze_model(arm["input"], arm["model"], targets=shared) for arm in arms]
     relative = Path(NAME) if group == "models" else Path("rfd4") / f"20261124_{group}_comparison"
     destination = Path(destination) if destination is not None else FINAL / relative
-    work = Path(work) if work is not None else ROOT / "runs/rfdscreening/bbscreening_benchmark" / relative / dataset
+    work = Path(work) if work is not None else ROOT / "runs/bbscreening_benchmark" / relative / dataset
     destination.mkdir(parents=True, exist_ok=True)
     work.mkdir(parents=True, exist_ok=True)
     resamples = [dict(row, Model=arm["label"]) for arm, result in zip(arms, results) for row in result[2]

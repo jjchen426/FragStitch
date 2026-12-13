@@ -1,15 +1,15 @@
-output: runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_backbone_filtered_coverage
+output: runs/bbscreening_benchmark/comparisons/20261124_backbone_filtered_coverage
 workers: 8
 datasets:
   linear:
-    rfd: final/rfdscreening/bbscreening_benchmark/rfd/20261116_linear_5mer
-    rfd4: final/rfdscreening/bbscreening_benchmark/rfd4/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16
-    boltzgen: final/rfdscreening/bbscreening_benchmark/boltzgen/20261116_linear_5mer
+    rfd: final/bbscreening_benchmark/rfd/20261116_linear_5mer
+    rfd4: final/bbscreening_benchmark/rfd4/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16
+    boltzgen: final/bbscreening_benchmark/boltzgen/20261116_linear_5mer
   cyclic:
-    rfd: final/rfdscreening/bbscreening_benchmark/rfd/20261117_cyclic_5mer
-    rfd4: final/rfdscreening/bbscreening_benchmark/rfd4/20261117_cyclic_5mer_old_hotspot_bb_ca_tsr_k16
-    boltzgen: final/rfdscreening/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer
+    rfd: final/bbscreening_benchmark/rfd/20261117_cyclic_5mer
+    rfd4: final/bbscreening_benchmark/rfd4/20261117_cyclic_5mer_old_hotspot_bb_ca_tsr_k16
+    boltzgen: final/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer
 rfd4_updates:
-  linear: final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16
-  cyclic: final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16
-geometry_cache: runs/rfdscreening/bbscreening_benchmark/rfd4/20261124_tsr_geometry_quality/results/metrics
+  linear: final/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16
+  cyclic: final/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16
+geometry_cache: runs/bbscreening_benchmark/rfd4/20261124_tsr_geometry_quality/results/metrics

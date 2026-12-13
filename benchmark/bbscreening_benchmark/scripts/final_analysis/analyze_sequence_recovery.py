@@ -19,7 +19,7 @@ sys.path.insert(0, str(HERE.parent / "benchmark_model"))
 import benchmark_common as common
 import analysis
 
-RUN = (HERE.parents[4] / "runs/rfdscreening/bbscreening_benchmark/rfd4/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16")
+RUN = (HERE.parents[3] / "runs/bbscreening_benchmark/rfd4/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16")
 FINAL = RUN / "results/sequence_recovery"
 THRESHOLD = 2.5
 AA = "ACDEFGHIKLMNPQRSTVWY"

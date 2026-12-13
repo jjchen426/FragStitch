@@ -1,7 +1,7 @@
 """Check real-input preparation and receptor-frame recall without model execution.
 
 Run with the existing chembio Python:
-python -m unittest discover -s method_development/rfdscreening/bbscreening_benchmark/scripts/tests -p test_benchmark_model_5mer.py
+python -m unittest discover -s benchmark/bbscreening_benchmark/scripts/tests -p test_benchmark_model_5mer.py
 """
 
 import contextlib

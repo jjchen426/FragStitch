@@ -12,14 +12,14 @@ from Bio.Data.PDBData import protein_letters_3to1_extended
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
-sys.path.insert(0, str(ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"))
+ROOT = HERE.parents[4]
+sys.path.insert(0, str(ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"))
 
 from benchmark_common import STANDARD_AA3_TO_AA1, heavy_atoms, read_structure
 from prepare_cyclic import nearest_distances
 from receptor_inputs import receptor_sasa
 
-OUT_DIR = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261207_unified_dedup"
+OUT_DIR = ROOT / "runs/bbscreening_benchmark/shared/20261207_unified_dedup"
 SASA_CFG = {"sasa_probe_radius_A": 1.4, "sasa_sphere_points": 100}
 
 # Locked domain crop plan for all 18 >300 aa targets in primary 72 cohort.
@@ -161,7 +161,7 @@ def check_rfd4_3_10mer_reuse(ptype: str, pdb_id: str, expected_hotspots: int) ->
     all_ok = True
     for L in range(3, 11):
         date_tag = "20261122" if L <= 8 else "20261126"
-        run_dir = ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd4/{date_tag}_{ptype}_{L}mer_bb_ca_tsr_k16"
+        run_dir = ROOT / f"runs/bbscreening_benchmark/rfd4/{date_tag}_{ptype}_{L}mer_bb_ca_tsr_k16"
         res_dir = run_dir / "results" / pdb_lower
         if not res_dir.exists():
             per_len[L] = "missing_dir"

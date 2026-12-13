@@ -1,5 +1,5 @@
 source_comparison: ../../rfd4/20261124_fragment_length_comparison/config.yaml
-output_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261127_full_fragment_100
+output_dir: ../../../../runs/bbscreening_benchmark/comparisons/20261127_full_fragment_100
 samples_per_hotspot: 100
 contact_distance_A: 5.0
 l1_threshold_A: 1.5

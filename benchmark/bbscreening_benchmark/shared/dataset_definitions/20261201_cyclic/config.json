@@ -1,7 +1,7 @@
 {
   "dataset": "dataset/cyclic_targets",
-  "legacy_selection": "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/selection.csv",
-  "output_dir": "runs/rfdscreening/bbscreening_benchmark/shared/20261201_cyclic_selection",
+  "legacy_selection": "runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/selection.csv",
+  "output_dir": "runs/bbscreening_benchmark/shared/20261201_cyclic_selection",
   "selection": {
     "experimental_method": "X-RAY DIFFRACTION",
     "resolution_exclusive_max_A": 4.0,

@@ -28,8 +28,8 @@ from scipy.spatial import cKDTree
 import yaml
 
 HERE = Path(__file__).resolve().parent
-REPO_ROOT = HERE.parents[4]
-BENCHMARK_SCRIPTS = REPO_ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"
+REPO_ROOT = HERE.parents[3]
+BENCHMARK_SCRIPTS = REPO_ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"
 sys.path.insert(0, str(BENCHMARK_SCRIPTS))
 sys.path.insert(0, str(REPO_ROOT / "src"))
 

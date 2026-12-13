@@ -10,8 +10,8 @@ import time
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[5]
-sys.path.insert(0, str(ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/final_analysis"))
+ROOT = Path(__file__).resolve().parents[4]
+sys.path.insert(0, str(ROOT / "benchmark/bbscreening_benchmark/scripts/final_analysis"))
 from geometry_quality import GEOMETRY_SETTINGS, load_sources, measure_target, timestamp, write_json, write_rows
 
 

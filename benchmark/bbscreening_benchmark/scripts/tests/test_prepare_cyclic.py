@@ -23,7 +23,7 @@ class CyclicPreparationTest(unittest.TestCase):
     def setUpClass(cls):
         definition = HERE.parent / "rfd4/archive/20261117_cyclic_5mer_old_hotspot_bb_ca_tsr_k16/config.yaml"
         cls.previous_inputs = Path(runner.read_config(definition)["inputs_dir"])
-        dataset = HERE.parents[3] / "dataset/cyclic_targets"
+        dataset = HERE.parents[2] / "dataset/cyclic_targets"
         if not (cls.previous_inputs / "hotspots_mapping.csv").is_file() or not dataset.is_dir():
             raise unittest.SkipTest("Existing cyclic reference cohort is unavailable")
         temporary = tempfile.TemporaryDirectory()
@@ -66,7 +66,7 @@ class CyclicPreparationTest(unittest.TestCase):
         zero_sasa = [row for row in mappings if float(row["distance_A"]) <= 5 and float(row["sasa_A2"]) == 0]
         self.assertEqual(len(zero_sasa), 8)
         atom_fields = {"hotspot_rule", "hotspot_atoms", "missing_hotspot_atoms"}
-        corrected = common.read_csv(HERE.parents[3] / "runs/rfdscreening/bbscreening_benchmark/shared" /
+        corrected = common.read_csv(HERE.parents[2] / "runs/bbscreening_benchmark/shared" /
                                     "20261123_rfd4_sidechain_fixed_cyclic/inputs/hotspots_mapping.csv")
         corrected_by_key = {(row["complex_id"], row["hotspot_id"]): row for row in corrected}
         old_by_key = {(row["complex_id"], row["hotspot_id"]): row for row in old}

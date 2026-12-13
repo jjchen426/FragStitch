@@ -18,9 +18,9 @@ import tmtools
 import yaml
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[4]
-RUN = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/results/redundancy"
-FINAL = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/results/redundancy"
+ROOT = HERE.parents[3]
+RUN = ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/results/redundancy"
+FINAL = ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/results/redundancy"
 STRUCTURES = []
 
 

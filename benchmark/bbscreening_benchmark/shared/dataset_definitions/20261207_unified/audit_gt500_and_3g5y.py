@@ -13,8 +13,8 @@ from Bio.Data.PDBData import protein_letters_3to1_extended
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
-sys.path.insert(0, str(ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"))
+ROOT = HERE.parents[4]
+sys.path.insert(0, str(ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"))
 
 from benchmark_common import (
     STANDARD_AA3_TO_AA1,
@@ -27,7 +27,7 @@ from benchmark_common import (
 from prepare_cyclic import nearest_distances
 from receptor_inputs import receptor_sasa
 
-OUT_DIR = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261207_unified_dedup"
+OUT_DIR = ROOT / "runs/bbscreening_benchmark/shared/20261207_unified_dedup"
 SASA_CFG = {"sasa_probe_radius_A": 1.4, "sasa_sphere_points": 100}
 HYDROPHOBIC = {"ALA", "VAL", "ILE", "LEU", "MET", "PHE", "TRP", "PRO"}
 
@@ -242,8 +242,8 @@ def verify_3g5y_disk_reuse(rep_3g5y):
 
     # Check both historical prepared receptor inputs (20261117 & 20261123)
     for label, inp_dir in [
-        ("20261117_cyclic_dataset", ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs"),
-        ("20261123_rfd4_sidechain_fixed_cyclic", ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/inputs"),
+        ("20261117_cyclic_dataset", ROOT / "runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs"),
+        ("20261123_rfd4_sidechain_fixed_cyclic", ROOT / "runs/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/inputs"),
     ]:
         hrows = [r for r in read_csv(inp_dir / "hotspots_mapping.csv") if r["complex_id"].upper() == "3G5Y"]
         inp_pdb = inp_dir / "3g5y/receptor.pdb"
@@ -261,13 +261,13 @@ def verify_3g5y_disk_reuse(rep_3g5y):
                     print(f"    DIFF {k}: hist={hist_hot.get(k)} vs fresh={fresh_hot.get(k)}")
 
     # Check 3-model 5-mer comparison provenance + raw dirs
-    meta = json.loads((ROOT / "runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/cyclic/metadata.json").read_text())
+    meta = json.loads((ROOT / "runs/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/cyclic/metadata.json").read_text())
     raw_dirs = {
-        "RFD": ROOT / "runs/rfdscreening/bbscreening_benchmark/rfd/20261117_cyclic_5mer/results/3g5y",
-        "RFD4_k16": ROOT / "runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16/results/3g5y",
-        "BoltzGen": ROOT / "runs/rfdscreening/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer/results/3g5y",
+        "RFD": ROOT / "runs/bbscreening_benchmark/rfd/20261117_cyclic_5mer/results/3g5y",
+        "RFD4_k16": ROOT / "runs/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16/results/3g5y",
+        "BoltzGen": ROOT / "runs/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer/results/3g5y",
     }
-    h_rfd_rows = [r for r in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/hotspots_mapping.csv") if r["complex_id"].upper() == "3G5Y"]
+    h_rfd_rows = [r for r in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/hotspots_mapping.csv") if r["complex_id"].upper() == "3G5Y"]
     rfd_hids = sorted(r["hotspot_id"] for r in h_rfd_rows)
     for arm in ("RFD", "RFD4_k16", "BoltzGen"):
         prov = next((p for p in meta["arms"][arm]["provenance"] if p["target"].upper() == "3G5Y"), None)
@@ -283,7 +283,7 @@ def verify_3g5y_disk_reuse(rep_3g5y):
     # Check RFD4 3-10 mer all 8 lengths
     for L in range(3, 11):
         date_tag = "20261122" if L <= 8 else "20261126"
-        res_dir = ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd4/{date_tag}_cyclic_{L}mer_bb_ca_tsr_k16/results/3g5y"
+        res_dir = ROOT / f"runs/bbscreening_benchmark/rfd4/{date_tag}_cyclic_{L}mer_bb_ca_tsr_k16/results/3g5y"
         files = list(res_dir.rglob("*_generated.cif*")) if res_dir.exists() else []
         print(f"  RFD4 {L}-mer: dir_exists={res_dir.exists()}, files={len(files)}/{len(fresh_hot)*100}")
 

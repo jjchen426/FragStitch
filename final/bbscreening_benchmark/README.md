@@ -8,4 +8,4 @@
 - [comparisons](comparisons/README.md)
 - [legacy_pre070（0.70 前历史归档）](legacy_pre070/README.md)
 
-定义与公共代码：[benchmark](../../../method_development/rfdscreening/bbscreening_benchmark/README.md) · 总索引：[INDEX.md](../../../method_development/rfdscreening/INDEX.md)。
+定义与公共代码：[benchmark](../../benchmark/bbscreening_benchmark/README.md) · 总索引：[INDEX.md](../../INDEX.md)。

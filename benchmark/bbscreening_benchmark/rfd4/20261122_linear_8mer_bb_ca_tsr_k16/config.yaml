@@ -5,9 +5,9 @@ benchmark:
   samples_per_hotspot: 100
   gpu_count: 6
   pdb_list: ../../shared/linear_imported_pdb_paths.txt
-  inputs_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs
-  output_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_8mer_bb_ca_tsr_k16
-  final_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_8mer_bb_ca_tsr_k16/results/analysis
+  inputs_dir: ../../../../runs/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs
+  output_dir: ../../../../runs/bbscreening_benchmark/rfd4/20261122_linear_8mer_bb_ca_tsr_k16
+  final_dir: ../../../../runs/bbscreening_benchmark/rfd4/20261122_linear_8mer_bb_ca_tsr_k16/results/analysis
   hotspot_distance_max_A: 5.0
   require_positive_receptor_sasa: true
   sasa_probe_radius_A: 1.4

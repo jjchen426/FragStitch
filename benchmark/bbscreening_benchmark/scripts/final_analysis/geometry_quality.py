@@ -8,9 +8,9 @@ import sys
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[5]
-BENCHMARK = ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"
-STITCH = ROOT / "method_development/rfdscreening/fragment_stitch/engine/src"
+ROOT = Path(__file__).resolve().parents[4]
+BENCHMARK = ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"
+STITCH = ROOT / "engine/src"
 sys.path[:0] = [str(BENCHMARK), str(STITCH), str(ROOT / "src")]
 
 import analysis

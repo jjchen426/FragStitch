@@ -5,7 +5,7 @@ import argparse
 import sys
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE.parents[4]
+PROJECT = HERE.parents[3]
 sys.path.insert(0, str(HERE.parent / "benchmark_model"))
 import run_benchmark as benchmark
 
@@ -16,8 +16,8 @@ def main():
     args = parser.parse_args()
     config = benchmark.read_config(args.config)
     selected = {value.lower() for value in config["selection"]["representatives"]}
-    source = PROJECT / "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs"
-    revised = PROJECT / "runs/rfdscreening/bbscreening_benchmark/shared/20261122_rfd4_cyclic/inputs"
+    source = PROJECT / "runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs"
+    revised = PROJECT / "runs/bbscreening_benchmark/shared/20261122_rfd4_cyclic/inputs"
     changes = {(row["complex_id"], row["hotspot_id"]): row
                for row in benchmark.common.read_csv(revised / "hotspots_mapping.csv")}
     rows = [row for row in benchmark.common.read_csv(source / "hotspots_mapping.csv")

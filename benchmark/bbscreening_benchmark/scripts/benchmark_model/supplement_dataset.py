@@ -12,8 +12,8 @@ import yaml
 import select_dataset as selection
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[4]
-RUN = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset"
+ROOT = HERE.parents[3]
+RUN = ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset"
 FINAL = RUN / "results/dataset_supplement"
 # Longest needed CA-to-heavy-atom path; Pro uses a conservative ring path.
 ATOM_PATHS = dict(A=2, C=2, D=3, E=4, F=5, G=2, H=4, I=3, K=5, L=3,

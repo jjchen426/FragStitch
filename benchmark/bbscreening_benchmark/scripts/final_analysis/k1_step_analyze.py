@@ -11,7 +11,7 @@ from rfproteina.flow_matching.product_space_flow_matcher import get_schedule_tsr
 
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[4]
+ROOT = HERE.parents[3]
 source = HERE / "geometry_quality.py"
 spec = importlib.util.spec_from_file_location("intrinsic_geometry_analysis", source)
 geometry = importlib.util.module_from_spec(spec)
@@ -211,7 +211,7 @@ def main():
                                           delta.max() <= SERIALIZATION_TOLERANCE_A))
     historical = {}
     for condition in ("k1", "k16"):
-        path = (ROOT / "runs/rfdscreening/bbscreening_benchmark/rfd4/20261124_tsr_geometry_quality/results/metrics/linear"
+        path = (ROOT / "runs/bbscreening_benchmark/rfd4/20261124_tsr_geometry_quality/results/metrics/linear"
                 / condition / (config["target"] + ".npz"))
         with np.load(path, allow_pickle=False) as saved:
             selected = saved["hotspot_id"] == config["hotspot_id"].split("_", 1)[1]

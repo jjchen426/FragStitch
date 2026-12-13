@@ -26,8 +26,8 @@ import numpy as np
 import yaml
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
-BENCH_SCRIPTS = ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"
+ROOT = HERE.parents[4]
+BENCH_SCRIPTS = ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"
 sys.path.insert(0, str(BENCH_SCRIPTS))
 sys.path.insert(0, str(HERE))
 
@@ -45,10 +45,10 @@ from receptor_inputs import receptor_sasa
 from reference import native_runs
 import finalize_71_cohort_and_budget as f71
 
-DEDUP_DIR = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261207_unified_dedup"
-PACK_DIR = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified_71_merlin_pack"
+DEDUP_DIR = ROOT / "runs/bbscreening_benchmark/shared/20261207_unified_dedup"
+PACK_DIR = ROOT / "runs/bbscreening_benchmark/shared/20261208_unified_71_merlin_pack"
 RCSB_CACHE = DEDUP_DIR / "rcsb_cif_cache"
-EXISTING_RCSB_DIR = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/_work/dataset_supplement/rcsb_cif"
+EXISTING_RCSB_DIR = ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/_work/dataset_supplement/rcsb_cif"
 CACERT = "/home/junjiechen/miniforge3/envs/chembio/ssl/cacert.pem"
 
 SEED = 1729
@@ -503,17 +503,17 @@ def main():
 
     # 5. Load historical provenance & verify 100% disk reuse across ALL reuse candidates in final 71
     hist_maps = {"lin_rfd": defaultdict(list), "lin_rfd4": defaultdict(list), "cyc_rfd": defaultdict(list), "cyc_rfd4": defaultdict(list)}
-    for row in f71.read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv"):
+    for row in f71.read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv"):
         hist_maps["lin_rfd"][row["complex_id"].upper()].append(row)
-    for row in f71.read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs/hotspots_mapping.csv"):
+    for row in f71.read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs/hotspots_mapping.csv"):
         hist_maps["lin_rfd4"][row["complex_id"].upper()].append(row)
-    for row in f71.read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/hotspots_mapping.csv"):
+    for row in f71.read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/hotspots_mapping.csv"):
         hist_maps["cyc_rfd"][row["complex_id"].upper()].append(row)
-    for row in f71.read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/inputs/hotspots_mapping.csv"):
+    for row in f71.read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/inputs/hotspots_mapping.csv"):
         hist_maps["cyc_rfd4"][row["complex_id"].upper()].append(row)
     comp_meta = {}
     for kind in ("linear", "cyclic"):
-        d = json.loads((ROOT / f"runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/{kind}/metadata.json").read_text())
+        d = json.loads((ROOT / f"runs/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/{kind}/metadata.json").read_text())
         comp_meta[kind] = {arm: {p["target"].upper(): p for p in info["provenance"]} for arm, info in d["arms"].items()}
 
     # Clean PACK_DIR before fresh export
@@ -699,10 +699,10 @@ def main():
         rfd4_all8_h = sum(f71.est_rfd4_a800_min(L_post, n_hot, lp) for lp in range(3, 11)) / 60.0 if need_compute else 0.0
 
         local_reuse_paths = {
-            "rfd4_5mer": f"runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_{ptype}_5mer_bb_ca_tsr_k16/results/{pid_l}",
-            "boltzgen_5mer": f"runs/rfdscreening/bbscreening_benchmark/boltzgen/{'20261116' if ptype == 'linear' else '20261117'}_{ptype}_5mer/results/{pid_l}",
-            "rfd1_5mer": f"runs/rfdscreening/bbscreening_benchmark/rfd/{'20261116' if ptype == 'linear' else '20261117'}_{ptype}_5mer/results/{pid_l}",
-            "rfd4_3_10mer": f"runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_{ptype}_{{3..8}}mer_bb_ca_tsr_k16 + 20261126_{ptype}_{{9,10}}mer_bb_ca_tsr_k16 /results/{pid_l}",
+            "rfd4_5mer": f"runs/bbscreening_benchmark/rfd4/20261122_{ptype}_5mer_bb_ca_tsr_k16/results/{pid_l}",
+            "boltzgen_5mer": f"runs/bbscreening_benchmark/boltzgen/{'20261116' if ptype == 'linear' else '20261117'}_{ptype}_5mer/results/{pid_l}",
+            "rfd1_5mer": f"runs/bbscreening_benchmark/rfd/{'20261116' if ptype == 'linear' else '20261117'}_{ptype}_5mer/results/{pid_l}",
+            "rfd4_3_10mer": f"runs/bbscreening_benchmark/rfd4/20261122_{ptype}_{{3..8}}mer_bb_ca_tsr_k16 + 20261126_{ptype}_{{9,10}}mer_bb_ca_tsr_k16 /results/{pid_l}",
         }
         proto_specs = [
             ("rfd4_5mer", 5, n_hot * 100, rfd4_5m_h, "seed=42;100/hot;receptor_coordinate_atoms=backbone;bb_ca_tsr_k=16;medium/front_loaded"),

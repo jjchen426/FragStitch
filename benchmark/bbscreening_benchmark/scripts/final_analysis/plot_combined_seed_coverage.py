@@ -12,7 +12,7 @@ from plot_final_coverage import SEEDS, THRESHOLDS, covered_count, target_resampl
 from plot_rfd_tsr_comparison import draw
 
 
-ROOT = Path(__file__).resolve().parents[5]
+ROOT = Path(__file__).resolve().parents[4]
 POINTS = (10, 20, 30, 50, 75, 100, 125, 150, 175, 200)
 LENGTHS = (1, 2, 3, 4, 5)
 
@@ -25,9 +25,9 @@ def main(reference=None, config_path=None):
         reference = reference or config["reference"]
     reference = reference or "linear"
     NAME = f"{'20261124' if reference == 'cyclic' else '20261125'}_{reference}_5mer_bb_ca_tsr_k16_seed42_142_filtered"
-    final_root = ROOT / "final/rfdscreening/bbscreening_benchmark/rfd4"
+    final_root = ROOT / "final/bbscreening_benchmark/rfd4"
     FINAL = final_root / NAME
-    WORK = ROOT / "runs/rfdscreening/bbscreening_benchmark/rfd4" / NAME
+    WORK = ROOT / "runs/bbscreening_benchmark/rfd4" / NAME
     reference_label = "环肽" if reference == "cyclic" else "线性"
     arms = [dict(model="rfd4", length=5, k=16, seed=seed,
                  input=final_root / f"{date}_{reference}_5mer_bb_ca_tsr_k16{suffix}_filtered")
@@ -132,14 +132,14 @@ Length=1为逐残基，其余为连续窗口长度；各值是界面残基覆盖
 ## 来源与复现
 
 - [seed42](../{arms[0]['input'].name}/)与[seed142](../{arms[1]['input'].name}/)：原过滤后完整结果。
-- [分析证据](../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/{NAME}/)：来源清单、五次重采样和图件检查。
-- [分析脚本](../../../../../method_development/rfdscreening/bbscreening_benchmark/scripts/final_analysis/plot_combined_seed_coverage.py)：直接合并已有RMSD数组，不重新拟合、推理或复制结构。
+- [分析证据](../../../../runs/bbscreening_benchmark/rfd4/{NAME}/)：来源清单、五次重采样和图件检查。
+- [分析脚本](../../../../benchmark/bbscreening_benchmark/scripts/final_analysis/plot_combined_seed_coverage.py)：直接合并已有RMSD数组，不重新拟合、推理或复制结构。
 
 ```bash
 PYTHONPATH=/home/junjiechen/.agents/skills/nature-figure/scripts \\
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \\
 /home/junjiechen/miniforge3/envs/chembio/bin/python -u -B \\
-  /home/junjiechen/work/AFscreening/method_development/rfdscreening/bbscreening_benchmark/scripts/final_analysis/plot_combined_seed_coverage.py --reference {reference}
+  benchmark/bbscreening_benchmark/scripts/final_analysis/plot_combined_seed_coverage.py --reference {reference}
 ```
 """)
     print(json.dumps({"targets": len(pools[0]), "hotspots": hotspots,

@@ -13,13 +13,13 @@ from Bio.Data.PDBData import protein_letters_3to1_extended
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
-sys.path.insert(0, str(ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"))
+ROOT = HERE.parents[4]
+sys.path.insert(0, str(ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"))
 from benchmark_common import STANDARD_AA3_TO_AA1, backbone_residues, heavy_atoms, heavy_xyz, read_structure
 from prepare_cyclic import nearest_distances
 from receptor_inputs import receptor_sasa
 
-OUT_DIR = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261207_unified_dedup"
+OUT_DIR = ROOT / "runs/bbscreening_benchmark/shared/20261207_unified_dedup"
 SASA_CFG = {"sasa_probe_radius_A": 1.4, "sasa_sphere_points": 100}
 
 
@@ -95,21 +95,21 @@ def main():
 
     # Load historical hotspot mappings & 3-model comparison provenance
     lin_hr = defaultdict(list)
-    for r in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv"):
+    for r in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv"):
         lin_hr[r["complex_id"].upper()].append(r)
     lin_h4 = defaultdict(list)
-    for r in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs/hotspots_mapping.csv"):
+    for r in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs/hotspots_mapping.csv"):
         lin_h4[r["complex_id"].upper()].append(r)
     cyc_hr = defaultdict(list)
-    for r in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/hotspots_mapping.csv"):
+    for r in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/hotspots_mapping.csv"):
         cyc_hr[r["complex_id"].upper()].append(r)
     cyc_h4 = defaultdict(list)
-    for r in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/inputs/hotspots_mapping.csv"):
+    for r in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/inputs/hotspots_mapping.csv"):
         cyc_h4[r["complex_id"].upper()].append(r)
 
     comp_meta = {}
     for kind in ("linear", "cyclic"):
-        d = json.loads((ROOT / f"runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/{kind}/metadata.json").read_text())
+        d = json.loads((ROOT / f"runs/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/{kind}/metadata.json").read_text())
         comp_meta[kind] = {arm: {p["target"].upper(): p for p in info["provenance"]} for arm, info in d["arms"].items()}
 
     out_rows = []
@@ -138,22 +138,22 @@ def main():
             src_m = read_structure(ROOT / rep["source_receptor_path"])[0]
             if ptype == "linear":
                 src_rec = backbone_residues(src_m[rep["receptor_chains"]])
-                inp_pdb = ROOT / f"runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/{pdb.lower()}.pdb"
+                inp_pdb = ROOT / f"runs/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/{pdb.lower()}.pdb"
                 inp_rec = backbone_residues(read_structure(inp_pdb)[0]["A"])
                 h_rfd_rows = lin_hr[pdb]
                 h_rfd4_rows = lin_h4[pdb]
                 rfd_keys = sorted((r["receptor_chain"], str(r["source_residue"]) + r["source_insertion_code"].strip()) for r in h_rfd_rows)
                 rfd4_keys = sorted((r["receptor_chain"], str(r["source_residue"]) + r["source_insertion_code"].strip()) for r in h_rfd4_rows)
                 raw_dirs = {
-                    "RFD": ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd/20261116_linear_5mer/results/{pdb.lower()}",
-                    "RFD4_k16": ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16/results/{pdb.lower()}",
-                    "BoltzGen": ROOT / f"runs/rfdscreening/bbscreening_benchmark/boltzgen/20261116_linear_5mer/results/{pdb.lower()}",
+                    "RFD": ROOT / f"runs/bbscreening_benchmark/rfd/20261116_linear_5mer/results/{pdb.lower()}",
+                    "RFD4_k16": ROOT / f"runs/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16/results/{pdb.lower()}",
+                    "BoltzGen": ROOT / f"runs/bbscreening_benchmark/boltzgen/20261116_linear_5mer/results/{pdb.lower()}",
                 }
             else:
                 src_rec = []
                 for cid in rep["receptor_chains"].split(";"):
                     src_rec.extend([r for r in src_m[cid] if not r.is_water() and (r.name in protein_letters_3to1_extended or r.het_flag == "A")])
-                inp_pdb = ROOT / f"runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/{pdb.lower()}/receptor.pdb"
+                inp_pdb = ROOT / f"runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/{pdb.lower()}/receptor.pdb"
                 inp_m = read_structure(inp_pdb)[0]
                 inp_rec = [r for ch in inp_m for r in backbone_residues(ch)]
                 h_rfd_rows = cyc_hr[pdb]
@@ -161,9 +161,9 @@ def main():
                 rfd_keys = sorted((r["source_chain"], str(r["source_residue"]).strip()) for r in h_rfd_rows)
                 rfd4_keys = sorted((r["source_chain"], str(r["source_residue"]).strip()) for r in h_rfd4_rows)
                 raw_dirs = {
-                    "RFD": ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd/20261117_cyclic_5mer/results/{pdb.lower()}",
-                    "RFD4_k16": ROOT / f"runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16/results/{pdb.lower()}",
-                    "BoltzGen": ROOT / f"runs/rfdscreening/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer/results/{pdb.lower()}",
+                    "RFD": ROOT / f"runs/bbscreening_benchmark/rfd/20261117_cyclic_5mer/results/{pdb.lower()}",
+                    "RFD4_k16": ROOT / f"runs/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16/results/{pdb.lower()}",
+                    "BoltzGen": ROOT / f"runs/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer/results/{pdb.lower()}",
                 }
 
             coord_diff = float(np.max(np.abs(heavy_xyz(src_rec) - heavy_xyz(inp_rec)))) if len(src_rec) == len(inp_rec) else 999.0

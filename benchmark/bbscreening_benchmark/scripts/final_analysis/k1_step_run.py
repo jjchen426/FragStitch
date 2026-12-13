@@ -12,8 +12,8 @@ import time
 import yaml
 
 
-ROOT = Path(__file__).resolve().parents[5]
-BENCHMARK = ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"
+ROOT = Path(__file__).resolve().parents[4]
+BENCHMARK = ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"
 sys.path.insert(0, str(BENCHMARK))
 from table_io import timestamp
 

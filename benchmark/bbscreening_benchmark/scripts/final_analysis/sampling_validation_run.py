@@ -14,7 +14,7 @@ import numpy as np
 import yaml
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[4]
+ROOT = HERE.parents[3]
 BENCHMARK = HERE.parent / "benchmark_model"
 sys.path.insert(0, str(BENCHMARK))
 from table_io import timestamp

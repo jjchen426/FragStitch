@@ -8,12 +8,12 @@ import sys
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[4]
+ROOT = HERE.parents[3]
 sys.path.insert(0, str(HERE.parent / "benchmark_model"))
 from benchmark_common import read_csv, write_csv
 from run_benchmark import read_config
 
-CACHE = ROOT / "runs/rfdscreening/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/_work/sampling_comparison_20261123"
+CACHE = ROOT / "runs/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history/_work/sampling_comparison_20261123"
 
 
 def main():

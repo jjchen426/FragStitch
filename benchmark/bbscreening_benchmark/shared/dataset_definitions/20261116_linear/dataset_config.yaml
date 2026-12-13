@@ -35,8 +35,8 @@ selection:
   - 9
 execution:
   workers: 4
-  output_dir: ../../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset
-  final_dir: ../../../../../../final/rfdscreening/bbscreening_benchmark
+  output_dir: ../../../../../runs/bbscreening_benchmark/shared/20261116_linear_dataset
+  final_dir: ../../../../../final/bbscreening_benchmark
 dataset_supplement:
   output_dir: ../../../../../../dataset/pepset/merge_sup
   internal_missing_exclusion_radius_A: 8.0

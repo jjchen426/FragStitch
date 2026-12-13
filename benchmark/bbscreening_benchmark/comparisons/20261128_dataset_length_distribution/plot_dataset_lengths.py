@@ -14,18 +14,18 @@ import numpy as np
 
 
 HERE = Path(__file__).resolve().parent
-REPO_ROOT = HERE.parents[4]
+REPO_ROOT = HERE.parents[3]
 DEFAULT_LINEAR_CSV = (
     REPO_ROOT
-    / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/results/dataset_selection/selected_complexes.csv"
+    / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/results/dataset_selection/selected_complexes.csv"
 )
 DEFAULT_CYCLIC_CSV = (
     REPO_ROOT
-    / "runs/rfdscreening/bbscreening_benchmark/comparisons/20261117_cyclic_benchmark_history/results/preparation/selection.csv"
+    / "runs/bbscreening_benchmark/comparisons/20261117_cyclic_benchmark_history/results/preparation/selection.csv"
 )
 DEFAULT_OUT_DIR = (
     REPO_ROOT
-    / "final/rfdscreening/bbscreening_benchmark/comparisons/20261128_dataset_length_distribution"
+    / "final/bbscreening_benchmark/comparisons/20261128_dataset_length_distribution"
 )
 
 COLORS = {"linear": "#236192", "cyclic": "#9B743D"}

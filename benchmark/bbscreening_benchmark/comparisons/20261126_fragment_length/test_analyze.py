@@ -9,10 +9,10 @@ import numpy as np
 from scipy.spatial import cKDTree
 
 HERE = Path(__file__).resolve().parent
-REPO_ROOT = HERE.parents[4]
+REPO_ROOT = HERE.parents[3]
 sys.path.insert(0, str(HERE))
-sys.path.insert(0, str(REPO_ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"))
-sys.path.insert(0, str(REPO_ROOT / "method_development/rfdscreening/fragment_stitch/engine/src"))
+sys.path.insert(0, str(REPO_ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"))
+sys.path.insert(0, str(REPO_ROOT / "engine/src"))
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
 import analysis  # noqa: E402
@@ -55,7 +55,7 @@ def test_slice_rmsd_matches_whole_window_rmsds():
 def test_kabsch_sander_dssp_real_helix_and_interchain_strand():
     # Verify real benchmark targets: 1jk4 (cyclic with strand) and 1czy (linear with interchain beta-strand)
     for cohort, cid in (("cyclic", "1jk4"), ("linear", "1czy")):
-        npz = REPO_ROOT / f"final/rfdscreening/bbscreening_benchmark/rfd4/20261122_{cohort}_5mer_bb_ca_tsr_k16_filtered/{cid}/complete_rmsd.npz"
+        npz = REPO_ROOT / f"final/bbscreening_benchmark/rfd4/20261122_{cohort}_5mer_bb_ca_tsr_k16_filtered/{cid}/complete_rmsd.npz"
         with np.load(npz, allow_pickle=False) as z:
             meta = json.loads(str(z["metadata_json"]))
             row = meta["task_rows"][0]
@@ -69,7 +69,7 @@ def test_kabsch_sander_dssp_real_helix_and_interchain_strand():
 
 def test_clash_and_contacts_match_fragment_stitch_geometry():
     # Spot-check 50 real geometry-passed 8mer samples from 1jk4 against fragment_stitch_v3.stitch.geometry.
-    npz = REPO_ROOT / "final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_8mer_bb_ca_tsr_k16_filtered/1jk4/complete_rmsd.npz"
+    npz = REPO_ROOT / "final/bbscreening_benchmark/rfd4/20261122_cyclic_8mer_bb_ca_tsr_k16_filtered/1jk4/complete_rmsd.npz"
     with np.load(npz, allow_pickle=False) as z:
         meta = json.loads(str(z["metadata_json"]))
         row0 = meta["task_rows"][0]
@@ -111,7 +111,7 @@ def test_process_target_end_to_end():
         "equal_residue_budgets": [240, 300],
         "seed": 42,
     }
-    npz = REPO_ROOT / "final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_8mer_bb_ca_tsr_k16_filtered/1jk4/complete_rmsd.npz"
+    npz = REPO_ROOT / "final/bbscreening_benchmark/rfd4/20261122_cyclic_8mer_bb_ca_tsr_k16_filtered/1jk4/complete_rmsd.npz"
     out = analyze.process_target(("cyclic", 8, "1jk4", str(npz), cfg))
     assert out["admission"]["max_verify_diff"] < 1e-4
     # Full fragment coverage >= blind interior 5mer coverage (monotone bound)

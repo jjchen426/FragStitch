@@ -8,8 +8,8 @@ import sys
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--config", type=Path, required=True)
 args = parser.parse_args()
-project = Path(__file__).resolve().parents[5]
-shared = project / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"
+project = Path(__file__).resolve().parents[4]
+shared = project / "benchmark/bbscreening_benchmark/scripts/benchmark_model"
 sys.path.insert(0, str(shared))
 import run_benchmark as runner
 import scheduler

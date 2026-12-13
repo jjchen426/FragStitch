@@ -40,7 +40,7 @@ class SelectionTests(unittest.TestCase):
         self.assertEqual(selection.exclusion_reasons(self.row, self.rules), ["peptide_contains_cys"])
 
     def test_original_cif_adapter(self):
-        path = selection.ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/_work/dataset_supplement/rcsb_cif/1j2x.cif"
+        path = selection.ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/_work/dataset_supplement/rcsb_cif/1j2x.cif"
         metadata = selection.cif_metadata(path, "1j2x")
         self.assertEqual(metadata["experimental_method"], "X-RAY DIFFRACTION")
         self.assertEqual(metadata["resolution_A"], 2.0)

@@ -9,8 +9,8 @@ import sys
 
 import numpy as np
 
-REPOSITORY = Path(__file__).resolve().parents[5]
-sys.path.insert(0, str(REPOSITORY / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"))
+REPOSITORY = Path(__file__).resolve().parents[4]
+sys.path.insert(0, str(REPOSITORY / "benchmark/bbscreening_benchmark/scripts/benchmark_model"))
 
 from export_final import MODELS, _validate_hotspot, complete_target_jobs, expected_targets, export_final
 from geometric_filter import filter_run, filter_target

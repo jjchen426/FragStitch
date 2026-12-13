@@ -10,9 +10,9 @@ import sys
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[4]
-FINAL = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/results/redundancy"
-RUN = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/results/redundancy"
+ROOT = HERE.parents[3]
+FINAL = ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/results/redundancy"
+RUN = ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/results/redundancy"
 sys.path.insert(0, str(HERE.parent / "benchmark_model"))
 import benchmark_common as common
 from analysis import align_peptide

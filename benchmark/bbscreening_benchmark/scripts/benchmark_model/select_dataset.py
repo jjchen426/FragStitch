@@ -1,7 +1,7 @@
 """Select the BBscreening native cohort and enumerate sites and windows.
 
 Use the existing chembio environment from the repository root:
-  python -B method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model/select_dataset.py
+  python -B benchmark/bbscreening_benchmark/scripts/benchmark_model/select_dataset.py
 
 Read all PepSet_dimer structures and cached entity/AF3 evidence. Prioritize
 AF3-supported X-ray complexes without internal backbone gaps, retaining missing
@@ -27,7 +27,7 @@ import yaml
 from Bio.PDB import PDBParser, ShrakeRupley
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[4]
+ROOT = HERE.parents[3]
 sys.path.insert(0, str(ROOT / 'screening_model/esmfold2-fast'))
 sys.path.insert(0, str(ROOT / 'doc/project/AFscreening/reports/data/20260923_pepset_representative_selection'))
 from benchmark_common import read_csv, timestamp

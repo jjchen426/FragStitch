@@ -7,9 +7,9 @@ import sys
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[5]
-RUN = ROOT / "runs/rfdscreening/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history"
-RFD4_RUN = ROOT / "runs/rfdscreening/bbscreening_benchmark/rfd4/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16"
+ROOT = Path(__file__).resolve().parents[4]
+RUN = ROOT / "runs/bbscreening_benchmark/comparisons/20261116_linear_benchmark_history"
+RFD4_RUN = ROOT / "runs/bbscreening_benchmark/rfd4/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16"
 CACHE = RUN / "_work/sampling_comparison_20261123"
 DIVERSITY = RUN / "_work/within_hotspot_rmsd_20261123"
 sys.path[:0] = [str(CACHE), str(DIVERSITY)]
@@ -48,7 +48,7 @@ def main():
     sources = sampling.read_csv(CACHE / "sources.csv")
     cohorts = json.loads((CACHE / "cohorts.json").read_text())
     sites = defaultdict(set)
-    for row in sampling.read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv"):
+    for row in sampling.read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv"):
         sites[row["complex_id"]].add(row["hotspot_id"])
     with np.load(CACHE / "per_sample_rmsd.npz") as saved:
         arrays = {name: saved[name] for name in saved.files}

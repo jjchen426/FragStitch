@@ -14,8 +14,8 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_FINAL_DIR = (
-    HERE.parents[4]
-    / "final/rfdscreening/bbscreening_benchmark/rfd4/20261124_fragment_length_comparison"
+    HERE.parents[3]
+    / "final/bbscreening_benchmark/rfd4/20261124_fragment_length_comparison"
 )
 
 FRAG_LENGTHS = tuple(range(3, 11))

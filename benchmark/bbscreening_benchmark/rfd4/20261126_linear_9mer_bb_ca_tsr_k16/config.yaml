@@ -4,10 +4,10 @@ benchmark:
   peptide_length: 9
   samples_per_hotspot: 100
   gpu_count: 6
-  pdb_list: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261126_rfd4_lengths/linear/pdb_paths.txt
-  inputs_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261126_rfd4_lengths/linear/inputs
-  output_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261126_linear_9mer_bb_ca_tsr_k16
-  final_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261126_linear_9mer_bb_ca_tsr_k16/results/analysis
+  pdb_list: ../../../../runs/bbscreening_benchmark/shared/20261126_rfd4_lengths/linear/pdb_paths.txt
+  inputs_dir: ../../../../runs/bbscreening_benchmark/shared/20261126_rfd4_lengths/linear/inputs
+  output_dir: ../../../../runs/bbscreening_benchmark/rfd4/20261126_linear_9mer_bb_ca_tsr_k16
+  final_dir: ../../../../runs/bbscreening_benchmark/rfd4/20261126_linear_9mer_bb_ca_tsr_k16/results/analysis
   hotspot_distance_max_A: 5.0
   require_positive_receptor_sasa: true
   sasa_probe_radius_A: 1.4

@@ -15,7 +15,7 @@ import numpy as np
 from Bio.PDB.MMCIF2Dict import MMCIF2Dict
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
+ROOT = HERE.parents[4]
 sys.path.insert(0, str(ROOT / "dataset/cyclic_targets/homology"))
 sys.path.insert(0, str(ROOT / "screening_model/esmfold2-fast"))
 sys.path.insert(0, str(ROOT / "doc/project/AFscreening/reports/data/20260923_pepset_representative_selection"))

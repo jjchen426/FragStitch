@@ -6,13 +6,13 @@ benchmark:
   samples_per_hotspot: 100
   gpu_count: 8
   bundle:
-    manifest: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified_71_merlin_pack/dataset_manifest.csv
+    manifest: /home/junjiechen/work/AFscreening/runs/bbscreening_benchmark/shared/20261208_unified_71_merlin_pack/dataset_manifest.csv
     peptide_type: all
-    targets_file: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified_71_merlin_pack/merlin_recompute_targets.txt
+    targets_file: /home/junjiechen/work/AFscreening/runs/bbscreening_benchmark/shared/20261208_unified_71_merlin_pack/merlin_recompute_targets.txt
     only_merlin_recompute: true
-  inputs_dir: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_merlin6/readiness_all50/inputs
-  output_dir: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_merlin6/readiness_all50/rfd
-  final_dir: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_merlin6/readiness_all50/rfd/results/analysis
+  inputs_dir: /home/junjiechen/work/AFscreening/runs/bbscreening_benchmark/shared/20261208_unified71_merlin6/readiness_all50/inputs
+  output_dir: /home/junjiechen/work/AFscreening/runs/bbscreening_benchmark/shared/20261208_unified71_merlin6/readiness_all50/rfd
+  final_dir: /home/junjiechen/work/AFscreening/runs/bbscreening_benchmark/shared/20261208_unified71_merlin6/readiness_all50/rfd/results/analysis
   hotspot_distance_max_A: 5.0
   require_positive_receptor_sasa: true
   sasa_probe_radius_A: 1.4

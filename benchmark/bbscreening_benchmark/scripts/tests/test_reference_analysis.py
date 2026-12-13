@@ -164,7 +164,7 @@ class ReferenceAnalysisTest(unittest.TestCase):
         self.assertEqual([residue.name for residue in reference.residues(chain)], ["UNK", "MSE"])
 
     def test_real_saved_linear_sample_reproduces_its_table_slice(self):
-        run = HERE.parents[3] / "runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16"
+        run = HERE.parents[2] / "runs/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16"
         source = run / "_work/rfd4/2vzg/A11.task.yaml"
         if not source.exists():
             self.skipTest("Saved linear 2vzg task is unavailable")

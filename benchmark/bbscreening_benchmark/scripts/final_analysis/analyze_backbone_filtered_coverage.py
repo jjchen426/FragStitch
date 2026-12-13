@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[5]
+ROOT = Path(__file__).resolve().parents[4]
 import geometry_quality as quality
 import plot_final_coverage as coverage
 from compact_rmsd import whole_window_rmsds

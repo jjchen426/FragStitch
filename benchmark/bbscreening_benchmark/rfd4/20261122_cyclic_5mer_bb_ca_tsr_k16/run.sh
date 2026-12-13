@@ -4,7 +4,7 @@ here="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 scripts="$here/../../scripts"
 python=/home/junjiechen/miniforge3/envs/chembio/bin/python
 run="$("$python" -c 'from pathlib import Path; import sys,yaml; p=Path(sys.argv[1]).resolve(); print((p.parent / yaml.safe_load(p.read_text())["benchmark"]["output_dir"]).resolve())' "$here/config.yaml")"
-final="$here/../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16"
+final="$here/../../../../final/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16"
 "$python" -B -u "$scripts/benchmark_model/run_benchmark.py" --config "$here/config.yaml" "$@"
 "$python" -B "$scripts/benchmark_model/geometric_filter.py" "$run" --model rfd4 --workers 1
 "$python" -B "$scripts/benchmark_model/export_final.py" --run "$run" --destination "$final"

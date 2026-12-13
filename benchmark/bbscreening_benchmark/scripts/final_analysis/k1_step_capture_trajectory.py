@@ -9,7 +9,7 @@ from atomworks.ml.utils.token import get_token_starts
 from rfproteina.search import vanilla
 
 
-ROOT = Path(__file__).resolve().parents[5]
+ROOT = Path(__file__).resolve().parents[4]
 
 
 def save_raw_trajectories(trajectory_steps, generation_list, model, batch, nsamples,
@@ -46,5 +46,5 @@ def save_raw_trajectories(trajectory_steps, generation_list, model, batch, nsamp
 
 if __name__ == "__main__":
     vanilla._attach_trajectories = save_raw_trajectories
-    runpy.run_path(str(ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model/1_run_rfd4.py"),
+    runpy.run_path(str(ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model/1_run_rfd4.py"),
                    run_name="__main__")

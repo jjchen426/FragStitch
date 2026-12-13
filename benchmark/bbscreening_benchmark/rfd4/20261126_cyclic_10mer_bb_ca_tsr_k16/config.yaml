@@ -5,10 +5,10 @@ benchmark:
   peptide_length: 10
   samples_per_hotspot: 100
   gpu_count: 6
-  pdb_list: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261126_rfd4_lengths/cyclic/pdb_paths.txt
-  inputs_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261126_rfd4_lengths/cyclic/inputs
-  output_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261126_cyclic_10mer_bb_ca_tsr_k16
-  final_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261126_cyclic_10mer_bb_ca_tsr_k16/results/analysis
+  pdb_list: ../../../../runs/bbscreening_benchmark/shared/20261126_rfd4_lengths/cyclic/pdb_paths.txt
+  inputs_dir: ../../../../runs/bbscreening_benchmark/shared/20261126_rfd4_lengths/cyclic/inputs
+  output_dir: ../../../../runs/bbscreening_benchmark/rfd4/20261126_cyclic_10mer_bb_ca_tsr_k16
+  final_dir: ../../../../runs/bbscreening_benchmark/rfd4/20261126_cyclic_10mer_bb_ca_tsr_k16/results/analysis
   hotspot_distance_max_A: 5.0
   require_positive_receptor_sasa: true
   sasa_probe_radius_A: 1.4
@@ -94,8 +94,8 @@ benchmark:
     compile_lengths: auto
     bb_ca_tsr_k: 16
 dataset:
-  source_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261126_rfd4_lengths/cyclic/source_dataset
-  representatives_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261126_rfd4_lengths/cyclic/source_dataset/homology/nonredundant
+  source_dir: ../../../../runs/bbscreening_benchmark/shared/20261126_rfd4_lengths/cyclic/source_dataset
+  representatives_dir: ../../../../runs/bbscreening_benchmark/shared/20261126_rfd4_lengths/cyclic/source_dataset/homology/nonredundant
 selection:
   peptide_length_exclusive_max: 20
   peptide_contact_fraction_min: 0.8

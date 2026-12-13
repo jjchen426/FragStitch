@@ -10,10 +10,10 @@ gpus:
 - 5
 - 6
 - 7
-output_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261124_sampling_validation
+output_dir: ../../../../runs/bbscreening_benchmark/rfd4/20261124_sampling_validation
 native_root: /home/junjiechen/install/RFdiffusion4-proteina
 checkpoint_bundle: /home/junjiechen/install/RFdiffusion4-proteina/.cache/huggingface/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502
-source_dir: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261123_cyclic_5mer_bb_ca_tsr_k1
+source_dir: ../../../../final/bbscreening_benchmark/rfd4/20261123_cyclic_5mer_bb_ca_tsr_k1
 targets:
   3wnf: A39
   3p72: A104

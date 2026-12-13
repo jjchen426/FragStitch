@@ -21,14 +21,14 @@ import numpy as np
 import yaml
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
-sys.path.insert(0, str(ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/benchmark_model"))
+ROOT = HERE.parents[4]
+sys.path.insert(0, str(ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"))
 from benchmark_common import heavy_atoms, read_structure
 from prepare_cyclic import nearest_distances
 from reference import native_runs
 
 STANDARD_AA = frozenset("ACDEFGHIKLMNPQRSTVWY")
-OUT_DIR = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261207_unified_dedup"
+OUT_DIR = ROOT / "runs/bbscreening_benchmark/shared/20261207_unified_dedup"
 STRUCTURAL_PYTHON = Path("/home/junjiechen/install/chaperone/.venv/bin/python")
 LINEAR_MANUAL_EXCLUDE = {"4X2H", "5FPX"}
 SEQ_ID_MIN = 0.30
@@ -110,22 +110,22 @@ def make_blosum62_comparer():
 
 def load_historical_status():
     lin_prep = yaml.safe_load(
-        (ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/preparation.yaml").read_text()
+        (ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/preparation.yaml").read_text()
     )
     lin_cropped = {k.upper() for k in lin_prep["crop"]["retained_regions"].keys()}
     lin_hot_pdbs = {
         r["complex_id"].upper()
-        for r in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv")
+        for r in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/hotspots_mapping.csv")
     }
     lin_fl = lin_hot_pdbs - lin_cropped
 
     cyc_prep = yaml.safe_load(
-        (ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/preparation.yaml").read_text()
+        (ROOT / "runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/preparation.yaml").read_text()
     )
     cyc_cropped = {k.upper() for k in cyc_prep["crop"]["retained_regions"].keys()}
     cyc_sel = {
         r["pdb_id"].upper()
-        for r in read_csv(ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/selection.csv")
+        for r in read_csv(ROOT / "runs/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/selection.csv")
     }
     cyc_fl = cyc_sel - cyc_cropped
     return {"linear": (lin_fl, lin_cropped), "cyclic": (cyc_fl, cyc_cropped)}
@@ -272,7 +272,7 @@ def load_all_and_filter(seq_compare):
     norm_audit_rows = []
 
     # --- 1. LINEAR (170) ---
-    lin_csv = ROOT / "runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/all_complexes.csv"
+    lin_csv = ROOT / "runs/bbscreening_benchmark/shared/20261201_linear_selection/all_complexes.csv"
     for row in read_csv(lin_csv):
         pdb = row["pdb_id"].upper()
         rec_id = f"linear_{pdb}"

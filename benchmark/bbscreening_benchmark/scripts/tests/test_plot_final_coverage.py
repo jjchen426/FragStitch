@@ -11,8 +11,8 @@ import unittest
 import numpy as np
 
 
-ROOT = Path(__file__).resolve().parents[5]
-SOURCE = ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/final_analysis/plot_final_coverage.py"
+ROOT = Path(__file__).resolve().parents[4]
+SOURCE = ROOT / "benchmark/bbscreening_benchmark/scripts/final_analysis/plot_final_coverage.py"
 SPEC = importlib.util.spec_from_file_location("plot_final_coverage", SOURCE)
 plot = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(plot)
@@ -171,7 +171,7 @@ class FinalCoverageTests(unittest.TestCase):
         np.testing.assert_array_equal(counts[:, 0, -1], np.full((5, 4), 3))
 
     def test_existing_linear_5mer_endpoint_matches_exported_coverage(self):
-        directory = ROOT / "final/rfdscreening/bbscreening_benchmark/rfd4/20261116-20161117_old/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16"
+        directory = ROOT / "final/bbscreening_benchmark/rfd4/20261116-20161117_old/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16"
         path = directory / "1czy/complete_rmsd.npz"
         if not path.exists():
             self.skipTest("The local scientific result fixture is unavailable")

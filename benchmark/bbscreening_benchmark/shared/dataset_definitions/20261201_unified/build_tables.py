@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 from Bio.Data.PDBData import protein_letters_3to1_extended
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[5]
+ROOT = HERE.parents[4]
 sys.path.insert(0, str(HERE.parents[2] / "scripts/benchmark_model"))
 sys.path.insert(0, str(ROOT / "dataset/cyclic_targets/homology"))
 from prepare_cyclic import nearest_distances

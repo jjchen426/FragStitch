@@ -4,8 +4,8 @@ from pathlib import Path
 import argparse
 import sys
 
-ROOT = Path(__file__).resolve().parents[5]
-sys.path.insert(0, str(ROOT / "method_development/rfdscreening/bbscreening_benchmark/scripts/final_analysis"))
+ROOT = Path(__file__).resolve().parents[4]
+sys.path.insert(0, str(ROOT / "benchmark/bbscreening_benchmark/scripts/final_analysis"))
 from analyze_backbone_filtered_coverage import main
 
 

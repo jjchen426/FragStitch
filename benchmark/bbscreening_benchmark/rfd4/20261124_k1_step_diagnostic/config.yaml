@@ -1,8 +1,8 @@
 test_id: 20261124_rfd4_k1_step_diagnostic
-output: runs/rfdscreening/bbscreening_benchmark/rfd4/20261124_k1_step_diagnostic
+output: runs/bbscreening_benchmark/rfd4/20261124_k1_step_diagnostic
 target: 1v1t
 hotspot_id: 1v1t_A98
-source_input: runs/rfdscreening/bbscreening_benchmark/rfd4/20261123_linear_5mer_bb_ca_tsr_k1/_work/rfd4/1v1t/input.yaml
+source_input: runs/bbscreening_benchmark/rfd4/20261123_linear_5mer_bb_ca_tsr_k1/_work/rfd4/1v1t/input.yaml
 native_root: /home/junjiechen/install/RFdiffusion4-proteina
 checkpoint_bundle: /home/junjiechen/install/RFdiffusion4-proteina/.cache/huggingface/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502
 samples_per_condition: 100

@@ -212,7 +212,7 @@ def plot(rows, stem):
 
 
 def main():
-    root = (HERE.parents[4] / "runs/rfdscreening/bbscreening_benchmark/rfd4/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16")
+    root = (HERE.parents[3] / "runs/bbscreening_benchmark/rfd4/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16")
     final = common.final_root(root)
     stem = final / "figures/rfd4_crop_comparison"
     stem.parent.mkdir(exist_ok=True)
