@@ -1,0 +1,32 @@
+# All runtime outputs and historical benchmark runs stay outside Git.
+/runs/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Logs and runtime locks
+*.log
+*.log.gz
+*.pid
+*.lock
+
+# Local environments, editor metadata, and secrets
+.venv/
+venv/
+.env
+.env.local
+.DS_Store
+.vscode/
+.idea/
+/.agents/
+/.codex/
+/.claude/
+/configs/machine.json
