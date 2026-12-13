@@ -1,0 +1,51 @@
+output_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261126_fragment_length
+workers: 24
+seed: 20261126
+repeats: 5
+equal_residue_budgets:
+  - 120
+  - 240
+  - 300
+  - 400
+  - 480
+receptor_clash_cutoff_A: 1.8
+receptor_contact_cutoff_A: 5.0
+datasets:
+  cyclic:
+    - label: RFD4_3mer
+      length: 3
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_3mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_4mer
+      length: 4
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_4mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_5mer
+      length: 5
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_6mer
+      length: 6
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_6mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_7mer
+      length: 7
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_7mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_8mer
+      length: 8
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_8mer_bb_ca_tsr_k16_filtered
+  linear:
+    - label: RFD4_3mer
+      length: 3
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_3mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_4mer
+      length: 4
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_4mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_5mer
+      length: 5
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_6mer
+      length: 6
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_6mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_7mer
+      length: 7
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_7mer_bb_ca_tsr_k16_filtered
+    - label: RFD4_8mer
+      length: 8
+      input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_8mer_bb_ca_tsr_k16_filtered

@@ -1,0 +1,204 @@
+benchmark:
+  reference_type: linear
+  model: rfd4
+  seed: 42
+  peptide_length: 4
+  samples_per_hotspot: 100
+  gpu_count: 8
+  pdb_list: /home/tiger/work/rfdscreening_update_20261119/AFscreening/method_development/rfdscreening/20261116_bbscreening/pdb_paths.txt
+  inputs_dir: /home/tiger/work/rfdscreening_update_20261119/AFscreening/runs/rfdscreening/shared/20261122_bbscreening_rfd4_hotspot_changed_linear/inputs_remaining_lengths
+  output_dir: /home/tiger/work/rfdscreening_update_20261119/AFscreening/runs/rfdscreening/20261122_bbscreening_rfd4_hotspot_changed_linear/benchmark_rfd4_4mer
+  final_dir: /home/tiger/work/rfdscreening_update_20261119/AFscreening/runs/rfdscreening/20261122_bbscreening_rfd4_hotspot_changed_linear/benchmark_rfd4_4mer/results/analysis
+  hotspot_distance_max_A: 5.0
+  require_positive_receptor_sasa: true
+  sasa_probe_radius_A: 1.4
+  sasa_sphere_points: 100
+  native_interface_cutoff_A: 5.0
+  crop:
+    spatial_buffer_A: 8.0
+    min_sequence_buffer: 5
+    retained_regions:
+      6b27:
+      - - A
+        - A294
+        - P351
+      5j3q:
+      - - A
+        - E22
+        - R127
+      2vzg:
+      - - B
+        - R247
+        - L279
+      - - B
+        - D353
+        - E372
+      6e5x:
+      - - A
+        - D164
+        - Q248
+      2fka:
+      - - A
+        - F53
+        - M129
+      4qbr:
+      - - A
+        - Q515
+        - T591
+      2xpn:
+      - - A
+        - S103
+        - V191
+      3g2s:
+      - - A
+        - W27
+        - S147
+      4lzf:
+      - - A
+        - G953
+        - P1025
+      3r42:
+      - - A
+        - G5
+        - Y91
+      1v1t:
+      - - B
+        - R197
+        - A272
+      1czy:
+      - - A
+        - V353
+        - L501
+      4oyk:
+      - - A
+        - E64
+        - E179
+      3agy:
+      - - A
+        - T165
+        - P243
+      5nqv:
+      - - A
+        - T61
+        - L179
+      5ei3:
+      - - A
+        - E27
+        - K192
+      4r5i:
+      - - A
+        - P396
+        - Q549
+      3h1z:
+      - - A
+        - G705
+        - L825
+      5crw:
+      - - A
+        - P208
+        - F295
+      1w80:
+      - - A
+        - P691
+        - F825
+      4pge:
+      - - A
+        - G1
+        - L180
+      4dg3:
+      - - E
+        - L40
+        - F350
+      5v3r:
+      - - A
+        - L116
+        - V343
+      5huw:
+      - - C
+        - N75
+        - G365
+      5njc:
+      - - A
+        - V152
+        - A481
+      6g5g:
+      - - B
+        - N1107
+        - E1291
+      5e33:
+      - - A
+        - N102
+        - P116
+      - - A
+        - Q191
+        - F201
+      - - A
+        - P306
+        - V335
+      - - A
+        - D372
+        - Q463
+      - - A
+        - Y489
+        - E581
+      - - A
+        - R624
+        - D633
+      - - A
+        - V662
+        - Q674
+    allowed_spatial_exceptions:
+      6b27:
+      - A:374
+      - A:397
+      - A:398
+  cpu_threads: 4
+  workers: 4
+  analysis_python: /home/tiger/miniforge3/envs/analysis/bin/python
+  disk_reserve_GiB: 50
+  prefixes:
+  - 10
+  - 25
+  - 50
+  - 100
+  recall_thresholds_A:
+  - 2.5
+  - 2.0
+  - 1.5
+  - 1.0
+  rfd4:
+    batch_size: 100
+    root: /home/tiger/apps/RFD4-Proteina
+    script: /home/tiger/apps/RFD4-Proteina/run.sh
+    checkpoint_bundle: /home/tiger/model_weights/rfd4/a06e2509c7033b010fc43614e9fd840303588502
+    recycle_strategy: medium/front_loaded
+    compile_lengths: auto
+  boltzgen:
+    root: /home/tiger/apps/boltzgen
+    python: /home/tiger/miniforge3/envs/bg/bin/python
+    checkpoint: /home/tiger/model_weights/boltzgen/boltzgen1_diverse.ckpt
+    moldir: /home/tiger/model_weights/boltzgen/mols
+    sampling_steps: 500
+    recycling_steps: 3
+  rfd:
+    root: /home/tiger/apps/RFdiffusion
+    python: /home/tiger/miniforge3/envs/SE3nv/bin/python
+    checkpoint: /home/tiger/model_weights/rfd1/Complex_base_ckpt.pt
+    diffusion_steps: 50
+  runtime_environment:
+    rfd:
+      LD_LIBRARY_PATH_prefix:
+      - /home/tiger/miniforge3/envs/SE3nv/lib/python3.9/site-packages/nvidia/cusparse/lib
+      - /home/tiger/miniforge3/envs/SE3nv/lib/python3.9/site-packages/nvidia/cuda_runtime/lib
+      - /home/tiger/miniforge3/envs/SE3nv/lib/python3.9/site-packages/torch/lib
+      DGLBACKEND: pytorch
+  gpu_packing:
+    enabled: true
+    max_jobs_per_gpu: 3
+    max_workers: 24
+    headroom_mib: 8192
+    memory_factor: 1.35
+    size_bucket: 32
+    poll_seconds: 5
+    utilization_target: 85
+    rfd_calibration_designs: 1

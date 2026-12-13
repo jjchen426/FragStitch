@@ -1,0 +1,12 @@
+{
+  "dataset": "dataset/cyclic_targets",
+  "legacy_selection": "runs/rfdscreening/bbscreening_benchmark/shared/20261117_cyclic_dataset/inputs/selection.csv",
+  "output_dir": "runs/rfdscreening/bbscreening_benchmark/shared/20261201_cyclic_selection",
+  "selection": {
+    "experimental_method": "X-RAY DIFFRACTION",
+    "resolution_exclusive_max_A": 4.0,
+    "peptide_length_max": 20,
+    "contact_distance_max_A": 5.0,
+    "peptide_contact_fraction_min": 0.8
+  }
+}

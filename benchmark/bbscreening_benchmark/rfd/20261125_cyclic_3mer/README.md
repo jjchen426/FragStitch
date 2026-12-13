@@ -1,0 +1,14 @@
+# 20261125_cyclic_3mer
+
+本实验使用24靶点、588热点，生成长度3，seed 42，每热点100个样本。`config.yaml`保存完整声明条件，`run.sh`顺序完成生成、运行内分析、几何筛选和final导出。
+
+原人工配置与当时说明保存在`merlin/original_definition/`；现有运行的settings、run及原生任务继续记录实际执行事实。目录整理保留已有样本、参数和分析数值。独立复现时将配置中的输出目录指定为新的运行目录。
+
+- `runs/rfdscreening/bbscreening_benchmark/rfd/20261125_cyclic_3mer`（预定运行位置）
+- `final/rfdscreening/bbscreening_benchmark/rfd/20261125_cyclic_3mer`（预定导出位置）
+- `final/rfdscreening/bbscreening_benchmark/rfd/20261125_cyclic_3mer_filtered`（预定导出位置）
+- [公共运行说明](../../scripts/benchmark_model/README.md)
+
+```bash
+bash run.sh
+```

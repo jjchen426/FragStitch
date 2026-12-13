@@ -1,0 +1,44 @@
+# Historical dataset selection and supplement export settings.
+experiment_id: 20261116_bbscreening
+dataset:
+  source_dir: /home/junjiechen/work/Dpep_benchmark/dataset/00_compressed/PepSet_dimer
+  peptide_chain: L
+  metadata: ../../../doc/project/AFscreening/reports/data/20260923_pepset_diverse_targets/source/rcsb_metadata.json
+  annotations: ../../../doc/project/AFscreening/reports/data/20260923_pepset_diverse_targets/targets.csv
+  original_inventory: ../../../doc/project/AFscreening/reports/data/20260923_pepset_diverse_targets/source/dataset_scan.json
+  af3_results: /home/junjiechen/work/Dpep_benchmark/01_structure_prediction/summary/src/processed/af3_msa_template.csv
+selection:
+  experimental_method: X-RAY DIFFRACTION
+  require_continuous_receptor: true
+  require_continuous_peptide: true
+  peptide_cys_scope: full_entity
+  allow_receptor_cys: true
+  allow_missing_sidechains: true
+  af3_priority: any_model_pass
+  af3_seeds:
+  - 42
+  - 43
+  - 44
+  af3_iptm_min: 0.7
+  af3_peptide_plddt_min: 0.7
+  af3_backbone_rmsd_max_A: 2.5
+  interface_cutoff_A: 5.0
+  sasa_probe_radius_A: 1.4
+  sasa_sphere_points: 100
+  sasa_min_A2: 0.0
+  primary_window_length: 5
+  window_lengths:
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+execution:
+  workers: 4
+  output_dir: ../../../runs/rfdscreening/20261116_bbscreening
+  final_dir: ../../../final/rfdscreening/20261116_bbscreening
+dataset_supplement:
+  output_dir: ../../../dataset/pepset/merge_sup
+  internal_missing_exclusion_radius_A: 8.0
+  max_covalent_bond_A: 2.0

@@ -1,0 +1,44 @@
+benchmark:
+  reference_type: linear
+  model: rfd4
+  seed: 42
+  peptide_length: 5
+  samples_per_hotspot: 100
+  gpu_count: 8
+  bundle:
+    manifest: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified_71_merlin_pack/dataset_manifest.csv
+    peptide_type: all
+    targets_file: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified_71_merlin_pack/merlin_recompute_targets.txt
+    only_merlin_recompute: true
+  inputs_dir: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_merlin6/readiness_all50/inputs
+  output_dir: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_merlin6/readiness_all50/rfd4
+  final_dir: /home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_merlin6/readiness_all50/rfd4/results/analysis
+  hotspot_distance_max_A: 5.0
+  require_positive_receptor_sasa: true
+  sasa_probe_radius_A: 1.4
+  sasa_sphere_points: 100
+  native_interface_cutoff_A: 5.0
+  crop: {}
+  cpu_threads: 4
+  workers: 4
+  analysis_python: /home/junjiechen/miniforge3/envs/chembio/bin/python
+  disk_reserve_GiB: 50
+  prefixes:
+  - 10
+  - 25
+  - 50
+  - 100
+  recall_thresholds_A:
+  - 2.5
+  - 2.0
+  - 1.5
+  - 1.0
+  rfd4:
+    root: /home/junjiechen/install/RFdiffusion4-proteina
+    script: /home/junjiechen/install/RFdiffusion4-proteina/run.sh
+    checkpoint_bundle: /home/junjiechen/install/RFdiffusion4-proteina/.cache/huggingface/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502
+    recycle_strategy: medium/front_loaded
+    compile_lengths: auto
+    batch_size: 100
+    receptor_coordinate_atoms: backbone
+    bb_ca_tsr_k: 16

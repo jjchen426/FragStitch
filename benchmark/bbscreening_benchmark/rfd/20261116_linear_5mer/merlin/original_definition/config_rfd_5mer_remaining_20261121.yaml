@@ -1,0 +1,191 @@
+benchmark:
+  output_dir: ../../../runs/rfdscreening/20261116_bbscreening/benchmark_model_5mer/_work/migration/benchmark_model_5mer_rfd_remaining_20261121
+  peptide_length: 5
+  hotspot_distance_max_A: 5.0
+  require_positive_receptor_sasa: true
+  crop:
+    spatial_buffer_A: 8.0
+    min_sequence_buffer: 5
+    exceptions:
+    - 6b27
+    deletions:
+      6b27:
+      - G352-
+      5j3q:
+      - -P21
+      2vzg:
+      - N280-C352
+      6e5x:
+      - -E163
+      - L249-
+      2fka:
+      - -G52
+      4qbr:
+      - -C514
+      - Y592-
+      2xpn:
+      - -M102
+      3g2s:
+      - -D26
+      4lzf:
+      - D1026-
+      3r42:
+      - P92-
+      1v1t:
+      - -E196
+      1czy:
+      - -G352
+      4oyk:
+      - -G63
+      3agy:
+      - H244-
+      5nqv:
+      - -F60
+      5ei3:
+      - I193-
+      4r5i:
+      - -T395
+      - V550-
+      3h1z:
+      - F826-
+      5crw:
+      - P296-
+      1w80:
+      - F826-
+      4pge:
+      - R181-
+      4dg3:
+      - -Q39
+      5v3r:
+      - -S115
+      - N344-
+      5huw:
+      - R366-
+      5njc:
+      - -R151
+      6g5g:
+      - -K1106
+      5e33:
+      - -S101
+      - N117-S190
+      - K202-G305
+      - N336-P371
+      - D464-W488
+      - A582-R623
+      - V634-T661
+      - P675-
+  samples_per_hotspot: 100
+  batch_size: 100
+  num_of_batch: 1
+  budget_definition: backbone_generations
+  generated_cys: allow
+  seed: 42
+  cpu_threads: 4
+  workers: 4
+  analysis_python: /home/junjiechen/miniforge3/envs/chembio/bin/python
+  disk_reserve_GiB: 50
+  prefixes:
+  - 10
+  - 25
+  - 50
+  - 100
+  recall_thresholds_A:
+  - 2.5
+  - 2.0
+  - 1.5
+  - 1.0
+  primary_metric: interface_residue_coverage
+  native_interface_cutoff_A: 5.0
+  rfd4:
+    retest_complexes:
+    - 6b27
+    - 4pge
+    - 4dg3
+    - 5v3r
+    - 5huw
+    - 5njc
+    - 6g5g
+    - 5e33
+    batch_size: 100
+    root: /home/junjiechen/install/RFdiffusion4-proteina
+    script: /home/junjiechen/install/RFdiffusion4-proteina/run.sh
+    checkpoint_bundle: /home/junjiechen/install/RFdiffusion4-proteina/.cache/huggingface/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502
+    recycle_strategy: medium/front_loaded
+    compile_lengths: auto
+    retest_on_free_gpus:
+    - 2vzg
+    - 4lzf
+    - 1v1t
+    - 2fka
+    - 4qbr
+    - 3agy
+    - 6e5x
+    - 3r42
+    - 2xpn
+    - 5j3q
+    - 4oyk
+    - 5nqv
+    - 3g2s
+    - 3h1z
+    - 1czy
+    - 4r5i
+    - 5ei3
+  boltzgen:
+    root: /home/junjiechen/install/boltz/boltzgen
+    python: /home/junjiechen/miniforge3/envs/bg/bin/python
+    checkpoint: /home/junjiechen/model_weights/boltzgen/models--boltzgen--boltzgen-1/snapshots/c1be29e1f82ffcc72264f64b993c43fb4e0d17f0/boltzgen1_diverse.ckpt
+    moldir: /home/junjiechen/model_weights/boltz/mols
+    sampling_steps: 500
+    recycling_steps: 3
+  rfd:
+    root: /home/junjiechen/install/RFdiffusion
+    python: /home/junjiechen/miniforge3/envs/SE3nv/bin/python
+    checkpoint: /home/junjiechen/install/RFdiffusion/models/Complex_base_ckpt.pt
+    diffusion_steps: 50
+  sasa_probe_radius_A: 1.4
+  sasa_sphere_points: 100
+  pdb_list: pdb_paths.txt
+  final_dir: ../../../runs/rfdscreening/20261116_bbscreening/benchmark_model_5mer/_work/migration/benchmark_model_5mer_rfd_remaining_20261121/results/review
+  reused_full_length_complexes:
+  - 1f47
+  - 1jd5
+  - 1lb6
+  - 1ywo
+  - 2cny
+  - 2hpl
+  - 2o9v
+  - 2qos
+  - 2v8c
+  - 2xcb
+  - 2ymt
+  - 3emw
+  - 3i5r
+  - 3obq
+  - 3plu
+  - 3shb
+  - 4j2c
+  - 4lk9
+  - 4m5s
+  - 4nxr
+  - 4xc2
+  - 5d94
+  - 5fml
+  - 5i7z
+  - 5lyn
+  - 5wfv
+  - 5xhz
+  - 6h7b
+  model: rfd
+  reference_type: linear
+  inputs_dir: ../../../runs/rfdscreening/20261116_bbscreening/benchmark_model_5mer/_work/migration/benchmark_model_5mer_rfd_remaining_20261121/_work/inputs
+  gpu_packing:
+    enabled: true
+    max_jobs_per_gpu: 3
+    max_workers: 24
+    headroom_mib: 8192
+    memory_factor: 1.35
+    size_bucket: 32
+    poll_seconds: 5
+    utilization_target: 85
+    rfd_calibration_designs: 1
+  gpu_count: 8

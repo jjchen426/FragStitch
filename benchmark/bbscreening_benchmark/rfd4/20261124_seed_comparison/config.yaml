@@ -1,0 +1,17 @@
+group: seed
+output_dir: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261124_seed_comparison
+work_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261124_seed_comparison
+datasets:
+  linear:
+  - label: RFD4_k16_seed42
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16_filtered
+    k: 16
+    seed: 42
+  - label: RFD4_k16_seed142
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261125_linear_5mer_bb_ca_tsr_k16_seed142_filtered
+    k: 16
+    seed: 142

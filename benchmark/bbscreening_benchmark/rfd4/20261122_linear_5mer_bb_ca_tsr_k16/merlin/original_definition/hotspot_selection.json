@@ -1,0 +1,4539 @@
+{
+  "dataset": "linear",
+  "owner": "junjiechen",
+  "source_config": "/home/junjiechen/work/AFscreening/method_development/rfdscreening/20261116_bbscreening/config.yaml",
+  "source_inputs": "/home/junjiechen/work/AFscreening/runs/rfdscreening/shared/20261116_bbscreening/inputs",
+  "records": [
+    {
+      "complex_id": "1czy",
+      "hotspot_id": "A62",
+      "native_label": "A:TYR395",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.5884344689406342,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1czy",
+      "hotspot_id": "A68",
+      "native_label": "A:THR401",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.659118478854128,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1czy",
+      "hotspot_id": "A115",
+      "native_label": "A:ARG448",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CZ",
+        "NE",
+        "NH1",
+        "NH2"
+      ],
+      "distance_A": 3.587972129211709,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1czy",
+      "hotspot_id": "A131",
+      "native_label": "A:ASN464",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "ND2",
+        "OD1"
+      ],
+      "distance_A": 4.658106696931706,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1czy",
+      "hotspot_id": "A132",
+      "native_label": "A:ILE465",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.3354388017171006,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1czy",
+      "hotspot_id": "A136",
+      "native_label": "A:CYS469",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "SG"
+      ],
+      "distance_A": 4.673262029888758,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1f47",
+      "hotspot_id": "A12",
+      "native_label": "B:ILE12",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.003982392568678,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1f47",
+      "hotspot_id": "A44",
+      "native_label": "B:ILE44",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.498541124526051,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1f47",
+      "hotspot_id": "A63",
+      "native_label": "B:ASN63",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "ND2",
+        "OD1"
+      ],
+      "distance_A": 3.4945198525691614,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1f47",
+      "hotspot_id": "A69",
+      "native_label": "B:THR69",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.814567166423166,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1f47",
+      "hotspot_id": "A83",
+      "native_label": "B:THR83",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.226756912811525,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1jd5",
+      "hotspot_id": "A42",
+      "native_label": "A:THR255",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.458159192402802,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1jd5",
+      "hotspot_id": "A48",
+      "native_label": "A:VAL261",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CG1",
+        "CG2"
+      ],
+      "distance_A": 3.754352540718572,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1lb6",
+      "hotspot_id": "A103",
+      "native_label": "A:ILE449",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.559470363978694,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1lb6",
+      "hotspot_id": "A127",
+      "native_label": "A:TYR473",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.4095473306584267,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1lb6",
+      "hotspot_id": "A129",
+      "native_label": "A:THR475",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 2.533109946291317,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1lb6",
+      "hotspot_id": "A130",
+      "native_label": "A:PHE476",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ"
+      ],
+      "distance_A": 4.099626446397281,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1v1t",
+      "hotspot_id": "A102",
+      "native_label": "B:ILE212",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.0844685117536828,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1v1t",
+      "hotspot_id": "A109",
+      "native_label": "B:THR219",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.572895472236381,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1w80",
+      "hotspot_id": "A36",
+      "native_label": "A:LEU726",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CD1",
+        "CD2",
+        "CG"
+      ],
+      "distance_A": 3.593417454179239,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1w80",
+      "hotspot_id": "A53",
+      "native_label": "A:ASN743",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "ND2",
+        "OD1"
+      ],
+      "distance_A": 3.2183693075842013,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1w80",
+      "hotspot_id": "A54",
+      "native_label": "A:LYS744",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 3.9255259520222268,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1w80",
+      "hotspot_id": "A91",
+      "native_label": "A:ALA781",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB"
+      ],
+      "distance_A": 3.621211537593461,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1ywo",
+      "hotspot_id": "A9",
+      "native_label": "A:TYR13",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 4.110083819096635,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "1ywo",
+      "hotspot_id": "A52",
+      "native_label": "A:TYR56",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.7518161275782935,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A1",
+      "native_label": "A:ASP22",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "OD1",
+        "OD2"
+      ],
+      "distance_A": 4.836782504930314,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A3",
+      "native_label": "A:THR24",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.719737916452569,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A5",
+      "native_label": "A:SER26",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG"
+      ],
+      "distance_A": 4.660645127018361,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A7",
+      "native_label": "A:ILE28",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.734497544618645,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A23",
+      "native_label": "A:ILE44",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.81275727000815,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A41",
+      "native_label": "A:ILE62",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.144180739301797,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A64",
+      "native_label": "A:ILE85",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.321965409394199,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A81",
+      "native_label": "A:LYS102",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 3.6246402580118193,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A89",
+      "native_label": "A:THR110",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.6059891445812156,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A108",
+      "native_label": "A:THR129",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.4031486461394875,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A110",
+      "native_label": "A:ASP131",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "OD1",
+        "OD2"
+      ],
+      "distance_A": 2.97945649406062,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A111",
+      "native_label": "A:THR132",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.396382487294386,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A112",
+      "native_label": "A:TYR133",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.657096936095628,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A114",
+      "native_label": "A:ILE135",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.6677641690817575,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A115",
+      "native_label": "A:THR136",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 2.8353442471770527,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A121",
+      "native_label": "A:TYR142",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.4143090076910156,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2cny",
+      "hotspot_id": "A122",
+      "native_label": "A:GLN143",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "NE2",
+        "OE1"
+      ],
+      "distance_A": 2.9243915606498425,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2fka",
+      "hotspot_id": "A94",
+      "native_label": "A:ILE95",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.4953181543315885,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2fka",
+      "hotspot_id": "A95",
+      "native_label": "A:ILE96",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.040228830153066,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2fka",
+      "hotspot_id": "A103",
+      "native_label": "A:SER104",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG"
+      ],
+      "distance_A": 3.751374414797862,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2fka",
+      "hotspot_id": "A105",
+      "native_label": "A:TYR106",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.5817508288545103,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2hpl",
+      "hotspot_id": "A26",
+      "native_label": "A:THR37",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.6200526239268935,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2hpl",
+      "hotspot_id": "A27",
+      "native_label": "A:TYR38",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.1009421149063723,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2hpl",
+      "hotspot_id": "A39",
+      "native_label": "A:LYS50",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 3.629718446381207,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2hpl",
+      "hotspot_id": "A40",
+      "native_label": "A:TYR51",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.6128539964964013,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2hpl",
+      "hotspot_id": "A42",
+      "native_label": "A:SER53",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG"
+      ],
+      "distance_A": 3.235531022877082,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2hpl",
+      "hotspot_id": "A43",
+      "native_label": "A:ILE54",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.8036705956220747,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2o9v",
+      "hotspot_id": "A14",
+      "native_label": "A:ASN831",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "ND2",
+        "OD1"
+      ],
+      "distance_A": 4.779415131582527,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2o9v",
+      "hotspot_id": "A54",
+      "native_label": "A:ILE871",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.762122937916834,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2o9v",
+      "hotspot_id": "A58",
+      "native_label": "A:THR875",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.553166615851275,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2o9v",
+      "hotspot_id": "A59",
+      "native_label": "A:TYR876",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.654537247807987,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2qos",
+      "hotspot_id": "A44",
+      "native_label": "C:THR53",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.8384093059495368,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2qos",
+      "hotspot_id": "A59",
+      "native_label": "C:THR68",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.6709023413869226,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2qos",
+      "hotspot_id": "A62",
+      "native_label": "C:LYS71",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 4.913835365577484,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2qos",
+      "hotspot_id": "A74",
+      "native_label": "C:TYR83",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 4.376247022278335,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2qos",
+      "hotspot_id": "A122",
+      "native_label": "C:TYR131",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 4.1961053370953385,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2v8c",
+      "hotspot_id": "A6",
+      "native_label": "A:TYR6",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.618222679605385,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2v8c",
+      "hotspot_id": "A29",
+      "native_label": "A:TYR29",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.1028325768561844,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2v8c",
+      "hotspot_id": "A133",
+      "native_label": "A:TYR133",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.8408509288591715,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2vzg",
+      "hotspot_id": "A6",
+      "native_label": "B:THR252",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.74161609468422,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2vzg",
+      "hotspot_id": "A21",
+      "native_label": "B:THR267",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.4369239153638547,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2vzg",
+      "hotspot_id": "A116",
+      "native_label": "B:TYR362",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.303887104608751,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2vzg",
+      "hotspot_id": "A120",
+      "native_label": "B:THR366",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.861461097242268,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2xcb",
+      "hotspot_id": "A14",
+      "native_label": "A:TYR40",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.6330636148790676,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2xcb",
+      "hotspot_id": "A21",
+      "native_label": "A:TYR47",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.992321506790338,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2xcb",
+      "hotspot_id": "A67",
+      "native_label": "A:TYR93",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.7327814026540573,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2xpn",
+      "hotspot_id": "A75",
+      "native_label": "A:ASP128",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "OD1",
+        "OD2"
+      ],
+      "distance_A": 4.7829254646084545,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2xpn",
+      "hotspot_id": "A109",
+      "native_label": "A:ILE162",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.7978969180324,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2xpn",
+      "hotspot_id": "A111",
+      "native_label": "A:TYR164",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.7998185482993776,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2xpn",
+      "hotspot_id": "A115",
+      "native_label": "A:ILE168",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.600299154237047,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2xpn",
+      "hotspot_id": "A135",
+      "native_label": "A:THR188",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.718716176316768,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2ymt",
+      "hotspot_id": "A50",
+      "native_label": "A:CYS713",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "SG"
+      ],
+      "distance_A": 4.32477675724424,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2ymt",
+      "hotspot_id": "A54",
+      "native_label": "A:VAL717",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CG1",
+        "CG2"
+      ],
+      "distance_A": 2.7214189313665034,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2ymt",
+      "hotspot_id": "A56",
+      "native_label": "A:LYS719",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 2.5878676550395707,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2ymt",
+      "hotspot_id": "A57",
+      "native_label": "A:SER720",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG"
+      ],
+      "distance_A": 4.835665931389388,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2ymt",
+      "hotspot_id": "A61",
+      "native_label": "A:GLN724",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "NE2",
+        "OE1"
+      ],
+      "distance_A": 4.311991883109243,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2ymt",
+      "hotspot_id": "A94",
+      "native_label": "A:LEU757",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CD1",
+        "CD2",
+        "CG"
+      ],
+      "distance_A": 3.8759367899902593,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2ymt",
+      "hotspot_id": "A96",
+      "native_label": "A:LEU759",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CD1",
+        "CD2",
+        "CG"
+      ],
+      "distance_A": 3.8288391191064686,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "2ymt",
+      "hotspot_id": "A110",
+      "native_label": "A:ILE773",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.211704880449245,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3agy",
+      "hotspot_id": "A5",
+      "native_label": "A:ARG169",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CZ",
+        "NE",
+        "NH1",
+        "NH2"
+      ],
+      "distance_A": 4.688223650808481,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3agy",
+      "hotspot_id": "A18",
+      "native_label": "A:LYS182",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 3.037088902221995,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3agy",
+      "hotspot_id": "A21",
+      "native_label": "A:ILE185",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.6238065621663575,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3agy",
+      "hotspot_id": "A23",
+      "native_label": "A:HIS187",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD2",
+        "CE1",
+        "CG",
+        "ND1",
+        "NE2"
+      ],
+      "distance_A": 4.244988221420645,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3agy",
+      "hotspot_id": "A39",
+      "native_label": "A:ILE203",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.110048539859353,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3agy",
+      "hotspot_id": "A59",
+      "native_label": "A:GLU223",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 4.628493599433839,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3agy",
+      "hotspot_id": "A71",
+      "native_label": "A:ILE235",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.313705367778377,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3g2s",
+      "hotspot_id": "A94",
+      "native_label": "A:ILE95",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.5436007111411407,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3g2s",
+      "hotspot_id": "A101",
+      "native_label": "A:TYR102",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.609345924125314,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3g2s",
+      "hotspot_id": "A133",
+      "native_label": "A:GLU134",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 4.106057598232155,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3g2s",
+      "hotspot_id": "A143",
+      "native_label": "A:ILE144",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.109236790451482,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A47",
+      "native_label": "A:THR751",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.685071776777217,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A49",
+      "native_label": "A:PHE753",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ"
+      ],
+      "distance_A": 3.0204696654659524,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A51",
+      "native_label": "A:ILE755",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.116852802809449,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A53",
+      "native_label": "A:PHE757",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ"
+      ],
+      "distance_A": 4.002354057301776,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A64",
+      "native_label": "A:THR768",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.674995102037553,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A67",
+      "native_label": "A:ALA771",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB"
+      ],
+      "distance_A": 4.7984585024776445,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A68",
+      "native_label": "A:ILE772",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.8289002888856585,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A70",
+      "native_label": "A:THR774",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.4214834502010967,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A101",
+      "native_label": "A:VAL805",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CG1",
+        "CG2"
+      ],
+      "distance_A": 3.727170106126094,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A103",
+      "native_label": "A:VAL807",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CG1",
+        "CG2"
+      ],
+      "distance_A": 4.358609067122216,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3h1z",
+      "hotspot_id": "A111",
+      "native_label": "A:TYR815",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.3125680370371238,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3i5r",
+      "hotspot_id": "A11",
+      "native_label": "A:TYR12",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.5061148013149843,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3i5r",
+      "hotspot_id": "A12",
+      "native_label": "A:ASP13",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "OD1",
+        "OD2"
+      ],
+      "distance_A": 3.8424708196679926,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3i5r",
+      "hotspot_id": "A13",
+      "native_label": "A:TYR14",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.617428230110448,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3i5r",
+      "hotspot_id": "A16",
+      "native_label": "A:GLU17",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [],
+      "distance_A": 4.531068417051325,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3i5r",
+      "hotspot_id": "A50",
+      "native_label": "A:GLU51",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 4.640659866872383,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3i5r",
+      "hotspot_id": "A52",
+      "native_label": "A:ILE53",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.821836731206607,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3i5r",
+      "hotspot_id": "A71",
+      "native_label": "A:THR72",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.791194402823469,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3i5r",
+      "hotspot_id": "A72",
+      "native_label": "A:TYR73",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.633310084285555,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3obq",
+      "hotspot_id": "A54",
+      "native_label": "A:THR58",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.595099303218202,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3obq",
+      "hotspot_id": "A59",
+      "native_label": "A:TYR63",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.5054122439450683,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3obq",
+      "hotspot_id": "A63",
+      "native_label": "A:THR67",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.518924097614387,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3obq",
+      "hotspot_id": "A64",
+      "native_label": "A:TYR68",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.3583163936710907,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3obq",
+      "hotspot_id": "A66",
+      "native_label": "A:ILE70",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.6607887128322494,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3obq",
+      "hotspot_id": "A88",
+      "native_label": "A:THR92",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.7391214208688117,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3plu",
+      "hotspot_id": "A16",
+      "native_label": "A:ARG15",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CZ",
+        "NE",
+        "NH1",
+        "NH2"
+      ],
+      "distance_A": 4.470002796419707,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3plu",
+      "hotspot_id": "A30",
+      "native_label": "A:LYS29",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 3.8955387303940396,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3r42",
+      "hotspot_id": "A8",
+      "native_label": "A:ALA12",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB"
+      ],
+      "distance_A": 4.680291123423841,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3r42",
+      "hotspot_id": "A20",
+      "native_label": "A:ILE24",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.5879896878335638,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3r42",
+      "hotspot_id": "A45",
+      "native_label": "A:THR49",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 2.9066919341409396,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3r42",
+      "hotspot_id": "A62",
+      "native_label": "A:TYR66",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.882096727285398,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3shb",
+      "hotspot_id": "A19",
+      "native_label": "A:CYS329",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "SG"
+      ],
+      "distance_A": 2.9942873943561272,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3shb",
+      "hotspot_id": "A20",
+      "native_label": "A:ALA330",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB"
+      ],
+      "distance_A": 4.946840810052411,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3shb",
+      "hotspot_id": "A32",
+      "native_label": "A:LYS342",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 4.958821735049565,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3shb",
+      "hotspot_id": "A36",
+      "native_label": "A:CYS346",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "SG"
+      ],
+      "distance_A": 2.9714864966881476,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3shb",
+      "hotspot_id": "A57",
+      "native_label": "A:SER367",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG"
+      ],
+      "distance_A": 4.379358172152626,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3shb",
+      "hotspot_id": "A58",
+      "native_label": "A:GLU368",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 2.677726274285704,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3shb",
+      "hotspot_id": "A59",
+      "native_label": "A:ASP369",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "OD1",
+        "OD2"
+      ],
+      "distance_A": 3.3634030385905267,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "3shb",
+      "hotspot_id": "A60",
+      "native_label": "A:GLU370",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 4.87806027023037,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4j2c",
+      "hotspot_id": "A4",
+      "native_label": "A:GLU4",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 3.291433730154686,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4j2c",
+      "hotspot_id": "A67",
+      "native_label": "A:THR67",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.434133078376551,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4j2c",
+      "hotspot_id": "A70",
+      "native_label": "A:ILE70",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.39389540204173,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lk9",
+      "hotspot_id": "A52",
+      "native_label": "A:CYS241",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "SG"
+      ],
+      "distance_A": 3.668743790454708,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lk9",
+      "hotspot_id": "A53",
+      "native_label": "A:LEU242",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CD1",
+        "CD2",
+        "CG"
+      ],
+      "distance_A": 3.673631173648223,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lk9",
+      "hotspot_id": "A71",
+      "native_label": "A:ILE260",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.461393649962396,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lk9",
+      "hotspot_id": "A73",
+      "native_label": "A:CYS262",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "SG"
+      ],
+      "distance_A": 4.307159736996068,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lk9",
+      "hotspot_id": "A74",
+      "native_label": "A:LYS263",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 2.847446926634455,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lk9",
+      "hotspot_id": "A88",
+      "native_label": "A:ASN277",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "ND2",
+        "OD1"
+      ],
+      "distance_A": 4.891938879421941,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lk9",
+      "hotspot_id": "A113",
+      "native_label": "A:LYS302",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 4.192145751282984,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lk9",
+      "hotspot_id": "A115",
+      "native_label": "A:MET304",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "SD"
+      ],
+      "distance_A": 4.6469588980321275,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lk9",
+      "hotspot_id": "A116",
+      "native_label": "A:TRP305",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE2",
+        "CE3",
+        "CG",
+        "CH2",
+        "CZ2",
+        "CZ3",
+        "NE1"
+      ],
+      "distance_A": 4.448736562216291,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lzf",
+      "hotspot_id": "A11",
+      "native_label": "A:THR963",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 2.8701644552185503,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lzf",
+      "hotspot_id": "A42",
+      "native_label": "A:TYR994",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.9249112807057918,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lzf",
+      "hotspot_id": "A44",
+      "native_label": "A:TYR996",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.2459288347097197,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4lzf",
+      "hotspot_id": "A53",
+      "native_label": "A:THR1005",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.971969529271071,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4m5s",
+      "hotspot_id": "A66",
+      "native_label": "A:THR132",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 4.914505977206661,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4m5s",
+      "hotspot_id": "A67",
+      "native_label": "A:ILE133",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.819942530777729,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4m5s",
+      "hotspot_id": "A68",
+      "native_label": "A:THR134",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.9845308381288764,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4nxr",
+      "hotspot_id": "A20",
+      "native_label": "A:ASP856",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "OD1",
+        "OD2"
+      ],
+      "distance_A": 4.611419521145305,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4nxr",
+      "hotspot_id": "A21",
+      "native_label": "A:THR857",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.771154862903405,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4nxr",
+      "hotspot_id": "A22",
+      "native_label": "A:TYR858",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.4082618737415116,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4oyk",
+      "hotspot_id": "A72",
+      "native_label": "A:ILE78",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.7184363649254517,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4oyk",
+      "hotspot_id": "A76",
+      "native_label": "A:TYR82",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.5864098669777764,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4oyk",
+      "hotspot_id": "A87",
+      "native_label": "A:ARG93",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CZ",
+        "NE",
+        "NH1",
+        "NH2"
+      ],
+      "distance_A": 3.690418539949093,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4oyk",
+      "hotspot_id": "A88",
+      "native_label": "A:TYR94",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.285365276495143,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4oyk",
+      "hotspot_id": "A89",
+      "native_label": "A:TRP95",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE2",
+        "CE3",
+        "CG",
+        "CH2",
+        "CZ2",
+        "CZ3",
+        "NE1"
+      ],
+      "distance_A": 3.8401299457179827,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4oyk",
+      "hotspot_id": "A99",
+      "native_label": "A:PHE105",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ"
+      ],
+      "distance_A": 5.293091062885656,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4oyk",
+      "hotspot_id": "A118",
+      "native_label": "A:TYR124",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.602591428402616,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A59",
+      "native_label": "A:TYR533",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.2104244267697704,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A60",
+      "native_label": "A:GLN534",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "NE2",
+        "OE1"
+      ],
+      "distance_A": 2.99414729096616,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A61",
+      "native_label": "A:SER535",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG"
+      ],
+      "distance_A": 3.8556362639647435,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A62",
+      "native_label": "A:TYR536",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.0304720754364354,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A70",
+      "native_label": "A:ARG544",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CZ",
+        "NE",
+        "NH1",
+        "NH2"
+      ],
+      "distance_A": 2.708621420575417,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A75",
+      "native_label": "A:CYS549",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "SG"
+      ],
+      "distance_A": 3.1982384213813657,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A101",
+      "native_label": "A:ALA575",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB"
+      ],
+      "distance_A": 3.230015634637085,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A102",
+      "native_label": "A:ILE576",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.9980338918023195,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A103",
+      "native_label": "A:LYS577",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 4.395742826872383,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4qbr",
+      "hotspot_id": "A104",
+      "native_label": "A:GLU578",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 2.5929676048882646,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4r5i",
+      "hotspot_id": "A18",
+      "native_label": "A:ILE401",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.9717333747370316,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4r5i",
+      "hotspot_id": "A19",
+      "native_label": "A:GLU402",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 4.222750407021474,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4r5i",
+      "hotspot_id": "A20",
+      "native_label": "A:THR403",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.3498962670506685,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4r5i",
+      "hotspot_id": "A25",
+      "native_label": "A:MET408",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "SD"
+      ],
+      "distance_A": 4.303658908417349,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4r5i",
+      "hotspot_id": "A26",
+      "native_label": "A:THR409",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 2.5938590940912727,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4r5i",
+      "hotspot_id": "A45",
+      "native_label": "A:THR428",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.342460470970449,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4r5i",
+      "hotspot_id": "A54",
+      "native_label": "A:THR437",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.0590326902470317,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4r5i",
+      "hotspot_id": "A55",
+      "native_label": "A:ILE438",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.6476400589970486,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4r5i",
+      "hotspot_id": "A89",
+      "native_label": "A:ILE472",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.478456653803853,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4xc2",
+      "hotspot_id": "A5",
+      "native_label": "A:TYR5",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.869571552510692,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4xc2",
+      "hotspot_id": "A21",
+      "native_label": "A:ILE21",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.5518866817509815,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4xc2",
+      "hotspot_id": "A25",
+      "native_label": "A:TYR25",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.746378251057947,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4xc2",
+      "hotspot_id": "A31",
+      "native_label": "A:VAL31",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CG1",
+        "CG2"
+      ],
+      "distance_A": 3.6338090208485085,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4xc2",
+      "hotspot_id": "A32",
+      "native_label": "A:ILE32",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.800919888658534,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4xc2",
+      "hotspot_id": "A45",
+      "native_label": "A:ASP45",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "OD1",
+        "OD2"
+      ],
+      "distance_A": 2.9404712207399695,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "4xc2",
+      "hotspot_id": "A49",
+      "native_label": "A:TYR49",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.632175243569616,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5crw",
+      "hotspot_id": "A6",
+      "native_label": "A:ILE213",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.70768108121505,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5crw",
+      "hotspot_id": "A9",
+      "native_label": "A:GLU216",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 4.9072248776676215,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5crw",
+      "hotspot_id": "A11",
+      "native_label": "A:TYR218",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.5178288758835334,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5crw",
+      "hotspot_id": "A55",
+      "native_label": "A:ILE262",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.891816670913469,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5crw",
+      "hotspot_id": "A59",
+      "native_label": "A:ALA266",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB"
+      ],
+      "distance_A": 3.5905190432582312,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5d94",
+      "hotspot_id": "A19",
+      "native_label": "A:ILE23",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.5546691829198402,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5d94",
+      "hotspot_id": "A43",
+      "native_label": "A:LEU47",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CD1",
+        "CD2",
+        "CG"
+      ],
+      "distance_A": 4.25884315278222,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5d94",
+      "hotspot_id": "A44",
+      "native_label": "A:ASP48",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG",
+        "OD1",
+        "OD2"
+      ],
+      "distance_A": 3.2025853618600073,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5d94",
+      "hotspot_id": "A46",
+      "native_label": "A:THR50",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 2.8711912162027797,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5d94",
+      "hotspot_id": "A62",
+      "native_label": "A:ILE66",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.534665755060866,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5ei3",
+      "hotspot_id": "A50",
+      "native_label": "A:TYR76",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.8590088105626297,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5ei3",
+      "hotspot_id": "A112",
+      "native_label": "A:ILE138",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.9880268304012185,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5i7z",
+      "hotspot_id": "A18",
+      "native_label": "A:TYR175",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.783847512783779,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5i7z",
+      "hotspot_id": "A19",
+      "native_label": "A:ILE176",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.7654961160516436,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5i7z",
+      "hotspot_id": "A20",
+      "native_label": "A:ARG177",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CZ",
+        "NE",
+        "NH1",
+        "NH2"
+      ],
+      "distance_A": 3.7520856866548216,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5i7z",
+      "hotspot_id": "A78",
+      "native_label": "A:THR235",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.300654783524021,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5j3q",
+      "hotspot_id": "A34",
+      "native_label": "A:TYR36",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.7477148687591293,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5j3q",
+      "hotspot_id": "A41",
+      "native_label": "A:GLN43",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "NE2",
+        "OE1"
+      ],
+      "distance_A": 4.069298465337728,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5j3q",
+      "hotspot_id": "A44",
+      "native_label": "A:LEU46",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CD1",
+        "CD2",
+        "CG"
+      ],
+      "distance_A": 3.927908476530481,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5j3q",
+      "hotspot_id": "A91",
+      "native_label": "A:TYR93",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.2590949663978823,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5j3q",
+      "hotspot_id": "A93",
+      "native_label": "A:ILE95",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.9520249240104737,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5lyn",
+      "hotspot_id": "A33",
+      "native_label": "B:TYR125",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.6445560772198324,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5lyn",
+      "hotspot_id": "A45",
+      "native_label": "B:ILE137",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 4.086549400166356,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5lyn",
+      "hotspot_id": "A77",
+      "native_label": "B:TYR169",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 2.951636325836904,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5lyn",
+      "hotspot_id": "A101",
+      "native_label": "B:TYR193",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 4.843072681676376,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5nqv",
+      "hotspot_id": "A116",
+      "native_label": "A:ILE115",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.762536511450754,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5nqv",
+      "hotspot_id": "A133",
+      "native_label": "A:LYS132",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 3.752999999999999,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5nqv",
+      "hotspot_id": "A134",
+      "native_label": "A:TYR133",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.8332342740823995,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5nqv",
+      "hotspot_id": "A143",
+      "native_label": "A:ILE142",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,CG1,CG2,CD1",
+      "observed_atoms": [
+        "CB",
+        "CD1",
+        "CG1",
+        "CG2"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "CG2"
+      ],
+      "distance_A": 3.3925947297017403,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5nqv",
+      "hotspot_id": "A144",
+      "native_label": "A:MET143",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "SD"
+      ],
+      "distance_A": 3.500892743287062,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5xhz",
+      "hotspot_id": "A12",
+      "native_label": "A:TYR119",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.802752950166498,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "5xhz",
+      "hotspot_id": "A33",
+      "native_label": "A:GLU140",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CD",
+        "CG",
+        "OE1",
+        "OE2"
+      ],
+      "distance_A": 4.850006288655717,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "6b27",
+      "hotspot_id": "A8",
+      "native_label": "A:TYR301",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CG,CD1,CD2,CE1,CE2,CZ,OH",
+      "observed_atoms": [
+        "CD1",
+        "CD2",
+        "CE1",
+        "CE2",
+        "CG",
+        "CZ",
+        "OH"
+      ],
+      "old_observed_atoms": [
+        "CZ",
+        "OH"
+      ],
+      "distance_A": 3.3250806005268534,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "6b27",
+      "hotspot_id": "A9",
+      "native_label": "A:LYS302",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CE",
+        "NZ"
+      ],
+      "distance_A": 3.986337667584119,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "6h7b",
+      "hotspot_id": "A19",
+      "native_label": "A:ALA500",
+      "hotspot_rule": "BB",
+      "hotspot_atoms": "N,CA,C,O",
+      "observed_atoms": [
+        "C",
+        "CA",
+        "N",
+        "O"
+      ],
+      "old_observed_atoms": [
+        "CB"
+      ],
+      "distance_A": 4.011684683521375,
+      "owner": "junjiechen"
+    },
+    {
+      "complex_id": "6h7b",
+      "hotspot_id": "A41",
+      "native_label": "A:THR522",
+      "hotspot_rule": "TIP",
+      "hotspot_atoms": "CB,OG1,CG2",
+      "observed_atoms": [
+        "CB",
+        "CG2",
+        "OG1"
+      ],
+      "old_observed_atoms": [
+        "CB",
+        "OG1"
+      ],
+      "distance_A": 3.6924242713967748,
+      "owner": "junjiechen"
+    }
+  ],
+  "record_owner_scope": [
+    5,
+    3
+  ],
+  "length_ownership": {
+    "5": {
+      "merlin": 143,
+      "junjiechen": 225
+    },
+    "3": {
+      "merlin": 143,
+      "junjiechen": 225
+    },
+    "4": {
+      "merlin": 368,
+      "junjiechen": 0
+    },
+    "6": {
+      "merlin": 368,
+      "junjiechen": 0
+    },
+    "7": {
+      "merlin": 368,
+      "junjiechen": 0
+    },
+    "8": {
+      "merlin": 368,
+      "junjiechen": 0
+    }
+  },
+  "merlin_total_hotspot_length_tasks": 1758,
+  "junjiechen_total_hotspot_length_tasks": 450
+}

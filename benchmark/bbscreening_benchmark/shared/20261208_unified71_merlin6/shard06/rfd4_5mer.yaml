@@ -1,0 +1,43 @@
+benchmark:
+  reference_type: linear
+  model: rfd4
+  seed: 42
+  peptide_length: 5
+  samples_per_hotspot: 100
+  gpu_count: 8
+  bundle:
+    manifest: /home/tiger/unified71/dataset/unified71/dataset_manifest.csv
+    peptide_type: all
+    targets_file: /home/tiger/unified71/method_development/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_merlin6/shard06/targets.txt
+    only_merlin_recompute: true
+  inputs_dir: /home/tiger/unified71/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/shard06
+  output_dir: /home/tiger/unified71/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_5mer/shard06
+  final_dir: /home/tiger/unified71/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_5mer/shard06/results/analysis
+  hotspot_distance_max_A: 5.0
+  require_positive_receptor_sasa: true
+  sasa_probe_radius_A: 1.4
+  sasa_sphere_points: 100
+  native_interface_cutoff_A: 5.0
+  crop: {}
+  cpu_threads: 4
+  workers: 4
+  analysis_python: /home/tiger/miniforge3/envs/analysis/bin/python
+  disk_reserve_GiB: 50
+  prefixes:
+  - 10
+  - 25
+  - 50
+  - 100
+  recall_thresholds_A:
+  - 2.5
+  - 2.0
+  - 1.5
+  - 1.0
+  rfd4:
+    root: /home/tiger/apps/RFD4-Proteina
+    script: /home/tiger/apps/RFD4-Proteina/run.sh
+    checkpoint_bundle: /home/tiger/model_weights/rfd4/a06e2509c7033b010fc43614e9fd840303588502
+    recycle_strategy: medium/front_loaded
+    compile_lengths: auto
+    batch_size: 100
+    batch_history_glob: /home/tiger/unified71/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_*mer/shard06

@@ -1,0 +1,14 @@
+# 20261117_cyclic_5mer
+
+本实验使用24靶点、588热点，生成长度5，seed 42，每热点100个样本。`config.yaml`保存完整声明条件，`run.sh`顺序完成生成、运行内分析、几何筛选和final导出。
+
+原人工配置与当时说明保存在`merlin/original_definition/`；现有运行的settings、run及原生任务继续记录实际执行事实。目录整理保留已有样本、参数和分析数值。独立复现时将配置中的输出目录指定为新的运行目录。
+
+- [完整运行](../../../../../runs/rfdscreening/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer)
+- [最终结果](../../../../../final/rfdscreening/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer)
+- [筛选结果](../../../../../final/rfdscreening/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer_filtered)
+- [公共运行说明](../../scripts/benchmark_model/README.md)
+
+```bash
+bash run.sh
+```

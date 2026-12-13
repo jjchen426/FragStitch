@@ -1,0 +1,20 @@
+{
+  "test_id": "20261124_rfd4_k1_step_diagnostic",
+  "output": "runs/rfdscreening/20261123_rfd4_hyperparams/k1_step_diagnostic",
+  "target": "1v1t",
+  "hotspot_id": "1v1t_A98",
+  "source_input": "runs/rfdscreening/20261123_rfd4_hyperparams/linear_5mer_bb_ca_tsr_k1/_work/rfd4/1v1t/input.yaml",
+  "native_root": "/home/junjiechen/install/RFdiffusion4-proteina",
+  "checkpoint_bundle": "/home/junjiechen/install/RFdiffusion4-proteina/.cache/huggingface/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502",
+  "samples_per_condition": 100,
+  "batch_size": 100,
+  "seed": 42,
+  "peptide_length": 5,
+  "receptor_length": 76,
+  "conditions": [
+    {"id": "k16_s60", "k": 16, "nsteps": 60, "gpu": 0, "save_every": 5},
+    {"id": "k1_s60", "k": 1, "nsteps": 60, "gpu": 1, "save_every": 5},
+    {"id": "k1_s120", "k": 1, "nsteps": 120, "gpu": 2, "save_every": 10},
+    {"id": "k1_s240", "k": 1, "nsteps": 240, "gpu": 3, "save_every": 20}
+  ]
+}

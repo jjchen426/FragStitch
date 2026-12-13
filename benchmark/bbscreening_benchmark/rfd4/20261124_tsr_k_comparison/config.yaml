@@ -1,0 +1,41 @@
+group: tsr_k
+output_dir: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261124_tsr_k_comparison
+work_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261124_tsr_k_comparison
+datasets:
+  linear:
+  - label: RFD4_k1
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261123_linear_5mer_bb_ca_tsr_k1_filtered
+    k: 1
+  - label: RFD4_k8
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261123_linear_5mer_bb_ca_tsr_k8_filtered
+    k: 8
+  - label: RFD4_k16
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16_filtered
+    k: 16
+  cyclic:
+  - label: RFD4_k1
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261123_cyclic_5mer_bb_ca_tsr_k1_filtered
+    k: 1
+  - label: RFD4_k4
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261124_cyclic_5mer_bb_ca_tsr_k4_filtered
+    k: 4
+  - label: RFD4_k8
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261123_cyclic_5mer_bb_ca_tsr_k8_filtered
+    k: 8
+  - label: RFD4_k16
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16_filtered
+    k: 16

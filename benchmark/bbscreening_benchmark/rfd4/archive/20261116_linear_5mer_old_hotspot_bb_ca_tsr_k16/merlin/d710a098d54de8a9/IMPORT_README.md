@@ -1,0 +1,7 @@
+# Merlin 执行定义
+
+来源实例：`d710a098d54de8a9`。本目录已于2026-11-23T12:36:51.274101+08:00同步当前执行代码、人工配置和实验定义。
+
+来源目录：`/home/tiger/work/AFscreening/method_development/rfdscreening/20261116_bbscreening`。源码保留实际执行机器的路径与参数；junjiechen的通用源码与配置位于本目录之外。
+
+对应完整运行数据位于 `runs/rfdscreening/20261116_bbscreening/`，执行任务与完成摘要位于对应运行的 `_work/<model>/`，结构位于 `results/<model>/`，分析表位于 `results/analysis/<model>/`；原始来源记录和接收记录的位置见各运行根目录 `README.md`。本次同步不包含final数据，不启动计算。

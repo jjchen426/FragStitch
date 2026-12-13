@@ -1,0 +1,42 @@
+benchmark:
+  reference_type: linear
+  model: boltzgen
+  seed: 42
+  peptide_length: 5
+  samples_per_hotspot: 100
+  gpu_count: 8
+  bundle:
+    manifest: /home/tiger/unified71/dataset/unified71/dataset_manifest.csv
+    peptide_type: all
+    targets_file: /home/tiger/unified71/method_development/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_merlin6/shard05/targets.txt
+    only_merlin_recompute: true
+  inputs_dir: /home/tiger/unified71/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/shard05
+  output_dir: /home/tiger/unified71/runs/rfdscreening/bbscreening_benchmark/boltzgen/20261208_unified71_boltzgen_5mer/shard05
+  final_dir: /home/tiger/unified71/runs/rfdscreening/bbscreening_benchmark/boltzgen/20261208_unified71_boltzgen_5mer/shard05/results/analysis
+  hotspot_distance_max_A: 5.0
+  require_positive_receptor_sasa: true
+  sasa_probe_radius_A: 1.4
+  sasa_sphere_points: 100
+  native_interface_cutoff_A: 5.0
+  crop: {}
+  cpu_threads: 4
+  workers: 4
+  analysis_python: /home/tiger/miniforge3/envs/analysis/bin/python
+  disk_reserve_GiB: 50
+  prefixes:
+  - 10
+  - 25
+  - 50
+  - 100
+  recall_thresholds_A:
+  - 2.5
+  - 2.0
+  - 1.5
+  - 1.0
+  boltzgen:
+    root: /home/junjiechen/install/boltz/boltzgen
+    python: /home/junjiechen/miniforge3/envs/bg/bin/python
+    checkpoint: /home/junjiechen/model_weights/boltzgen/models--boltzgen--boltzgen-1/snapshots/c1be29e1f82ffcc72264f64b993c43fb4e0d17f0/boltzgen1_diverse.ckpt
+    moldir: /home/junjiechen/model_weights/boltz/mols
+    sampling_steps: 500
+    recycling_steps: 3

@@ -1,0 +1,29 @@
+seed: 42
+peptide_length: 5
+samples: 100
+gpus: [0, 1, 2, 3, 4, 5, 6, 7]
+output_dir: ../../../../runs/rfdscreening/20261123_rfd4_hyperparams/sampling_validation
+native_root: /home/junjiechen/install/RFdiffusion4-proteina
+checkpoint_bundle: /home/junjiechen/install/RFdiffusion4-proteina/.cache/huggingface/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502
+source_dir: ../../../../final/rfdscreening/20261123_rfd4_hyperparams/cyclic_5mer_bb_ca_tsr_k1/rfd4
+# The first cached hotspot per target is selected before inspecting new outputs.
+targets:
+  3wnf: A39
+  3p72: A104
+  4w50: A104
+  1yf4: A143
+  1vwb: B108
+# Only backbone TSR and the joint integration grid vary. Latent k4/sigma12 remain native.
+conditions:
+  - {id: k16_sigma3_s60, k: 16, sigma: 3, steps: 60}
+  - {id: k1_sigma3_s60, k: 1, sigma: 3, steps: 60}
+  - {id: k2_sigma3_s60, k: 2, sigma: 3, steps: 60}
+  - {id: k4_sigma3_s60, k: 4, sigma: 3, steps: 60}
+  - {id: k8_sigma3_s60, k: 8, sigma: 3, steps: 60}
+  - {id: k16_sigma3_s120, k: 16, sigma: 3, steps: 120}
+  - {id: k1_sigma3_s120, k: 1, sigma: 3, steps: 120}
+  - {id: k2_sigma3_s120, k: 2, sigma: 3, steps: 120}
+  - {id: k4_sigma3_s120, k: 4, sigma: 3, steps: 120}
+  - {id: k1_sigma3_s240, k: 1, sigma: 3, steps: 240}
+  - {id: k4_sigma1_s120, k: 4, sigma: 1, steps: 120}
+  - {id: k4_sigma12_s120, k: 4, sigma: 12, steps: 120}

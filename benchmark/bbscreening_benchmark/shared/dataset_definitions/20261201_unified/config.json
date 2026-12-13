@@ -1,0 +1,29 @@
+{
+  "linear_table": "runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection/all_complexes.csv",
+  "cyclic_members": "dataset/cyclic_targets/homology/results/members.csv",
+  "cyclic_chains": "dataset/cyclic_targets/homology/results/chains.csv",
+  "cyclic_previous_selection": "runs/rfdscreening/bbscreening_benchmark/shared/20261201_cyclic_selection/selected_complexes.csv",
+  "output_dir": "dataset/rfdscreening",
+  "run_dir": "runs/rfdscreening/bbscreening_benchmark/shared/20261201_separate_le25_dataset",
+  "criteria": {
+    "peptide_length_max": 20,
+    "experimental_method": "X-RAY DIFFRACTION",
+    "resolution_inclusive_max_A": 2.5,
+    "linear_require_cys_free_full_entity": true,
+    "contact_distance_exclusive_max_A": 5.0,
+    "cyclic_contact_fraction_min": 0.8,
+    "sequence_identity_min": 0.9,
+    "sequence_coverage_min": 0.0,
+    "tm_score_exclusive_min": 0.5
+  },
+  "alignment": {
+    "match_score": 2.0,
+    "mismatch_score": -1.0,
+    "open_gap_score": -5.0,
+    "extend_gap_score": -0.5
+  },
+  "structural_python": "/home/junjiechen/install/chaperone/.venv/bin/python",
+  "structural_workers": 8,
+  "grouping": "connected_components_of_any_uniprot_sequence_or_structure_match_within_peptide_type",
+  "representative_scope": "lowest_resolution_A_eligible_complex_per_peptide_type_receptor_group"
+}

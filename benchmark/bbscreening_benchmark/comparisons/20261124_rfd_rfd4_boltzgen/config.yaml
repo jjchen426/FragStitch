@@ -1,0 +1,32 @@
+group: models
+output_dir: ../../../../../final/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen
+work_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen
+datasets:
+  linear:
+  - label: RFD
+    model: rfd
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd/20261116_linear_5mer_filtered
+  - label: RFD4_k16
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16_filtered
+    k: 16
+  - label: BoltzGen
+    model: boltzgen
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/boltzgen/20261116_linear_5mer_filtered
+  cyclic:
+  - label: RFD
+    model: rfd
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd/20261117_cyclic_5mer_filtered
+  - label: RFD4_k16
+    model: rfd4
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16_filtered
+    k: 16
+  - label: BoltzGen
+    model: boltzgen
+    length: 5
+    input: ../../../../../final/rfdscreening/bbscreening_benchmark/boltzgen/20261117_cyclic_5mer_filtered

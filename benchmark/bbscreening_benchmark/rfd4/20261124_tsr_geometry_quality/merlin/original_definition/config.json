@@ -1,0 +1,17 @@
+{
+  "test_id": "20261124_rfd4_tsr_geometry_quality",
+  "output": "runs/rfdscreening/20261124_rfd4_tsr_geometry_quality",
+  "workers": 16,
+  "datasets": {
+    "linear": {
+      "k1": "final/rfdscreening/20261123_rfd4_hyperparams/linear_5mer_bb_ca_tsr_k1/rfd4",
+      "k16": "final/rfdscreening/20261116_bbscreening/benchmark_model_5mer/rfd4",
+      "k16_updates": "final/rfdscreening/20261123_rfd4_hyperparams/linear_5mer_bb_ca_tsr_k16/rfd4"
+    },
+    "cyclic": {
+      "k1": "final/rfdscreening/20261123_rfd4_hyperparams/cyclic_5mer_bb_ca_tsr_k1/rfd4",
+      "k16": "final/rfdscreening/20261117_bbscreening_cyclic/benchmark_model_5mer/rfd4",
+      "k16_updates": "final/rfdscreening/20261123_rfd4_hyperparams/cyclic_5mer_bb_ca_tsr_k16/rfd4"
+    }
+  }
+}

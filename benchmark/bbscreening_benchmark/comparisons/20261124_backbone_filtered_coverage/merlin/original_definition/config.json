@@ -1,0 +1,13 @@
+{
+  "output": "runs/rfdscreening/20261124_backbone_filtered_coverage",
+  "workers": 8,
+  "datasets": {
+    "linear": "final/rfdscreening/20261116_bbscreening/benchmark_model_5mer",
+    "cyclic": "final/rfdscreening/20261117_bbscreening_cyclic/benchmark_model_5mer"
+  },
+  "rfd4_updates": {
+    "linear": "final/rfdscreening/20261123_rfd4_hyperparams/linear_5mer_bb_ca_tsr_k16/rfd4",
+    "cyclic": "final/rfdscreening/20261123_rfd4_hyperparams/cyclic_5mer_bb_ca_tsr_k16/rfd4"
+  },
+  "geometry_cache": "runs/rfdscreening/20261124_rfd4_tsr_geometry_quality/results/metrics"
+}

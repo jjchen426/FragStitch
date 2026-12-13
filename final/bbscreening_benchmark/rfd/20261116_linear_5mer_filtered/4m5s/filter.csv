@@ -1,0 +1,3230 @@
+Hotspot,Sample,Status,Metric,Value,Allowed
+A20,0,passed,,,
+A20,1,passed,,,
+A20,2,filtered,C_N_A[1-2],1.1332810772266522,1.2..1.45
+A20,2,filtered,C_N_A[2-3],1.039031279606155,1.2..1.45
+A20,2,filtered,C_N_A[3-4],1.1207078120545104,1.2..1.45
+A20,2,filtered,Carbonyl_deg[2-3],125.38929813767896,within 35 of 180
+A20,2,filtered,Adjacent_O2_N3_A,1.5922330231470534,>=1.65
+A20,3,passed,,,
+A20,4,passed,,,
+A20,5,filtered,C_N_A[4-5],1.0763907283138403,1.2..1.45
+A20,6,filtered,C_N_A[4-5],1.1562979719778108,1.2..1.45
+A20,6,filtered,Receptor_clash_O5_A86O,1.1820447358367625,>=2.128
+A20,7,filtered,C_N_A[2-3],1.1915003147292957,1.2..1.45
+A20,8,filtered,C_N_A[4-5],1.1331584178745708,1.2..1.45
+A20,9,filtered,C_N_A[2-3],1.152568436145984,1.2..1.45
+A20,9,filtered,C_N_A[3-4],1.1454016762690702,1.2..1.45
+A20,9,filtered,Carbonyl_deg[3-4],129.42705112690578,within 35 of 180
+A20,10,filtered,C_N_A[1-2],1.1584222028258968,1.2..1.45
+A20,10,filtered,C_N_A[3-4],0.9669488093999598,1.2..1.45
+A20,10,filtered,C_N_A[4-5],1.1332546051086696,1.2..1.45
+A20,10,filtered,CA_C_N_deg[3-4],136.71039551980044,105..130
+A20,10,filtered,C_N_CA_deg[3-4],138.3115443575208,110..135
+A20,10,filtered,Carbonyl_deg[1-2],-137.95523521087156,within 35 of 180
+A20,11,passed,,,
+A20,12,filtered,C_N_A[4-5],1.169498182982769,1.2..1.45
+A20,12,filtered,Receptor_clash_N1_A93O,2.044913929333375,>=2.149
+A20,13,passed,,,
+A20,14,filtered,C_N_A[3-4],1.1892421956859767,1.2..1.45
+A20,14,filtered,C_N_A[4-5],1.1615270121697578,1.2..1.45
+A20,15,filtered,C_N_A[4-5],1.166312994011473,1.2..1.45
+A20,16,filtered,C_N_A[4-5],1.1655616671802496,1.2..1.45
+A20,16,filtered,Receptor_clash_N1_A91O,1.848933393790404,>=2.149
+A20,17,filtered,C_N_A[4-5],1.198000417362196,1.2..1.45
+A20,18,filtered,Carbonyl_deg[1-2],129.64929322988246,within 35 of 180
+A20,19,passed,,,
+A20,20,passed,,,
+A20,21,filtered,C_N_A[1-2],1.171304827958974,1.2..1.45
+A20,21,filtered,C_N_A[4-5],1.196425927502409,1.2..1.45
+A20,22,filtered,C_N_A[4-5],1.061333595058594,1.2..1.45
+A20,23,filtered,C_N_A[4-5],1.1540563244486817,1.2..1.45
+A20,23,filtered,Carbonyl_deg[3-4],127.75344593051135,within 35 of 180
+A20,24,passed,,,
+A20,25,passed,,,
+A20,26,filtered,C_N_A[2-3],1.1973044725549153,1.2..1.45
+A20,26,filtered,C_N_A[4-5],1.1699273481716754,1.2..1.45
+A20,27,passed,,,
+A20,28,filtered,C_N_A[3-4],1.1980217026414812,1.2..1.45
+A20,29,passed,,,
+A20,30,passed,,,
+A20,31,passed,,,
+A20,32,passed,,,
+A20,33,filtered,C_N_A[4-5],1.1014780978303642,1.2..1.45
+A20,34,filtered,Receptor_clash_N1_A137O,1.966069410409286,>=2.149
+A20,35,filtered,C_N_A[4-5],1.1779592522663915,1.2..1.45
+A20,36,passed,,,
+A20,37,passed,,,
+A20,38,passed,,,
+A20,39,filtered,C_N_A[3-4],1.1403902840694518,1.2..1.45
+A20,39,filtered,C_N_A[4-5],1.1184480318727366,1.2..1.45
+A20,39,filtered,Receptor_clash_CA4_A123NH1,1.9337407582819826,>=2.275
+A20,39,filtered,Receptor_clash_C4_A123NH2,1.9529458330753924,>=2.275
+A20,39,filtered,Receptor_clash_O4_A123NH2,0.7992900949113089,>=2.149
+A20,40,passed,,,
+A20,41,filtered,C_N_A[4-5],1.000670275365468,1.2..1.45
+A20,41,filtered,CA_C_N_deg[4-5],134.78337972403256,105..130
+A20,41,filtered,C_N_CA_deg[4-5],135.2237888877006,110..135
+A20,42,filtered,C_N_A[1-2],1.0858323995902877,1.2..1.45
+A20,42,filtered,C_N_A[2-3],1.0813223386206328,1.2..1.45
+A20,42,filtered,Carbonyl_deg[2-3],-135.08469199996668,within 35 of 180
+A20,42,filtered,Receptor_clash_N1_A107NH2,2.141861790281724,>=2.17
+A20,42,filtered,Receptor_clash_O3_A107NH1,1.3917636828526685,>=2.149
+A20,43,filtered,Carbonyl_deg[4-5],-144.69093807227884,within 35 of 180
+A20,43,filtered,Receptor_clash_C5_A94CD1,1.8931985186874658,>=2.38
+A20,43,filtered,Receptor_clash_O5_A94CD1,1.4614605274059502,>=2.254
+A20,44,passed,,,
+A20,45,filtered,C_N_A[4-5],1.16207271717393,1.2..1.45
+A20,45,filtered,Receptor_clash_N1_A93O,2.0613822127230423,>=2.149
+A20,46,filtered,Receptor_clash_N1_A94CD1,2.0137576581119405,>=2.275
+A20,46,filtered,Receptor_clash_CA1_A94CD1,2.221777951495189,>=2.38
+A20,47,filtered,C_N_A[4-5],1.1978731151503474,1.2..1.45
+A20,48,filtered,C_N_A[4-5],1.1784689219491526,1.2..1.45
+A20,49,filtered,Carbonyl_deg[4-5],-139.46273002860798,within 35 of 180
+A20,50,filtered,C_N_A[3-4],0.8618932648536027,1.2..1.45
+A20,50,filtered,C_N_A[4-5],1.1793154794201577,1.2..1.45
+A20,50,filtered,CA_C_N_deg[3-4],146.79653148821788,105..130
+A20,50,filtered,C_N_CA_deg[3-4],145.12332547334407,110..135
+A20,50,filtered,Carbonyl_deg[4-5],128.7307641811132,within 35 of 180
+A20,50,filtered,Adjacent_O3_N4_A,1.5326633681275246,>=1.65
+A20,51,passed,,,
+A20,52,filtered,C_N_A[1-2],1.1627235268970855,1.2..1.45
+A20,52,filtered,C_N_A[4-5],1.1685041720079548,1.2..1.45
+A20,53,passed,,,
+A20,54,passed,,,
+A20,55,filtered,C_N_A[3-4],1.1934848134769056,1.2..1.45
+A20,55,filtered,C_N_A[4-5],1.142335765000814,1.2..1.45
+A20,55,filtered,Carbonyl_deg[3-4],-144.2000497675842,within 35 of 180
+A20,56,passed,,,
+A20,57,filtered,C_N_A[4-5],1.052405815263295,1.2..1.45
+A20,57,filtered,Carbonyl_deg[4-5],-143.12025175229778,within 35 of 180
+A20,58,filtered,C_N_A[4-5],1.1119667261208843,1.2..1.45
+A20,59,filtered,C_N_A[4-5],1.154929002146886,1.2..1.45
+A20,60,filtered,C_N_A[1-2],1.193444594440816,1.2..1.45
+A20,60,filtered,Carbonyl_deg[1-2],133.88754735462953,within 35 of 180
+A20,61,passed,,,
+A20,62,passed,,,
+A20,63,filtered,C_N_A[4-5],1.1878484751852791,1.2..1.45
+A20,63,filtered,Carbonyl_deg[4-5],-142.09110629855343,within 35 of 180
+A20,63,filtered,Receptor_clash_N1_A93O,1.9483245889951029,>=2.149
+A20,64,passed,,,
+A20,65,passed,,,
+A20,66,filtered,C_N_A[4-5],0.8633342342337648,1.2..1.45
+A20,66,filtered,CA_C_N_deg[4-5],152.79841779202982,105..130
+A20,66,filtered,C_N_CA_deg[4-5],150.5596396968689,110..135
+A20,66,filtered,Carbonyl_deg[1-2],136.05351531776293,within 35 of 180
+A20,66,filtered,Adjacent_O4_N5_A,1.3970715801275193,>=1.65
+A20,67,filtered,C_N_A[1-2],1.157947321772454,1.2..1.45
+A20,67,filtered,C_N_A[3-4],1.1551151457755209,1.2..1.45
+A20,67,filtered,C_N_A[4-5],1.123097057248396,1.2..1.45
+A20,68,filtered,C_N_A[4-5],1.0938871056923578,1.2..1.45
+A20,68,filtered,Carbonyl_deg[4-5],137.8445590586604,within 35 of 180
+A20,69,filtered,C_N_A[1-2],1.1117688608699199,1.2..1.45
+A20,69,filtered,C_N_A[2-3],0.7642911748803594,1.2..1.45
+A20,69,filtered,CA_C_N_deg[2-3],162.4301167365605,105..130
+A20,69,filtered,C_N_CA_deg[2-3],160.2327758733874,110..135
+A20,69,filtered,Carbonyl_deg[2-3],81.43058829698926,within 35 of 180
+A20,69,filtered,Adjacent_O2_N3_A,1.0077911489986395,>=1.65
+A20,70,filtered,C_N_A[1-2],0.9977604923026356,1.2..1.45
+A20,70,filtered,C_N_A[2-3],1.182756526086414,1.2..1.45
+A20,70,filtered,C_N_A[3-4],1.1763677146198803,1.2..1.45
+A20,70,filtered,C_N_A[4-5],1.0707852258973314,1.2..1.45
+A20,70,filtered,Carbonyl_deg[4-5],124.27006811702135,within 35 of 180
+A20,70,filtered,Adjacent_O4_N5_A,1.5418391615210711,>=1.65
+A20,71,filtered,C_N_A[4-5],1.1618351862463083,1.2..1.45
+A20,72,passed,,,
+A20,73,passed,,,
+A20,74,passed,,,
+A20,75,passed,,,
+A20,76,passed,,,
+A20,77,passed,,,
+A20,78,filtered,C_N_A[3-4],1.1721288325094639,1.2..1.45
+A20,79,passed,,,
+A20,80,passed,,,
+A20,81,filtered,C_N_A[2-3],1.1693493917559472,1.2..1.45
+A20,81,filtered,C_N_A[3-4],1.0274492688206074,1.2..1.45
+A20,81,filtered,Carbonyl_deg[3-4],-130.5065647304659,within 35 of 180
+A20,81,filtered,Adjacent_O3_N4_A,1.6265291266989368,>=1.65
+A20,82,filtered,C_N_A[4-5],1.1881233100987467,1.2..1.45
+A20,83,filtered,C_N_A[2-3],1.1824136332096313,1.2..1.45
+A20,84,filtered,C_N_A[4-5],1.1955576104897665,1.2..1.45
+A20,85,filtered,C_N_A[4-5],1.1572635827675584,1.2..1.45
+A20,85,filtered,Carbonyl_deg[4-5],126.97442195604226,within 35 of 180
+A20,86,passed,,,
+A20,87,passed,,,
+A20,88,passed,,,
+A20,89,passed,,,
+A20,90,passed,,,
+A20,91,filtered,C_N_A[1-2],1.1575098271721047,1.2..1.45
+A20,91,filtered,C_N_A[2-3],1.1948966482503862,1.2..1.45
+A20,92,filtered,C_N_A[4-5],0.9560554377231484,1.2..1.45
+A20,92,filtered,CA_C_N_deg[4-5],134.3706124813742,105..130
+A20,92,filtered,C_N_CA_deg[4-5],136.39312930626778,110..135
+A20,92,filtered,Carbonyl_deg[4-5],-111.8573263240039,within 35 of 180
+A20,92,filtered,Adjacent_O4_N5_A,1.2377536103764744,>=1.65
+A20,93,filtered,C_N_A[1-2],1.1342654010415694,1.2..1.45
+A20,93,filtered,C_N_A[3-4],1.1396710051589434,1.2..1.45
+A20,93,filtered,C_N_A[4-5],1.1976848500335977,1.2..1.45
+A20,93,filtered,Carbonyl_deg[1-2],136.26872473785872,within 35 of 180
+A20,93,filtered,Receptor_clash_O1_A139O,1.8355048404116825,>=2.128
+A20,94,filtered,C_N_A[4-5],1.1857525036870042,1.2..1.45
+A20,94,filtered,Carbonyl_deg[1-2],138.129099532343,within 35 of 180
+A20,94,filtered,Carbonyl_deg[4-5],124.15368194558356,within 35 of 180
+A20,95,passed,,,
+A20,96,passed,,,
+A20,97,passed,,,
+A20,98,filtered,C_N_A[2-3],1.1502717070327337,1.2..1.45
+A20,98,filtered,C_N_A[4-5],1.1386540299845267,1.2..1.45
+A20,99,passed,,,
+A23,0,passed,,,
+A23,1,passed,,,
+A23,2,passed,,,
+A23,3,filtered,C_N_A[3-4],1.1481141058274655,1.2..1.45
+A23,3,filtered,C_N_A[4-5],1.1462325244033151,1.2..1.45
+A23,3,filtered,Receptor_clash_N1_A96OD2,1.908086168986083,>=2.149
+A23,4,passed,,,
+A23,5,filtered,C_N_A[4-5],1.1060153705984392,1.2..1.45
+A23,6,filtered,C_N_A[4-5],1.1602193758078696,1.2..1.45
+A23,6,filtered,Receptor_clash_O5_A86O,1.2610300381490358,>=2.128
+A23,7,filtered,C_N_A[3-4],1.197235983421816,1.2..1.45
+A23,7,filtered,C_N_A[4-5],1.0778650193785846,1.2..1.45
+A23,8,filtered,C_N_A[3-4],1.1903726307337554,1.2..1.45
+A23,8,filtered,C_N_A[4-5],1.0714597519272493,1.2..1.45
+A23,9,filtered,C_N_A[2-3],1.1458560118967822,1.2..1.45
+A23,9,filtered,C_N_A[3-4],1.1357204761736022,1.2..1.45
+A23,9,filtered,Carbonyl_deg[2-3],-143.7753275198512,within 35 of 180
+A23,9,filtered,Carbonyl_deg[3-4],122.5996509697277,within 35 of 180
+A23,9,filtered,Adjacent_O3_N4_A,1.5865336428831247,>=1.65
+A23,10,filtered,C_N_A[1-2],1.1287280451906914,1.2..1.45
+A23,10,filtered,C_N_A[3-4],0.9887107767188578,1.2..1.45
+A23,10,filtered,C_N_A[4-5],1.1415257333936901,1.2..1.45
+A23,10,filtered,CA_C_N_deg[3-4],135.19260410076177,105..130
+A23,10,filtered,C_N_CA_deg[3-4],136.5647857403413,110..135
+A23,10,filtered,Carbonyl_deg[1-2],-132.14218934869413,within 35 of 180
+A23,11,filtered,C_N_A[4-5],0.9836279784552694,1.2..1.45
+A23,11,filtered,CA_C_N_deg[4-5],135.63723470385784,105..130
+A23,11,filtered,C_N_CA_deg[4-5],136.93559306600255,110..135
+A23,11,filtered,Receptor_clash_O4_A139O,1.8238296620724248,>=2.128
+A23,12,filtered,C_N_A[4-5],1.1740813430082275,1.2..1.45
+A23,12,filtered,Receptor_clash_N1_A93O,2.0660386760830285,>=2.149
+A23,13,passed,,,
+A23,14,filtered,C_N_A[4-5],0.9737032402123372,1.2..1.45
+A23,14,filtered,CA_C_N_deg[4-5],135.14064131773756,105..130
+A23,14,filtered,C_N_CA_deg[4-5],136.73142151401487,110..135
+A23,14,filtered,Carbonyl_deg[4-5],126.97260007080054,within 35 of 180
+A23,14,filtered,Adjacent_O4_N5_A,1.4686010349989513,>=1.65
+A23,15,filtered,C_N_A[4-5],1.1474554457581359,1.2..1.45
+A23,16,filtered,C_N_A[4-5],1.176602311743437,1.2..1.45
+A23,16,filtered,Receptor_clash_N1_A91O,1.8054684004906878,>=2.149
+A23,17,filtered,C_N_A[4-5],1.1993131367578724,1.2..1.45
+A23,18,filtered,Carbonyl_deg[1-2],133.4370333254874,within 35 of 180
+A23,19,passed,,,
+A23,20,passed,,,
+A23,21,filtered,C_N_A[1-2],1.1772348958470433,1.2..1.45
+A23,21,filtered,C_N_A[4-5],1.1864556460314903,1.2..1.45
+A23,21,filtered,Carbonyl_deg[2-3],112.84249276399291,within 35 of 180
+A23,21,filtered,Adjacent_O2_N3_A,0.562161898388713,>=1.65
+A23,21,filtered,Adjacent_O2_CA3_A,1.4398972185541583,>=1.65
+A23,22,filtered,C_N_A[4-5],1.0493397924409427,1.2..1.45
+A23,22,filtered,Carbonyl_deg[4-5],136.24701103912048,within 35 of 180
+A23,23,filtered,C_N_A[4-5],1.1550216448188342,1.2..1.45
+A23,24,passed,,,
+A23,25,passed,,,
+A23,26,filtered,C_N_A[2-3],1.1879440222502087,1.2..1.45
+A23,26,filtered,C_N_A[4-5],1.153241518503386,1.2..1.45
+A23,27,passed,,,
+A23,28,filtered,C_N_A[3-4],1.1988652968536564,1.2..1.45
+A23,29,passed,,,
+A23,30,filtered,C_N_A[1-2],1.1693301501286977,1.2..1.45
+A23,30,filtered,Carbonyl_deg[1-2],144.83242354155797,within 35 of 180
+A23,30,filtered,Receptor_clash_C1_A90NZ,1.997165141742804,>=2.275
+A23,30,filtered,Receptor_clash_O1_A90NZ,2.0876514386144405,>=2.149
+A23,30,filtered,Receptor_clash_N2_A90NZ,1.6368749647656224,>=2.17
+A23,31,filtered,C_N_A[3-4],1.1994636301280646,1.2..1.45
+A23,31,filtered,C_N_A[4-5],1.0846810591136933,1.2..1.45
+A23,32,passed,,,
+A23,33,passed,,,
+A23,34,filtered,Receptor_clash_N1_A137O,1.9652231351173122,>=2.149
+A23,35,filtered,C_N_A[4-5],1.177971561626168,1.2..1.45
+A23,36,passed,,,
+A23,37,filtered,C_N_A[4-5],0.9402659198333211,1.2..1.45
+A23,37,filtered,CA_C_N_deg[4-5],138.31839988708577,105..130
+A23,37,filtered,C_N_CA_deg[4-5],136.72576389747135,110..135
+A23,37,filtered,Carbonyl_deg[4-5],120.09080555097628,within 35 of 180
+A23,37,filtered,Adjacent_O4_N5_A,1.3458844675528416,>=1.65
+A23,38,filtered,C_N_A[3-4],1.163697984874085,1.2..1.45
+A23,39,filtered,C_N_A[3-4],1.1619487940524726,1.2..1.45
+A23,39,filtered,C_N_A[4-5],1.1039990942025275,1.2..1.45
+A23,39,filtered,Carbonyl_deg[4-5],139.5239520318599,within 35 of 180
+A23,39,filtered,Receptor_clash_O4_A123NH2,1.986638444497816,>=2.149
+A23,40,passed,,,
+A23,41,filtered,Receptor_clash_CA1_A94CD2,2.264811780790588,>=2.38
+A23,42,filtered,C_N_A[1-2],1.1451357998071674,1.2..1.45
+A23,42,filtered,C_N_A[3-4],1.1917587843183701,1.2..1.45
+A23,42,filtered,C_N_A[4-5],1.1434780277731615,1.2..1.45
+A23,42,filtered,Carbonyl_deg[1-2],113.5404560314037,within 35 of 180
+A23,42,filtered,Adjacent_O1_N2_A,1.3167570011205585,>=1.65
+A23,42,filtered,Receptor_clash_N3_A113CE1,2.0573323116520053,>=2.275
+A23,43,filtered,Carbonyl_deg[4-5],-144.172631611028,within 35 of 180
+A23,43,filtered,Receptor_clash_C5_A94CD1,1.843931465228653,>=2.38
+A23,43,filtered,Receptor_clash_O5_A94CD1,1.4152091035073602,>=2.254
+A23,44,passed,,,
+A23,45,filtered,C_N_A[4-5],1.1593278224902581,1.2..1.45
+A23,45,filtered,Receptor_clash_N1_A93O,2.065647080131653,>=2.149
+A23,46,filtered,Receptor_clash_N1_A94CD1,2.080156255868539,>=2.275
+A23,46,filtered,Receptor_clash_CA1_A94CD1,2.37721746427798,>=2.38
+A23,47,passed,,,
+A23,48,filtered,C_N_A[4-5],1.1891669352954637,1.2..1.45
+A23,49,filtered,Carbonyl_deg[4-5],-139.87668282539866,within 35 of 180
+A23,50,filtered,C_N_A[1-2],1.1776952067491835,1.2..1.45
+A23,50,filtered,C_N_A[2-3],1.116403600854099,1.2..1.45
+A23,50,filtered,C_N_A[4-5],1.1267586254384758,1.2..1.45
+A23,50,filtered,Carbonyl_deg[2-3],108.59011731902989,within 35 of 180
+A23,50,filtered,Adjacent_O2_N3_A,1.0853911737249389,>=1.65
+A23,51,passed,,,
+A23,52,filtered,C_N_A[1-2],1.1605963984090268,1.2..1.45
+A23,52,filtered,C_N_A[4-5],1.1538448769223677,1.2..1.45
+A23,53,filtered,Receptor_clash_N1_A104CE1,1.7179213946337388,>=2.275
+A23,53,filtered,Receptor_clash_CA1_A104CE1,1.95507736314211,>=2.38
+A23,54,passed,,,
+A23,55,filtered,C_N_A[3-4],1.1956157409468968,1.2..1.45
+A23,55,filtered,C_N_A[4-5],1.1424543754566305,1.2..1.45
+A23,56,passed,,,
+A23,57,filtered,C_N_A[3-4],1.1985633066300707,1.2..1.45
+A23,57,filtered,C_N_A[4-5],1.0397547787819996,1.2..1.45
+A23,58,filtered,C_N_A[4-5],1.1174761742426558,1.2..1.45
+A23,59,filtered,C_N_A[4-5],1.155486477636152,1.2..1.45
+A23,60,filtered,Carbonyl_deg[1-2],142.16000234233584,within 35 of 180
+A23,61,filtered,C_N_A[4-5],1.194431664014311,1.2..1.45
+A23,62,filtered,C_N_A[2-3],1.1767042959044525,1.2..1.45
+A23,62,filtered,C_N_A[3-4],1.1300451318420843,1.2..1.45
+A23,62,filtered,C_N_A[4-5],0.9719331252714887,1.2..1.45
+A23,62,filtered,CA_C_N_deg[4-5],133.46338911711746,105..130
+A23,62,filtered,Carbonyl_deg[4-5],-130.58092068458092,within 35 of 180
+A23,62,filtered,Adjacent_O4_N5_A,1.5222831536872492,>=1.65
+A23,63,filtered,C_N_A[4-5],1.0300616486405096,1.2..1.45
+A23,63,filtered,Carbonyl_deg[4-5],143.62326692728487,within 35 of 180
+A23,63,filtered,Receptor_clash_N1_A93O,2.0440201495245716,>=2.149
+A23,64,passed,,,
+A23,65,passed,,,
+A23,66,filtered,C_N_A[4-5],0.8658002079001847,1.2..1.45
+A23,66,filtered,CA_C_N_deg[4-5],146.97782881345756,105..130
+A23,66,filtered,C_N_CA_deg[4-5],146.37856189387787,110..135
+A23,66,filtered,Adjacent_O4_N5_A,1.4754782275587814,>=1.65
+A23,67,filtered,C_N_A[1-2],1.1531959937495437,1.2..1.45
+A23,67,filtered,C_N_A[3-4],1.157966320753761,1.2..1.45
+A23,67,filtered,C_N_A[4-5],1.1266188352765993,1.2..1.45
+A23,68,filtered,C_N_A[4-5],1.1403144303217423,1.2..1.45
+A23,69,filtered,C_N_A[1-2],1.151342260146825,1.2..1.45
+A23,69,filtered,C_N_A[2-3],0.9994528503136091,1.2..1.45
+A23,69,filtered,C_N_A[3-4],1.1482878558967697,1.2..1.45
+A23,69,filtered,C_N_A[4-5],1.1484589674864334,1.2..1.45
+A23,69,filtered,CA_C_N_deg[2-3],131.64485664363946,105..130
+A23,69,filtered,Carbonyl_deg[1-2],117.88067680577792,within 35 of 180
+A23,69,filtered,Carbonyl_deg[2-3],132.11757754275504,within 35 of 180
+A23,69,filtered,Carbonyl_deg[4-5],111.91359601728563,within 35 of 180
+A23,69,filtered,Adjacent_O1_N2_A,1.4718661623938514,>=1.65
+A23,69,filtered,Adjacent_O2_N3_A,1.5731741798033685,>=1.65
+A23,69,filtered,Adjacent_O4_N5_A,1.2334946290924849,>=1.65
+A23,70,filtered,C_N_A[2-3],1.1850966205335314,1.2..1.45
+A23,70,filtered,C_N_A[4-5],1.0987547497053183,1.2..1.45
+A23,71,passed,,,
+A23,72,passed,,,
+A23,73,passed,,,
+A23,74,passed,,,
+A23,75,passed,,,
+A23,76,passed,,,
+A23,77,passed,,,
+A23,78,filtered,C_N_A[3-4],1.1733929435615356,1.2..1.45
+A23,79,passed,,,
+A23,80,filtered,C_N_A[4-5],1.1767531601827128,1.2..1.45
+A23,81,filtered,C_N_A[4-5],0.9477146194926002,1.2..1.45
+A23,81,filtered,CA_C_N_deg[4-5],134.6779037328034,105..130
+A23,81,filtered,C_N_CA_deg[4-5],135.63273695055383,110..135
+A23,82,filtered,C_N_A[4-5],1.1905234143014582,1.2..1.45
+A23,83,filtered,C_N_A[3-4],1.1869326012878751,1.2..1.45
+A23,84,filtered,C_N_A[4-5],1.1957282299920826,1.2..1.45
+A23,85,filtered,C_N_A[4-5],1.157710671972924,1.2..1.45
+A23,85,filtered,Carbonyl_deg[4-5],122.36121248686337,within 35 of 180
+A23,85,filtered,Adjacent_O4_N5_A,1.612319447256034,>=1.65
+A23,86,passed,,,
+A23,87,filtered,C_N_A[4-5],1.1791904002322984,1.2..1.45
+A23,88,passed,,,
+A23,89,passed,,,
+A23,90,passed,,,
+A23,91,filtered,C_N_A[1-2],1.173512249616507,1.2..1.45
+A23,91,filtered,C_N_A[2-3],1.1855045339432495,1.2..1.45
+A23,92,filtered,C_N_A[4-5],0.945818692985078,1.2..1.45
+A23,92,filtered,CA_C_N_deg[4-5],135.2838257859572,105..130
+A23,92,filtered,C_N_CA_deg[4-5],137.17382959027375,110..135
+A23,92,filtered,Carbonyl_deg[4-5],-111.43070719159485,within 35 of 180
+A23,92,filtered,Adjacent_O4_N5_A,1.2279063482204147,>=1.65
+A23,93,filtered,C_N_A[4-5],1.1895894249698107,1.2..1.45
+A23,93,filtered,Receptor_clash_N1_A120NH2,2.0838710632048367,>=2.17
+A23,94,filtered,C_N_A[4-5],1.182834307923132,1.2..1.45
+A23,94,filtered,Carbonyl_deg[1-2],140.46339483226723,within 35 of 180
+A23,94,filtered,Carbonyl_deg[4-5],124.95423309585004,within 35 of 180
+A23,95,passed,,,
+A23,96,passed,,,
+A23,97,passed,,,
+A23,98,filtered,C_N_A[2-3],1.1452597958541988,1.2..1.45
+A23,98,filtered,C_N_A[4-5],1.1214512918535517,1.2..1.45
+A23,99,passed,,,
+A24,0,passed,,,
+A24,1,passed,,,
+A24,2,filtered,C_N_A[2-3],1.1954932036611479,1.2..1.45
+A24,3,filtered,C_N_A[3-4],1.1819526217238971,1.2..1.45
+A24,3,filtered,C_N_A[4-5],1.1538734765995804,1.2..1.45
+A24,3,filtered,Receptor_clash_O1_A96OD1,1.3471499438762353,>=2.128
+A24,4,passed,,,
+A24,5,filtered,C_N_A[4-5],1.1129649590171309,1.2..1.45
+A24,6,filtered,C_N_A[4-5],1.1561665104992456,1.2..1.45
+A24,6,filtered,Receptor_clash_O5_A86O,1.2497248261132132,>=2.128
+A24,7,filtered,C_N_A[3-4],1.1975145093066728,1.2..1.45
+A24,7,filtered,C_N_A[4-5],1.05249085506716,1.2..1.45
+A24,8,filtered,C_N_A[3-4],1.173479441660569,1.2..1.45
+A24,8,filtered,C_N_A[4-5],1.0618201354278436,1.2..1.45
+A24,9,filtered,C_N_A[2-3],1.134721992384041,1.2..1.45
+A24,9,filtered,C_N_A[3-4],1.1349493380763747,1.2..1.45
+A24,9,filtered,Carbonyl_deg[2-3],-139.05951723281024,within 35 of 180
+A24,9,filtered,Carbonyl_deg[3-4],122.26740230509695,within 35 of 180
+A24,9,filtered,Adjacent_O3_N4_A,1.5785502842798544,>=1.65
+A24,10,filtered,C_N_A[1-2],1.090661267305299,1.2..1.45
+A24,10,filtered,C_N_A[3-4],1.0116308615300371,1.2..1.45
+A24,10,filtered,C_N_A[4-5],1.1273734962291746,1.2..1.45
+A24,10,filtered,CA_C_N_deg[3-4],132.532999783866,105..130
+A24,10,filtered,Carbonyl_deg[1-2],108.82975619209984,within 35 of 180
+A24,10,filtered,Adjacent_O1_N2_A,1.110730390328815,>=1.65
+A24,11,filtered,Carbonyl_deg[1-2],140.4697482928272,within 35 of 180
+A24,12,filtered,C_N_A[4-5],1.1377886446963694,1.2..1.45
+A24,12,filtered,Receptor_clash_N1_A93O,2.0619809822961592,>=2.149
+A24,13,passed,,,
+A24,14,filtered,C_N_A[4-5],1.1065852881725822,1.2..1.45
+A24,14,filtered,Carbonyl_deg[4-5],-140.49984033003884,within 35 of 180
+A24,15,filtered,C_N_A[4-5],1.150930493122846,1.2..1.45
+A24,16,filtered,C_N_A[4-5],1.170212373887749,1.2..1.45
+A24,16,filtered,Receptor_clash_N1_A91O,1.8267260049873173,>=2.149
+A24,17,filtered,C_N_A[4-5],1.1977762729324701,1.2..1.45
+A24,18,filtered,C_N_A[3-4],1.195084097459254,1.2..1.45
+A24,18,filtered,C_N_A[4-5],1.0378222391141931,1.2..1.45
+A24,18,filtered,CA_C_N_deg[4-5],130.78434676975604,105..130
+A24,18,filtered,Carbonyl_deg[3-4],117.6996630870003,within 35 of 180
+A24,18,filtered,Carbonyl_deg[4-5],115.56355027827671,within 35 of 180
+A24,18,filtered,Adjacent_O3_N4_A,1.492498911222382,>=1.65
+A24,18,filtered,Adjacent_O4_N5_A,1.3435795473287029,>=1.65
+A24,19,passed,,,
+A24,20,passed,,,
+A24,21,filtered,C_N_A[1-2],1.1748638218959695,1.2..1.45
+A24,21,filtered,C_N_A[4-5],1.1770696665873293,1.2..1.45
+A24,21,filtered,Carbonyl_deg[2-3],111.66279677285478,within 35 of 180
+A24,21,filtered,Adjacent_O2_N3_A,0.6045254337081291,>=1.65
+A24,21,filtered,Adjacent_O2_CA3_A,1.4615077830788339,>=1.65
+A24,22,filtered,C_N_A[4-5],1.0757267310985636,1.2..1.45
+A24,22,filtered,Carbonyl_deg[4-5],132.51791866651334,within 35 of 180
+A24,22,filtered,Receptor_clash_CA1_A94CD2,2.092980117119656,>=2.38
+A24,23,filtered,C_N_A[4-5],1.1322654282455156,1.2..1.45
+A24,24,passed,,,
+A24,25,passed,,,
+A24,26,filtered,C_N_A[2-3],1.1965809625762889,1.2..1.45
+A24,26,filtered,C_N_A[4-5],1.1626994452565984,1.2..1.45
+A24,27,passed,,,
+A24,28,filtered,C_N_A[3-4],1.1977036361304068,1.2..1.45
+A24,29,filtered,C_N_A[1-2],1.1859085124915834,1.2..1.45
+A24,30,filtered,C_N_A[1-2],1.1587307711457382,1.2..1.45
+A24,30,filtered,Receptor_clash_N2_A90NZ,2.0606002073778127,>=2.17
+A24,30,filtered,Receptor_clash_O2_A90NZ,1.9627076240359471,>=2.149
+A24,31,filtered,C_N_A[2-3],1.1701807552681793,1.2..1.45
+A24,31,filtered,C_N_A[3-4],1.1177499720420472,1.2..1.45
+A24,31,filtered,C_N_A[4-5],1.0106369278826068,1.2..1.45
+A24,31,filtered,CA_C_N_deg[4-5],134.22857027261534,105..130
+A24,31,filtered,Carbonyl_deg[4-5],109.6597953040583,within 35 of 180
+A24,31,filtered,Adjacent_O4_N5_A,1.2213439319045243,>=1.65
+A24,32,passed,,,
+A24,33,passed,,,
+A24,34,filtered,Receptor_clash_N1_A137O,2.003375331523406,>=2.149
+A24,35,passed,,,
+A24,36,passed,,,
+A24,37,filtered,C_N_A[4-5],0.9346325481171737,1.2..1.45
+A24,37,filtered,CA_C_N_deg[4-5],136.11231065214676,105..130
+A24,37,filtered,C_N_CA_deg[4-5],137.54725994208252,110..135
+A24,37,filtered,Carbonyl_deg[4-5],141.00055660905144,within 35 of 180
+A24,37,filtered,Adjacent_O4_N5_A,1.5716494520089408,>=1.65
+A24,38,filtered,C_N_A[3-4],1.1628198484718077,1.2..1.45
+A24,39,filtered,C_N_A[3-4],1.1885743561090363,1.2..1.45
+A24,39,filtered,C_N_A[4-5],1.1265890998940125,1.2..1.45
+A24,39,filtered,Carbonyl_deg[4-5],142.27320213449784,within 35 of 180
+A24,40,passed,,,
+A24,41,filtered,Receptor_clash_CA1_A94CD2,2.192466455845474,>=2.38
+A24,42,filtered,C_N_A[1-2],1.1925644636664288,1.2..1.45
+A24,42,filtered,C_N_A[4-5],1.185133325833004,1.2..1.45
+A24,42,filtered,Carbonyl_deg[1-2],137.03651845011646,within 35 of 180
+A24,42,filtered,Receptor_clash_CA5_A113CE1,1.7503112937806018,>=2.38
+A24,42,filtered,Receptor_clash_C5_A113CZ,2.1367612236942923,>=2.38
+A24,43,filtered,Carbonyl_deg[4-5],-144.12837926784587,within 35 of 180
+A24,43,filtered,Receptor_clash_C5_A94CD1,1.8427605384819614,>=2.38
+A24,43,filtered,Receptor_clash_O5_A94CD1,1.417484123656946,>=2.254
+A24,44,passed,,,
+A24,45,filtered,C_N_A[4-5],1.1562326755458863,1.2..1.45
+A24,45,filtered,Receptor_clash_N1_A93O,2.053018888299728,>=2.149
+A24,46,filtered,Receptor_clash_N1_A94CD1,2.092435905039049,>=2.275
+A24,46,filtered,Receptor_clash_CA1_A94CD1,2.3464702721716004,>=2.38
+A24,47,passed,,,
+A24,48,passed,,,
+A24,49,passed,,,
+A24,50,filtered,C_N_A[4-5],1.0592662554806525,1.2..1.45
+A24,51,filtered,C_N_A[2-3],1.1385995784295724,1.2..1.45
+A24,51,filtered,C_N_A[4-5],1.1856500326824944,1.2..1.45
+A24,52,filtered,C_N_A[4-5],1.0860290051375256,1.2..1.45
+A24,53,passed,,,
+A24,54,passed,,,
+A24,55,filtered,Receptor_clash_N1_A93O,1.962894059700578,>=2.149
+A24,56,passed,,,
+A24,57,filtered,C_N_A[4-5],1.0656542591291034,1.2..1.45
+A24,58,filtered,C_N_A[4-5],1.1239937722247406,1.2..1.45
+A24,59,filtered,C_N_A[4-5],1.1540021663757811,1.2..1.45
+A24,60,filtered,C_N_A[3-4],1.160026292805468,1.2..1.45
+A24,60,filtered,Receptor_clash_O2_A135O,1.8628943348884421,>=2.128
+A24,61,passed,,,
+A24,62,filtered,C_N_A[1-2],1.1887177966195324,1.2..1.45
+A24,62,filtered,C_N_A[2-3],1.1710499562358556,1.2..1.45
+A24,62,filtered,C_N_A[3-4],1.133360489870723,1.2..1.45
+A24,62,filtered,C_N_A[4-5],0.8312430450836893,1.2..1.45
+A24,62,filtered,CA_C_N_deg[4-5],148.8811529094636,105..130
+A24,62,filtered,C_N_CA_deg[4-5],145.97352318733076,110..135
+A24,62,filtered,Carbonyl_deg[4-5],-120.2301818800788,within 35 of 180
+A24,62,filtered,Adjacent_O4_N5_A,1.2550159361537998,>=1.65
+A24,63,filtered,C_N_A[4-5],1.1815303635539804,1.2..1.45
+A24,63,filtered,Carbonyl_deg[4-5],-143.602950808985,within 35 of 180
+A24,63,filtered,Receptor_clash_N1_A93O,1.9456988285580905,>=2.149
+A24,64,passed,,,
+A24,65,passed,,,
+A24,66,filtered,C_N_A[4-5],1.040715619177496,1.2..1.45
+A24,66,filtered,CA_C_N_deg[4-5],130.84362563272683,105..130
+A24,66,filtered,Carbonyl_deg[1-2],116.14918497835265,within 35 of 180
+A24,66,filtered,Adjacent_O1_N2_A,1.4524148856301344,>=1.65
+A24,67,filtered,C_N_A[1-2],1.1827637126662316,1.2..1.45
+A24,67,filtered,C_N_A[3-4],1.1633632278871477,1.2..1.45
+A24,67,filtered,C_N_A[4-5],1.1469350461120265,1.2..1.45
+A24,67,filtered,Carbonyl_deg[1-2],142.79920285713666,within 35 of 180
+A24,67,filtered,Receptor_clash_O5_A94CD2,2.1274337928698848,>=2.254
+A24,68,filtered,C_N_A[4-5],1.1117319820892089,1.2..1.45
+A24,69,filtered,C_N_A[3-4],1.1865277072196847,1.2..1.45
+A24,69,filtered,C_N_A[4-5],1.1779838708573236,1.2..1.45
+A24,70,filtered,C_N_A[2-3],1.1917764052035944,1.2..1.45
+A24,70,filtered,C_N_A[4-5],1.0695615924293471,1.2..1.45
+A24,71,filtered,C_N_A[1-2],1.1485007618630476,1.2..1.45
+A24,72,filtered,C_N_A[3-4],0.8882837384529781,1.2..1.45
+A24,72,filtered,C_N_A[4-5],1.1025842371447165,1.2..1.45
+A24,72,filtered,CA_C_N_deg[3-4],144.22189867235065,105..130
+A24,72,filtered,C_N_CA_deg[3-4],141.52849902192625,110..135
+A24,72,filtered,Carbonyl_deg[4-5],126.42307703815592,within 35 of 180
+A24,72,filtered,Adjacent_O3_N4_A,1.5722627006960352,>=1.65
+A24,73,passed,,,
+A24,74,passed,,,
+A24,75,passed,,,
+A24,76,passed,,,
+A24,77,passed,,,
+A24,78,filtered,C_N_A[3-4],1.1438798013777507,1.2..1.45
+A24,79,passed,,,
+A24,80,passed,,,
+A24,81,filtered,C_N_A[3-4],1.1740123508720006,1.2..1.45
+A24,81,filtered,C_N_A[4-5],1.1715229404497405,1.2..1.45
+A24,82,filtered,C_N_A[4-5],1.1839687495875912,1.2..1.45
+A24,83,filtered,C_N_A[3-4],1.1848350096110418,1.2..1.45
+A24,84,filtered,C_N_A[4-5],1.1956592323902329,1.2..1.45
+A24,85,filtered,C_N_A[4-5],1.1502347586471189,1.2..1.45
+A24,85,filtered,Carbonyl_deg[4-5],114.15348165745289,within 35 of 180
+A24,85,filtered,Adjacent_O4_N5_A,1.3378673327352004,>=1.65
+A24,86,passed,,,
+A24,87,filtered,C_N_A[1-2],1.175383341723032,1.2..1.45
+A24,87,filtered,C_N_A[4-5],1.1829814030659993,1.2..1.45
+A24,87,filtered,Carbonyl_deg[1-2],131.6926575239538,within 35 of 180
+A24,88,passed,,,
+A24,89,filtered,C_N_A[4-5],1.188285319273113,1.2..1.45
+A24,89,filtered,Receptor_clash_O5_A86O,1.6901940106276012,>=2.128
+A24,90,passed,,,
+A24,91,filtered,Carbonyl_deg[1-2],139.21363157277486,within 35 of 180
+A24,92,filtered,C_N_A[4-5],0.8664190671955441,1.2..1.45
+A24,92,filtered,CA_C_N_deg[4-5],141.2717493457526,105..130
+A24,92,filtered,C_N_CA_deg[4-5],143.22730979008696,110..135
+A24,92,filtered,Carbonyl_deg[4-5],-116.18096507910099,within 35 of 180
+A24,92,filtered,Adjacent_O4_N5_A,1.2575627220938104,>=1.65
+A24,93,filtered,C_N_A[4-5],1.0545150544207509,1.2..1.45
+A24,93,filtered,Carbonyl_deg[4-5],138.6560032687102,within 35 of 180
+A24,94,filtered,C_N_A[4-5],1.1509065991643264,1.2..1.45
+A24,94,filtered,Carbonyl_deg[4-5],127.00990319472713,within 35 of 180
+A24,95,passed,,,
+A24,96,filtered,C_N_A[4-5],1.1864122386422034,1.2..1.45
+A24,96,filtered,Carbonyl_deg[4-5],112.78577894990593,within 35 of 180
+A24,96,filtered,Adjacent_O4_N5_A,1.3230971241749399,>=1.65
+A24,97,passed,,,
+A24,98,passed,,,
+A24,99,passed,,,
+A25,0,passed,,,
+A25,1,passed,,,
+A25,2,filtered,C_N_A[2-3],1.1948058419676395,1.2..1.45
+A25,3,filtered,C_N_A[3-4],1.1820807925010925,1.2..1.45
+A25,3,filtered,C_N_A[4-5],1.1517612599840286,1.2..1.45
+A25,3,filtered,Receptor_clash_O1_A96OD1,1.3269624065896504,>=2.128
+A25,4,passed,,,
+A25,5,filtered,C_N_A[4-5],1.1765636404376938,1.2..1.45
+A25,6,filtered,C_N_A[4-5],1.1546397706644262,1.2..1.45
+A25,6,filtered,Receptor_clash_O5_A86O,1.255340712678002,>=2.128
+A25,7,filtered,C_N_A[3-4],1.1886420823780388,1.2..1.45
+A25,7,filtered,C_N_A[4-5],1.0694348975042824,1.2..1.45
+A25,8,filtered,C_N_A[4-5],1.1430892353617914,1.2..1.45
+A25,8,filtered,Carbonyl_deg[1-2],144.25961820975752,within 35 of 180
+A25,9,filtered,C_N_A[2-3],1.1302716487641369,1.2..1.45
+A25,9,filtered,C_N_A[3-4],1.1521883526576708,1.2..1.45
+A25,9,filtered,Carbonyl_deg[2-3],-138.37850498087982,within 35 of 180
+A25,9,filtered,Carbonyl_deg[3-4],126.29184426563066,within 35 of 180
+A25,10,filtered,C_N_A[1-2],1.0991173731681247,1.2..1.45
+A25,10,filtered,C_N_A[3-4],0.7526579568436131,1.2..1.45
+A25,10,filtered,C_N_A[4-5],1.1860864218091378,1.2..1.45
+A25,10,filtered,CA_C_N_deg[3-4],167.39686338957932,105..130
+A25,10,filtered,C_N_CA_deg[3-4],166.25360478006553,110..135
+A25,10,filtered,Carbonyl_deg[1-2],-119.90802597273904,within 35 of 180
+A25,10,filtered,Adjacent_O1_N2_A,1.4954989134064967,>=1.65
+A25,10,filtered,Adjacent_O3_N4_A,1.2033661122035977,>=1.65
+A25,11,filtered,C_N_A[4-5],1.0387901616784774,1.2..1.45
+A25,12,filtered,C_N_A[4-5],1.0398177724967026,1.2..1.45
+A25,12,filtered,Receptor_clash_N1_A93O,2.0588026184527677,>=2.149
+A25,13,passed,,,
+A25,14,filtered,C_N_A[3-4],1.1943726386685176,1.2..1.45
+A25,15,filtered,C_N_A[4-5],1.1525519511067626,1.2..1.45
+A25,16,filtered,C_N_A[4-5],1.1645913446355345,1.2..1.45
+A25,16,filtered,Receptor_clash_N1_A91O,1.9162233144989218,>=2.149
+A25,16,filtered,Receptor_clash_O4_A135O,1.8682951270557377,>=2.128
+A25,17,filtered,C_N_A[4-5],1.1975708747293432,1.2..1.45
+A25,18,filtered,Carbonyl_deg[1-2],131.0537479496868,within 35 of 180
+A25,19,passed,,,
+A25,20,passed,,,
+A25,21,filtered,C_N_A[1-2],1.1715856776181557,1.2..1.45
+A25,21,filtered,C_N_A[4-5],1.1743819651203784,1.2..1.45
+A25,21,filtered,Carbonyl_deg[2-3],112.20806917472798,within 35 of 180
+A25,21,filtered,Adjacent_O2_N3_A,0.5593871646721975,>=1.65
+A25,21,filtered,Adjacent_O2_CA3_A,1.4458928037721221,>=1.65
+A25,22,filtered,C_N_A[4-5],1.0943587163266004,1.2..1.45
+A25,22,filtered,Receptor_clash_C2_A94CD1,2.1007191966771375,>=2.38
+A25,22,filtered,Receptor_clash_O2_A94CD1,2.133912850186945,>=2.254
+A25,23,filtered,C_N_A[4-5],1.1259946713905877,1.2..1.45
+A25,24,passed,,,
+A25,25,passed,,,
+A25,26,filtered,C_N_A[2-3],1.1958034955627146,1.2..1.45
+A25,26,filtered,C_N_A[4-5],1.1647905391099314,1.2..1.45
+A25,27,passed,,,
+A25,28,filtered,C_N_A[3-4],1.198236203759508,1.2..1.45
+A25,29,passed,,,
+A25,30,filtered,C_N_A[1-2],1.1651304647978276,1.2..1.45
+A25,30,filtered,C_N_A[4-5],1.1976497818644642,1.2..1.45
+A25,30,filtered,Receptor_clash_N2_A90NZ,1.9740766957453446,>=2.17
+A25,30,filtered,Receptor_clash_C2_A90NZ,2.1402612705755164,>=2.275
+A25,30,filtered,Receptor_clash_O2_A90NZ,1.8041577621613227,>=2.149
+A25,31,passed,,,
+A25,32,passed,,,
+A25,33,passed,,,
+A25,34,filtered,Receptor_clash_N1_A137O,1.9931551843062858,>=2.149
+A25,35,filtered,C_N_A[4-5],1.192719162250696,1.2..1.45
+A25,36,passed,,,
+A25,37,filtered,C_N_A[4-5],0.9136563905539097,1.2..1.45
+A25,37,filtered,CA_C_N_deg[4-5],137.72540844857176,105..130
+A25,37,filtered,C_N_CA_deg[4-5],139.61181982542448,110..135
+A25,37,filtered,Carbonyl_deg[4-5],139.50864543796683,within 35 of 180
+A25,37,filtered,Adjacent_O4_N5_A,1.5325397221605697,>=1.65
+A25,38,passed,,,
+A25,39,filtered,C_N_A[4-5],1.1486931705203092,1.2..1.45
+A25,39,filtered,Carbonyl_deg[4-5],141.0837159130393,within 35 of 180
+A25,40,passed,,,
+A25,41,filtered,Receptor_clash_CA1_A94CD2,2.2105030698080625,>=2.38
+A25,42,filtered,C_N_A[1-2],1.1156693058429097,1.2..1.45
+A25,42,filtered,C_N_A[4-5],1.1803732460539764,1.2..1.45
+A25,42,filtered,Carbonyl_deg[1-2],134.93423794495556,within 35 of 180
+A25,42,filtered,Receptor_clash_C2_A113CE1,2.290289355680961,>=2.38
+A25,42,filtered,Receptor_clash_N3_A113CE1,1.9916085119872813,>=2.275
+A25,43,filtered,Carbonyl_deg[4-5],-144.38587953065797,within 35 of 180
+A25,43,filtered,Receptor_clash_C5_A94CD1,1.9106085651713702,>=2.38
+A25,43,filtered,Receptor_clash_O5_A94CD1,1.4839485746171237,>=2.254
+A25,44,passed,,,
+A25,45,filtered,C_N_A[4-5],1.1585102502783453,1.2..1.45
+A25,45,filtered,Receptor_clash_N1_A93O,2.0418135537386592,>=2.149
+A25,46,filtered,Receptor_clash_N1_A94CD1,2.0607053197702405,>=2.275
+A25,46,filtered,Receptor_clash_CA1_A94CD1,2.2473938299407292,>=2.38
+A25,47,passed,,,
+A25,48,passed,,,
+A25,49,filtered,Carbonyl_deg[4-5],-138.23765028023075,within 35 of 180
+A25,50,filtered,C_N_A[2-3],1.187725557525811,1.2..1.45
+A25,50,filtered,C_N_A[4-5],1.1578834138202323,1.2..1.45
+A25,51,passed,,,
+A25,52,filtered,C_N_A[4-5],1.064823459546228,1.2..1.45
+A25,53,filtered,Receptor_clash_N1_A104CE1,2.1186989605715674,>=2.275
+A25,54,filtered,C_N_A[4-5],1.191062550834336,1.2..1.45
+A25,54,filtered,Carbonyl_deg[4-5],113.46470685382782,within 35 of 180
+A25,54,filtered,Adjacent_O4_N5_A,1.3216739386096705,>=1.65
+A25,55,filtered,C_N_A[3-4],1.1901264638684401,1.2..1.45
+A25,55,filtered,C_N_A[4-5],1.13981665192258,1.2..1.45
+A25,55,filtered,Carbonyl_deg[3-4],-142.42302919311234,within 35 of 180
+A25,55,filtered,Receptor_clash_N1_A134CG2,2.2716127224755955,>=2.275
+A25,56,passed,,,
+A25,57,filtered,C_N_A[4-5],1.166486605152416,1.2..1.45
+A25,57,filtered,Receptor_clash_O4_A91O,2.062672813485009,>=2.128
+A25,58,filtered,C_N_A[4-5],1.1183241927097893,1.2..1.45
+A25,59,filtered,C_N_A[4-5],1.1536208215874058,1.2..1.45
+A25,60,filtered,C_N_A[1-2],1.1981965615039964,1.2..1.45
+A25,60,filtered,C_N_A[3-4],1.1011071700792803,1.2..1.45
+A25,60,filtered,Carbonyl_deg[1-2],129.2035607194358,within 35 of 180
+A25,60,filtered,Carbonyl_deg[3-4],137.47925210620556,within 35 of 180
+A25,60,filtered,Receptor_clash_O2_A135O,1.8883265403328602,>=2.128
+A25,61,passed,,,
+A25,62,filtered,C_N_A[2-3],1.183030853359283,1.2..1.45
+A25,62,filtered,C_N_A[3-4],1.1390263385892336,1.2..1.45
+A25,62,filtered,C_N_A[4-5],0.9880298578484344,1.2..1.45
+A25,62,filtered,CA_C_N_deg[4-5],133.38208442570024,105..130
+A25,62,filtered,C_N_CA_deg[4-5],135.16784961832784,110..135
+A25,62,filtered,Carbonyl_deg[4-5],-125.601139621935,within 35 of 180
+A25,62,filtered,Adjacent_O4_N5_A,1.4695706856085542,>=1.65
+A25,63,filtered,Receptor_clash_N1_A93O,2.075538998915231,>=2.149
+A25,64,passed,,,
+A25,65,passed,,,
+A25,66,filtered,C_N_A[1-2],1.1696520850235779,1.2..1.45
+A25,66,filtered,C_N_A[4-5],1.1031164943014866,1.2..1.45
+A25,66,filtered,Carbonyl_deg[1-2],113.54037757104646,within 35 of 180
+A25,66,filtered,Adjacent_O1_N2_A,1.3151201466025817,>=1.65
+A25,67,filtered,C_N_A[1-2],1.1707766652953047,1.2..1.45
+A25,67,filtered,C_N_A[3-4],1.1414333094841724,1.2..1.45
+A25,67,filtered,C_N_A[4-5],1.1256398180590443,1.2..1.45
+A25,67,filtered,Carbonyl_deg[1-2],140.4529711893846,within 35 of 180
+A25,68,filtered,C_N_A[4-5],1.161384518581163,1.2..1.45
+A25,69,filtered,C_N_A[1-2],1.1630997377697243,1.2..1.45
+A25,69,filtered,C_N_A[3-4],1.1653021067517217,1.2..1.45
+A25,69,filtered,C_N_A[4-5],1.182520190102478,1.2..1.45
+A25,69,filtered,Carbonyl_deg[2-3],110.82003454597759,within 35 of 180
+A25,69,filtered,Adjacent_O2_N3_A,1.1621966270816644,>=1.65
+A25,70,filtered,C_N_A[2-3],1.1952213184176406,1.2..1.45
+A25,70,filtered,C_N_A[4-5],1.0823285083559404,1.2..1.45
+A25,71,filtered,C_N_A[4-5],1.1708573781635416,1.2..1.45
+A25,72,passed,,,
+A25,73,filtered,C_N_A[4-5],1.1938915361120537,1.2..1.45
+A25,74,passed,,,
+A25,75,passed,,,
+A25,76,filtered,C_N_A[2-3],1.1639523186110345,1.2..1.45
+A25,77,passed,,,
+A25,78,filtered,C_N_A[3-4],1.1648733836773855,1.2..1.45
+A25,79,passed,,,
+A25,80,passed,,,
+A25,81,filtered,C_N_A[3-4],1.161437471412043,1.2..1.45
+A25,81,filtered,C_N_A[4-5],1.1931349462655085,1.2..1.45
+A25,82,filtered,C_N_A[4-5],1.1921619017566374,1.2..1.45
+A25,83,filtered,C_N_A[3-4],1.1874106282158678,1.2..1.45
+A25,84,filtered,C_N_A[4-5],1.1931127356624767,1.2..1.45
+A25,85,filtered,C_N_A[3-4],1.1991230128723231,1.2..1.45
+A25,85,filtered,C_N_A[4-5],1.1531721467326521,1.2..1.45
+A25,85,filtered,Carbonyl_deg[4-5],115.01038532476673,within 35 of 180
+A25,85,filtered,Adjacent_O4_N5_A,1.3711615513862678,>=1.65
+A25,86,passed,,,
+A25,87,filtered,C_N_A[4-5],1.1863443850754287,1.2..1.45
+A25,88,passed,,,
+A25,89,filtered,C_N_A[3-4],1.1650317592237593,1.2..1.45
+A25,89,filtered,C_N_A[4-5],1.150850989485604,1.2..1.45
+A25,89,filtered,Receptor_clash_O3_A108O,1.7026422101913878,>=2.128
+A25,90,passed,,,
+A25,91,passed,,,
+A25,92,filtered,C_N_A[4-5],0.8516918456812893,1.2..1.45
+A25,92,filtered,CA_C_N_deg[4-5],143.18231282465908,105..130
+A25,92,filtered,C_N_CA_deg[4-5],145.09316444150625,110..135
+A25,92,filtered,Carbonyl_deg[4-5],-114.06173678774061,within 35 of 180
+A25,92,filtered,Adjacent_O4_N5_A,1.2245991180790547,>=1.65
+A25,93,filtered,C_N_A[4-5],1.1118480111957731,1.2..1.45
+A25,93,filtered,Receptor_clash_O1_A86CD,1.7825283464473316,>=2.254
+A25,94,filtered,C_N_A[4-5],1.1734658069155666,1.2..1.45
+A25,94,filtered,Carbonyl_deg[1-2],134.08673453856082,within 35 of 180
+A25,94,filtered,Carbonyl_deg[4-5],126.49664204710892,within 35 of 180
+A25,95,passed,,,
+A25,96,passed,,,
+A25,97,passed,,,
+A25,98,passed,,,
+A25,99,passed,,,
+A26,0,passed,,,
+A26,1,filtered,C_N_A[4-5],1.169368205485339,1.2..1.45
+A26,2,filtered,C_N_A[4-5],1.1963030552497969,1.2..1.45
+A26,2,filtered,Carbonyl_deg[4-5],-143.04972000727963,within 35 of 180
+A26,3,filtered,C_N_A[3-4],1.1736247270742024,1.2..1.45
+A26,3,filtered,C_N_A[4-5],1.1460113437483967,1.2..1.45
+A26,3,filtered,Receptor_clash_O1_A96OD1,1.361751725907203,>=2.128
+A26,4,passed,,,
+A26,5,filtered,C_N_A[4-5],1.1609504726731459,1.2..1.45
+A26,6,filtered,C_N_A[4-5],1.1593243722099524,1.2..1.45
+A26,6,filtered,Receptor_clash_O5_A86O,1.250061560244168,>=2.128
+A26,7,filtered,C_N_A[3-4],1.0858669347576602,1.2..1.45
+A26,7,filtered,C_N_A[4-5],1.1788787045324036,1.2..1.45
+A26,7,filtered,Carbonyl_deg[4-5],-128.3133593959214,within 35 of 180
+A26,8,filtered,C_N_A[3-4],1.1953731634933105,1.2..1.45
+A26,8,filtered,C_N_A[4-5],1.0680753718722302,1.2..1.45
+A26,9,filtered,C_N_A[2-3],1.1158113639858684,1.2..1.45
+A26,9,filtered,C_N_A[3-4],1.1520034722169858,1.2..1.45
+A26,9,filtered,Carbonyl_deg[2-3],-137.76950457924283,within 35 of 180
+A26,9,filtered,Carbonyl_deg[3-4],127.9363663133505,within 35 of 180
+A26,10,filtered,C_N_A[1-2],1.1970609842443278,1.2..1.45
+A26,10,filtered,Carbonyl_deg[1-2],140.2786208646254,within 35 of 180
+A26,11,filtered,Carbonyl_deg[1-2],142.01977061174827,within 35 of 180
+A26,12,filtered,C_N_A[4-5],1.1603852808442545,1.2..1.45
+A26,12,filtered,Receptor_clash_N1_A93O,2.0637391603367954,>=2.149
+A26,13,passed,,,
+A26,14,filtered,C_N_A[4-5],1.1871133054599294,1.2..1.45
+A26,15,filtered,Carbonyl_deg[1-2],-140.03555006113268,within 35 of 180
+A26,15,filtered,Receptor_clash_C1_A94CD1,2.346152032661516,>=2.38
+A26,15,filtered,Receptor_clash_O1_A94CD1,1.3472348988343494,>=2.254
+A26,16,filtered,Receptor_clash_N1_A93O,2.086641140267563,>=2.149
+A26,17,passed,,,
+A26,18,filtered,C_N_A[3-4],1.1985432824892057,1.2..1.45
+A26,18,filtered,C_N_A[4-5],1.0914820200076594,1.2..1.45
+A26,18,filtered,Carbonyl_deg[3-4],121.13533956478516,within 35 of 180
+A26,18,filtered,Carbonyl_deg[4-5],103.73749530829565,within 35 of 180
+A26,18,filtered,Adjacent_O3_N4_A,1.6007467007618645,>=1.65
+A26,18,filtered,Adjacent_O4_N5_A,1.0405733996215751,>=1.65
+A26,18,filtered,Receptor_clash_O5_A91O,1.9472562389537227,>=2.128
+A26,19,passed,,,
+A26,20,passed,,,
+A26,21,filtered,C_N_A[1-2],1.1756347221820198,1.2..1.45
+A26,21,filtered,C_N_A[4-5],1.1748387123345925,1.2..1.45
+A26,21,filtered,Carbonyl_deg[2-3],111.40903458220843,within 35 of 180
+A26,21,filtered,Adjacent_O2_N3_A,0.6135804755694233,>=1.65
+A26,21,filtered,Adjacent_O2_CA3_A,1.4675333045624541,>=1.65
+A26,22,filtered,C_N_A[4-5],1.0701649405582279,1.2..1.45
+A26,23,filtered,C_N_A[4-5],1.0939606939922453,1.2..1.45
+A26,24,passed,,,
+A26,25,passed,,,
+A26,26,filtered,C_N_A[4-5],1.1800855901162428,1.2..1.45
+A26,27,passed,,,
+A26,28,filtered,C_N_A[3-4],1.198468188981253,1.2..1.45
+A26,29,passed,,,
+A26,30,filtered,C_N_A[1-2],1.1566676272810625,1.2..1.45
+A26,30,filtered,Carbonyl_deg[1-2],144.15823631679834,within 35 of 180
+A26,31,filtered,C_N_A[2-3],1.198552877431779,1.2..1.45
+A26,31,filtered,C_N_A[3-4],1.1417534760183552,1.2..1.45
+A26,31,filtered,C_N_A[4-5],1.052021387615288,1.2..1.45
+A26,31,filtered,CA_C_N_deg[4-5],132.06904842369667,105..130
+A26,32,passed,,,
+A26,33,passed,,,
+A26,34,filtered,Receptor_clash_N1_A137O,1.9890284447551143,>=2.149
+A26,35,filtered,C_N_A[4-5],1.1865681607054863,1.2..1.45
+A26,36,passed,,,
+A26,37,passed,,,
+A26,38,passed,,,
+A26,39,filtered,C_N_A[1-2],1.192385004937587,1.2..1.45
+A26,39,filtered,C_N_A[3-4],1.184658600610316,1.2..1.45
+A26,39,filtered,C_N_A[4-5],1.161113689523989,1.2..1.45
+A26,40,passed,,,
+A26,41,filtered,Receptor_clash_CA1_A94CD2,2.2137132299372744,>=2.38
+A26,42,filtered,C_N_A[1-2],1.125027110784445,1.2..1.45
+A26,42,filtered,C_N_A[4-5],1.1636361115056546,1.2..1.45
+A26,42,filtered,Carbonyl_deg[1-2],144.4023453542582,within 35 of 180
+A26,43,filtered,Receptor_clash_C5_A94CD1,1.9040142589161249,>=2.38
+A26,43,filtered,Receptor_clash_O5_A94CD1,1.4851974130604197,>=2.254
+A26,44,passed,,,
+A26,45,filtered,C_N_A[4-5],1.1598508524806113,1.2..1.45
+A26,45,filtered,Receptor_clash_N1_A93O,2.0347204762438986,>=2.149
+A26,46,filtered,Receptor_clash_N1_A94CD1,1.7749482663188056,>=2.275
+A26,46,filtered,Receptor_clash_CA1_A94CD1,2.04744174920957,>=2.38
+A26,47,passed,,,
+A26,48,filtered,C_N_A[4-5],1.1797177628568598,1.2..1.45
+A26,49,passed,,,
+A26,50,filtered,C_N_A[2-3],1.1877078765420388,1.2..1.45
+A26,50,filtered,C_N_A[3-4],1.1951677706497943,1.2..1.45
+A26,50,filtered,C_N_A[4-5],1.1337834890313052,1.2..1.45
+A26,51,filtered,C_N_A[4-5],0.9653377647227931,1.2..1.45
+A26,51,filtered,CA_C_N_deg[4-5],135.6365135036191,105..130
+A26,51,filtered,C_N_CA_deg[4-5],140.27998474157923,110..135
+A26,51,filtered,Carbonyl_deg[4-5],103.64950973462335,within 35 of 180
+A26,51,filtered,Adjacent_O4_N5_A,1.1020825740388052,>=1.65
+A26,52,passed,,,
+A26,53,filtered,C_N_A[1-2],1.151845909833427,1.2..1.45
+A26,53,filtered,Carbonyl_deg[1-2],138.4519602940016,within 35 of 180
+A26,54,filtered,C_N_A[1-2],1.1958933898972768,1.2..1.45
+A26,54,filtered,C_N_A[4-5],1.1773194129037376,1.2..1.45
+A26,55,filtered,Receptor_clash_N1_A93O,1.9489676051832743,>=2.149
+A26,56,passed,,,
+A26,57,filtered,C_N_A[4-5],1.0610697432308607,1.2..1.45
+A26,58,filtered,C_N_A[4-5],1.1455409202643096,1.2..1.45
+A26,59,filtered,C_N_A[4-5],1.159831022175213,1.2..1.45
+A26,60,passed,,,
+A26,61,filtered,C_N_A[3-4],1.1840599646977337,1.2..1.45
+A26,62,filtered,C_N_A[2-3],1.1776629398940923,1.2..1.45
+A26,62,filtered,C_N_A[3-4],1.1392532642042321,1.2..1.45
+A26,62,filtered,C_N_A[4-5],0.9604113701950828,1.2..1.45
+A26,62,filtered,CA_C_N_deg[4-5],136.13199763013017,105..130
+A26,62,filtered,C_N_CA_deg[4-5],137.60558079690082,110..135
+A26,62,filtered,Carbonyl_deg[4-5],-118.06718038332617,within 35 of 180
+A26,62,filtered,Adjacent_O4_N5_A,1.335856653986497,>=1.65
+A26,63,filtered,C_N_A[4-5],1.1926734674671007,1.2..1.45
+A26,63,filtered,Carbonyl_deg[4-5],-142.26624848668862,within 35 of 180
+A26,63,filtered,Receptor_clash_N1_A93O,1.931185732963817,>=2.149
+A26,64,passed,,,
+A26,65,passed,,,
+A26,66,filtered,C_N_A[4-5],0.9909475263605041,1.2..1.45
+A26,66,filtered,CA_C_N_deg[4-5],131.91746999502817,105..130
+A26,66,filtered,C_N_CA_deg[4-5],135.5270501398523,110..135
+A26,67,filtered,C_N_A[1-2],1.142358962848367,1.2..1.45
+A26,67,filtered,C_N_A[3-4],1.1445824566190075,1.2..1.45
+A26,67,filtered,C_N_A[4-5],1.0568661220798037,1.2..1.45
+A26,67,filtered,Carbonyl_deg[1-2],141.98868416316412,within 35 of 180
+A26,68,filtered,C_N_A[4-5],1.1629901117378458,1.2..1.45
+A26,69,filtered,C_N_A[1-2],1.1874085227923887,1.2..1.45
+A26,69,filtered,C_N_A[3-4],1.1955132788890297,1.2..1.45
+A26,69,filtered,C_N_A[4-5],1.173927169802282,1.2..1.45
+A26,70,filtered,C_N_A[2-3],1.188998317913022,1.2..1.45
+A26,70,filtered,C_N_A[4-5],1.045489359104147,1.2..1.45
+A26,71,filtered,C_N_A[1-2],1.1631156434336196,1.2..1.45
+A26,71,filtered,Carbonyl_deg[1-2],-132.52354262675044,within 35 of 180
+A26,72,passed,,,
+A26,73,passed,,,
+A26,74,passed,,,
+A26,75,passed,,,
+A26,76,passed,,,
+A26,77,passed,,,
+A26,78,filtered,C_N_A[3-4],1.1571598852362606,1.2..1.45
+A26,79,passed,,,
+A26,80,passed,,,
+A26,81,filtered,C_N_A[3-4],1.180428735671916,1.2..1.45
+A26,81,filtered,C_N_A[4-5],1.1722205423895296,1.2..1.45
+A26,82,filtered,C_N_A[4-5],1.185849062908093,1.2..1.45
+A26,83,filtered,C_N_A[3-4],1.1867105797118345,1.2..1.45
+A26,84,filtered,C_N_A[4-5],1.1939221080120759,1.2..1.45
+A26,85,filtered,C_N_A[4-5],1.1530901959517295,1.2..1.45
+A26,85,filtered,Carbonyl_deg[4-5],115.32686181079848,within 35 of 180
+A26,85,filtered,Adjacent_O4_N5_A,1.3837174567085557,>=1.65
+A26,86,passed,,,
+A26,87,filtered,C_N_A[1-2],1.1728942833861882,1.2..1.45
+A26,87,filtered,C_N_A[4-5],1.1790848145913848,1.2..1.45
+A26,87,filtered,Carbonyl_deg[1-2],132.17236842127696,within 35 of 180
+A26,88,passed,,,
+A26,89,filtered,C_N_A[4-5],1.1864021240709255,1.2..1.45
+A26,89,filtered,Receptor_clash_O5_A86O,1.6954452981212425,>=2.128
+A26,90,passed,,,
+A26,91,filtered,Carbonyl_deg[1-2],138.82235661886892,within 35 of 180
+A26,92,filtered,C_N_A[4-5],0.8696326810786275,1.2..1.45
+A26,92,filtered,CA_C_N_deg[4-5],140.97554824255047,105..130
+A26,92,filtered,C_N_CA_deg[4-5],145.81678741130565,110..135
+A26,92,filtered,Adjacent_O4_N5_A,1.5657142140250255,>=1.65
+A26,93,filtered,C_N_A[4-5],1.1924063904558702,1.2..1.45
+A26,94,filtered,C_N_A[4-5],1.1150699529625934,1.2..1.45
+A26,94,filtered,Carbonyl_deg[4-5],126.07953997892606,within 35 of 180
+A26,94,filtered,Adjacent_O4_N5_A,1.6222148439710449,>=1.65
+A26,95,passed,,,
+A26,96,passed,,,
+A26,97,passed,,,
+A26,98,passed,,,
+A26,99,passed,,,
+A27,0,filtered,C_N_A[1-2],1.190488975169448,1.2..1.45
+A27,1,passed,,,
+A27,2,filtered,C_N_A[4-5],1.1627742687211482,1.2..1.45
+A27,3,filtered,C_N_A[3-4],1.1776221804976337,1.2..1.45
+A27,3,filtered,C_N_A[4-5],1.1599228422615024,1.2..1.45
+A27,3,filtered,Receptor_clash_O1_A96OD1,1.3866773689749414,>=2.128
+A27,4,passed,,,
+A27,5,passed,,,
+A27,6,filtered,C_N_A[4-5],1.1569088123097684,1.2..1.45
+A27,6,filtered,Receptor_clash_O5_A86O,1.2938495460005721,>=2.128
+A27,7,filtered,C_N_A[3-4],1.189840745646239,1.2..1.45
+A27,7,filtered,Receptor_clash_O2_A93O,1.6358576650711807,>=2.128
+A27,8,filtered,C_N_A[3-4],1.1821924547213098,1.2..1.45
+A27,8,filtered,C_N_A[4-5],1.0671499426041318,1.2..1.45
+A27,9,filtered,C_N_A[2-3],1.1152986147216355,1.2..1.45
+A27,9,filtered,C_N_A[3-4],1.1444146975637821,1.2..1.45
+A27,9,filtered,Carbonyl_deg[3-4],121.9134516383281,within 35 of 180
+A27,9,filtered,Adjacent_O3_N4_A,1.5786478391332237,>=1.65
+A27,10,filtered,C_N_A[1-2],1.185609126145711,1.2..1.45
+A27,10,filtered,Carbonyl_deg[1-2],139.57119618786987,within 35 of 180
+A27,11,filtered,C_N_A[4-5],1.0294080823463503,1.2..1.45
+A27,11,filtered,Carbonyl_deg[4-5],143.8324440802209,within 35 of 180
+A27,12,filtered,C_N_A[4-5],1.1591091406765799,1.2..1.45
+A27,12,filtered,Receptor_clash_N1_A93O,2.075324980650896,>=2.149
+A27,13,passed,,,
+A27,14,filtered,C_N_A[1-2],1.1315325890136803,1.2..1.45
+A27,15,passed,,,
+A27,16,filtered,C_N_A[4-5],1.1652480422639626,1.2..1.45
+A27,16,filtered,Receptor_clash_N1_A91O,1.8751336563095464,>=2.149
+A27,16,filtered,Receptor_clash_O4_A135O,1.9131460875824147,>=2.128
+A27,17,passed,,,
+A27,18,filtered,C_N_A[4-5],1.0355037421467859,1.2..1.45
+A27,18,filtered,CA_C_N_deg[4-5],130.57224718324517,105..130
+A27,18,filtered,Carbonyl_deg[3-4],119.95757627339087,within 35 of 180
+A27,18,filtered,Carbonyl_deg[4-5],108.72605438422163,within 35 of 180
+A27,18,filtered,Adjacent_O3_N4_A,1.5784980202711685,>=1.65
+A27,18,filtered,Adjacent_O4_N5_A,1.196171392401606,>=1.65
+A27,19,passed,,,
+A27,20,passed,,,
+A27,21,filtered,C_N_A[1-2],1.1716727358780683,1.2..1.45
+A27,21,filtered,C_N_A[4-5],1.1675842582015228,1.2..1.45
+A27,21,filtered,Carbonyl_deg[2-3],110.1440162502945,within 35 of 180
+A27,21,filtered,Adjacent_O2_N3_A,0.761554331613968,>=1.65
+A27,21,filtered,Adjacent_O2_CA3_A,1.5473687343358056,>=1.65
+A27,22,filtered,C_N_A[3-4],1.19299664710342,1.2..1.45
+A27,22,filtered,C_N_A[4-5],1.1469197879538071,1.2..1.45
+A27,23,filtered,C_N_A[4-5],1.1151564912603056,1.2..1.45
+A27,24,passed,,,
+A27,25,passed,,,
+A27,26,filtered,C_N_A[4-5],1.1885701493811813,1.2..1.45
+A27,27,passed,,,
+A27,28,filtered,C_N_A[3-4],1.1981527448535128,1.2..1.45
+A27,29,passed,,,
+A27,30,filtered,C_N_A[1-2],1.1669113076836646,1.2..1.45
+A27,30,filtered,C_N_A[4-5],1.1925258907042657,1.2..1.45
+A27,30,filtered,Receptor_clash_N2_A90NZ,1.9492862179140555,>=2.17
+A27,30,filtered,Receptor_clash_C2_A90NZ,2.0676242152779682,>=2.275
+A27,30,filtered,Receptor_clash_O2_A90NZ,1.762055347004162,>=2.149
+A27,31,filtered,C_N_A[3-4],1.1540697552574548,1.2..1.45
+A27,31,filtered,C_N_A[4-5],1.0749237182237636,1.2..1.45
+A27,32,passed,,,
+A27,33,filtered,C_N_A[1-2],1.1937085071322888,1.2..1.45
+A27,33,filtered,C_N_A[3-4],1.172055032837624,1.2..1.45
+A27,33,filtered,C_N_A[4-5],1.0603853073293685,1.2..1.45
+A27,33,filtered,CA_C_N_deg[4-5],132.0412822183888,105..130
+A27,33,filtered,Carbonyl_deg[4-5],-121.6197726842063,within 35 of 180
+A27,33,filtered,Adjacent_O4_N5_A,1.4611273045152506,>=1.65
+A27,34,filtered,Receptor_clash_N1_A137O,1.9883914025912144,>=2.149
+A27,35,filtered,C_N_A[4-5],1.1911817661465447,1.2..1.45
+A27,36,passed,,,
+A27,37,passed,,,
+A27,38,passed,,,
+A27,39,filtered,C_N_A[4-5],1.1683976206754276,1.2..1.45
+A27,40,filtered,C_N_A[4-5],1.1982912834532333,1.2..1.45
+A27,40,filtered,Receptor_clash_N1_A134CG2,2.1697249720462737,>=2.275
+A27,41,filtered,Receptor_clash_CA1_A94CD2,2.2495919155729815,>=2.38
+A27,42,filtered,C_N_A[4-5],1.1148982016309819,1.2..1.45
+A27,42,filtered,Carbonyl_deg[4-5],-142.91426827182454,within 35 of 180
+A27,43,filtered,Receptor_clash_C5_A94CD1,1.9007422397870517,>=2.38
+A27,43,filtered,Receptor_clash_O5_A94CD1,1.4516059681442959,>=2.254
+A27,44,passed,,,
+A27,45,filtered,C_N_A[4-5],1.1646862238388502,1.2..1.45
+A27,45,filtered,Receptor_clash_N1_A93O,2.0516964105494577,>=2.149
+A27,46,filtered,Receptor_clash_N1_A94CD1,1.9547830018807089,>=2.275
+A27,46,filtered,Receptor_clash_CA1_A94CD1,2.257448406003706,>=2.38
+A27,47,passed,,,
+A27,48,filtered,C_N_A[4-5],1.1922638130883614,1.2..1.45
+A27,49,filtered,Carbonyl_deg[4-5],-137.43211523823726,within 35 of 180
+A27,50,filtered,C_N_A[3-4],1.1490979070557925,1.2..1.45
+A27,50,filtered,C_N_A[4-5],1.0909285036151537,1.2..1.45
+A27,50,filtered,Carbonyl_deg[4-5],134.79790889074118,within 35 of 180
+A27,51,filtered,C_N_A[4-5],1.0509995242624965,1.2..1.45
+A27,51,filtered,Carbonyl_deg[4-5],95.36386057500835,within 35 of 180
+A27,51,filtered,Adjacent_O4_N5_A,0.8011909884665458,>=1.65
+A27,52,filtered,Receptor_clash_N1_A94CD2,1.406686326985663,>=2.275
+A27,52,filtered,Receptor_clash_CA1_A94CD2,2.062008101223351,>=2.38
+A27,53,passed,,,
+A27,54,passed,,,
+A27,55,filtered,Receptor_clash_N1_A93O,1.9839889914965478,>=2.149
+A27,56,filtered,C_N_A[1-2],1.1841794627504745,1.2..1.45
+A27,56,filtered,Carbonyl_deg[1-2],118.00274755210553,within 35 of 180
+A27,56,filtered,Adjacent_O1_N2_A,1.496850359922459,>=1.65
+A27,57,filtered,C_N_A[4-5],1.0643613108338699,1.2..1.45
+A27,58,filtered,C_N_A[4-5],1.137771945514566,1.2..1.45
+A27,59,filtered,C_N_A[4-5],1.166586902035163,1.2..1.45
+A27,60,passed,,,
+A27,61,filtered,C_N_A[3-4],1.174776574502573,1.2..1.45
+A27,62,filtered,C_N_A[2-3],1.1736485845430904,1.2..1.45
+A27,62,filtered,C_N_A[3-4],1.1352224451621828,1.2..1.45
+A27,62,filtered,C_N_A[4-5],0.9385808436144439,1.2..1.45
+A27,62,filtered,CA_C_N_deg[4-5],136.31293487724403,105..130
+A27,62,filtered,C_N_CA_deg[4-5],136.8776613848967,110..135
+A27,62,filtered,Carbonyl_deg[4-5],-138.68749998956,within 35 of 180
+A27,62,filtered,Adjacent_O4_N5_A,1.555243067819305,>=1.65
+A27,63,filtered,C_N_A[4-5],1.1576445914010036,1.2..1.45
+A27,63,filtered,Receptor_clash_N1_A93O,1.982876110267446,>=2.149
+A27,64,passed,,,
+A27,65,passed,,,
+A27,66,filtered,C_N_A[4-5],1.0378713793144134,1.2..1.45
+A27,67,filtered,C_N_A[1-2],1.1264235437880394,1.2..1.45
+A27,67,filtered,C_N_A[3-4],1.1631010274262492,1.2..1.45
+A27,67,filtered,C_N_A[4-5],1.111499887539356,1.2..1.45
+A27,68,filtered,C_N_A[4-5],1.1544453213556731,1.2..1.45
+A27,69,filtered,Receptor_clash_N1_A94CD1,1.7799103707162462,>=2.275
+A27,70,filtered,C_N_A[2-3],1.190991603664777,1.2..1.45
+A27,70,filtered,C_N_A[4-5],1.0624509400438205,1.2..1.45
+A27,71,passed,,,
+A27,72,passed,,,
+A27,73,passed,,,
+A27,74,passed,,,
+A27,75,passed,,,
+A27,76,filtered,C_N_A[2-3],1.161897155517647,1.2..1.45
+A27,77,passed,,,
+A27,78,filtered,C_N_A[3-4],1.1653471585755042,1.2..1.45
+A27,79,passed,,,
+A27,80,filtered,C_N_A[1-2],1.18871443164454,1.2..1.45
+A27,80,filtered,C_N_A[4-5],1.0120676854835353,1.2..1.45
+A27,80,filtered,Carbonyl_deg[4-5],120.99557068332588,within 35 of 180
+A27,80,filtered,Adjacent_O4_N5_A,1.4360988823893681,>=1.65
+A27,81,filtered,C_N_A[2-3],1.193044424990119,1.2..1.45
+A27,81,filtered,C_N_A[3-4],1.1728550635095538,1.2..1.45
+A27,82,filtered,C_N_A[4-5],1.1886210497883671,1.2..1.45
+A27,83,filtered,C_N_A[3-4],1.1828309262105083,1.2..1.45
+A27,84,filtered,C_N_A[4-5],1.1924370004323077,1.2..1.45
+A27,85,filtered,C_N_A[3-4],1.19932105793236,1.2..1.45
+A27,85,filtered,C_N_A[4-5],1.1582059402368803,1.2..1.45
+A27,85,filtered,Carbonyl_deg[4-5],126.98224299849687,within 35 of 180
+A27,86,passed,,,
+A27,87,filtered,C_N_A[4-5],1.186772935316608,1.2..1.45
+A27,88,passed,,,
+A27,89,filtered,C_N_A[4-5],1.1904562150705076,1.2..1.45
+A27,89,filtered,Receptor_clash_O5_A86O,1.5939731546173226,>=2.128
+A27,90,passed,,,
+A27,91,filtered,Carbonyl_deg[1-2],135.95103191105102,within 35 of 180
+A27,92,filtered,C_N_A[4-5],0.8684198293452312,1.2..1.45
+A27,92,filtered,CA_C_N_deg[4-5],141.9495466023051,105..130
+A27,92,filtered,C_N_CA_deg[4-5],146.44716777427615,110..135
+A27,92,filtered,Adjacent_O4_N5_A,1.5677161732915832,>=1.65
+A27,93,filtered,C_N_A[1-2],1.1956809775186692,1.2..1.45
+A27,93,filtered,C_N_A[4-5],1.1873335672842755,1.2..1.45
+A27,94,filtered,C_N_A[4-5],1.134076716981702,1.2..1.45
+A27,94,filtered,Carbonyl_deg[4-5],126.54274392479428,within 35 of 180
+A27,95,passed,,,
+A27,96,passed,,,
+A27,97,passed,,,
+A27,98,passed,,,
+A27,99,passed,,,
+A28,0,passed,,,
+A28,1,passed,,,
+A28,2,filtered,C_N_A[4-5],1.1922818458737012,1.2..1.45
+A28,3,filtered,C_N_A[2-3],1.1779257192200197,1.2..1.45
+A28,3,filtered,C_N_A[3-4],1.1703311497178905,1.2..1.45
+A28,3,filtered,C_N_A[4-5],1.107865063985681,1.2..1.45
+A28,3,filtered,Receptor_clash_O1_A96OD1,1.595744429403089,>=2.128
+A28,4,filtered,Receptor_clash_C5_A94CD1,2.152123398379806,>=2.38
+A28,4,filtered,Receptor_clash_O5_A94CD1,1.7770767446592068,>=2.254
+A28,5,filtered,C_N_A[1-2],1.1845188896763093,1.2..1.45
+A28,5,filtered,C_N_A[4-5],1.0806613715683568,1.2..1.45
+A28,6,filtered,C_N_A[4-5],1.158499460509152,1.2..1.45
+A28,6,filtered,Receptor_clash_O5_A86O,1.2836832049981495,>=2.128
+A28,7,filtered,C_N_A[3-4],1.114250869418556,1.2..1.45
+A28,7,filtered,C_N_A[4-5],1.1839011783083944,1.2..1.45
+A28,7,filtered,Carbonyl_deg[4-5],143.92283239473463,within 35 of 180
+A28,8,filtered,C_N_A[3-4],1.1304985625820143,1.2..1.45
+A28,8,filtered,C_N_A[4-5],1.0553013787539551,1.2..1.45
+A28,8,filtered,Carbonyl_deg[3-4],144.0216543156583,within 35 of 180
+A28,9,filtered,C_N_A[2-3],1.1096873433539736,1.2..1.45
+A28,9,filtered,C_N_A[3-4],1.14658013239372,1.2..1.45
+A28,9,filtered,Carbonyl_deg[2-3],119.6105345360678,within 35 of 180
+A28,9,filtered,Carbonyl_deg[3-4],124.57872215798581,within 35 of 180
+A28,9,filtered,Adjacent_O2_N3_A,1.4871617262423042,>=1.65
+A28,9,filtered,Adjacent_O3_N4_A,1.6413780795417061,>=1.65
+A28,10,filtered,C_N_A[1-2],1.1955906490099366,1.2..1.45
+A28,10,filtered,Carbonyl_deg[1-2],140.2311869335758,within 35 of 180
+A28,11,filtered,Carbonyl_deg[1-2],139.789877656546,within 35 of 180
+A28,12,filtered,C_N_A[4-5],1.1453632611534208,1.2..1.45
+A28,12,filtered,Receptor_clash_N1_A93O,2.0720654334095068,>=2.149
+A28,13,filtered,C_N_A[3-4],1.1975913326339673,1.2..1.45
+A28,13,filtered,Receptor_clash_O1_A135O,1.9644258425389414,>=2.128
+A28,14,passed,,,
+A28,15,passed,,,
+A28,16,filtered,C_N_A[4-5],1.0428969268340933,1.2..1.45
+A28,16,filtered,Carbonyl_deg[4-5],141.6445529294718,within 35 of 180
+A28,16,filtered,Receptor_clash_N1_A93O,1.8573637471322433,>=2.149
+A28,17,passed,,,
+A28,18,filtered,C_N_A[3-4],1.1994502907582292,1.2..1.45
+A28,18,filtered,C_N_A[4-5],1.1096621107346167,1.2..1.45
+A28,18,filtered,Carbonyl_deg[3-4],119.57362914977399,within 35 of 180
+A28,18,filtered,Carbonyl_deg[4-5],138.70141703290977,within 35 of 180
+A28,18,filtered,Adjacent_O3_N4_A,1.5544252957282967,>=1.65
+A28,18,filtered,Receptor_clash_O5_A91O,1.8661914936534323,>=2.128
+A28,19,passed,,,
+A28,20,passed,,,
+A28,21,filtered,C_N_A[1-2],1.1713483683345431,1.2..1.45
+A28,21,filtered,C_N_A[4-5],1.1692766995027322,1.2..1.45
+A28,21,filtered,Carbonyl_deg[2-3],112.0901553935773,within 35 of 180
+A28,21,filtered,Adjacent_O2_N3_A,1.1628211384387512,>=1.65
+A28,22,filtered,C_N_A[1-2],1.1949238469459071,1.2..1.45
+A28,22,filtered,C_N_A[4-5],1.1670844014037713,1.2..1.45
+A28,23,passed,,,
+A28,24,passed,,,
+A28,25,passed,,,
+A28,26,filtered,C_N_A[4-5],1.194213130056778,1.2..1.45
+A28,27,passed,,,
+A28,28,passed,,,
+A28,29,passed,,,
+A28,30,filtered,C_N_A[1-2],1.195486093603772,1.2..1.45
+A28,30,filtered,Carbonyl_deg[1-2],125.98224690797598,within 35 of 180
+A28,31,filtered,C_N_A[3-4],1.1894872845053812,1.2..1.45
+A28,31,filtered,C_N_A[4-5],1.1572804327387565,1.2..1.45
+A28,32,passed,,,
+A28,33,filtered,C_N_A[4-5],0.8411188976595422,1.2..1.45
+A28,33,filtered,CA_C_N_deg[4-5],146.91217983002664,105..130
+A28,33,filtered,C_N_CA_deg[4-5],149.17962756753434,110..135
+A28,33,filtered,Adjacent_O4_N5_A,1.5157935215589255,>=1.65
+A28,34,filtered,Receptor_clash_N1_A137O,1.9943016601158008,>=2.149
+A28,35,filtered,C_N_A[4-5],1.18756768228173,1.2..1.45
+A28,36,passed,,,
+A28,37,passed,,,
+A28,38,passed,,,
+A28,39,filtered,C_N_A[1-2],1.1938148935241162,1.2..1.45
+A28,39,filtered,C_N_A[3-4],1.1351414008836083,1.2..1.45
+A28,39,filtered,C_N_A[4-5],1.157717582141689,1.2..1.45
+A28,39,filtered,Carbonyl_deg[4-5],-140.60369509620907,within 35 of 180
+A28,40,passed,,,
+A28,41,filtered,Receptor_clash_CA1_A94CD2,2.2430664826433224,>=2.38
+A28,42,filtered,C_N_A[4-5],1.129323248675949,1.2..1.45
+A28,42,filtered,Carbonyl_deg[4-5],-143.71416483472856,within 35 of 180
+A28,43,filtered,Carbonyl_deg[4-5],-144.5944552772204,within 35 of 180
+A28,43,filtered,Receptor_clash_C5_A94CD1,1.9512687790791365,>=2.38
+A28,43,filtered,Receptor_clash_O5_A94CD1,1.5362239223449305,>=2.254
+A28,44,passed,,,
+A28,45,filtered,C_N_A[4-5],1.1602279948354994,1.2..1.45
+A28,45,filtered,Receptor_clash_N1_A93O,2.0407704511295583,>=2.149
+A28,46,filtered,Receptor_clash_N1_A94CD1,1.7622648311066573,>=2.275
+A28,46,filtered,Receptor_clash_CA1_A94CD1,1.9786198244209408,>=2.38
+A28,47,passed,,,
+A28,48,filtered,C_N_A[4-5],1.1768708510282682,1.2..1.45
+A28,49,passed,,,
+A28,50,filtered,C_N_A[3-4],1.1509622061562217,1.2..1.45
+A28,50,filtered,C_N_A[4-5],1.0691683684060236,1.2..1.45
+A28,50,filtered,Carbonyl_deg[4-5],136.54857381621994,within 35 of 180
+A28,51,filtered,C_N_A[4-5],1.0628626439949793,1.2..1.45
+A28,51,filtered,Carbonyl_deg[4-5],93.45156165752621,within 35 of 180
+A28,51,filtered,Adjacent_O4_N5_A,0.7341539348120392,>=1.65
+A28,52,filtered,C_N_A[4-5],0.7926077213855532,1.2..1.45
+A28,52,filtered,CA_C_N_deg[4-5],156.17029972273886,105..130
+A28,52,filtered,C_N_CA_deg[4-5],155.6343356088085,110..135
+A28,52,filtered,Adjacent_O4_N5_A,1.3268579426600304,>=1.65
+A28,53,passed,,,
+A28,54,passed,,,
+A28,55,filtered,Receptor_clash_N1_A93O,1.9538044802940295,>=2.149
+A28,56,filtered,C_N_A[1-2],1.1969231387186097,1.2..1.45
+A28,56,filtered,Carbonyl_deg[1-2],110.59019411626805,within 35 of 180
+A28,56,filtered,Adjacent_O1_N2_A,1.0888475559048658,>=1.65
+A28,57,filtered,C_N_A[4-5],1.0557902253762383,1.2..1.45
+A28,58,filtered,C_N_A[4-5],1.1482408283979473,1.2..1.45
+A28,59,filtered,C_N_A[4-5],1.1620004302925193,1.2..1.45
+A28,60,filtered,C_N_A[1-2],1.1846577564849707,1.2..1.45
+A28,60,filtered,C_N_A[3-4],1.0372029695291092,1.2..1.45
+A28,60,filtered,C_N_A[4-5],1.0927236613160718,1.2..1.45
+A28,60,filtered,Carbonyl_deg[1-2],-141.10066124542763,within 35 of 180
+A28,60,filtered,Carbonyl_deg[3-4],-139.22514431145785,within 35 of 180
+A28,61,passed,,,
+A28,62,filtered,C_N_A[4-5],1.065591385100314,1.2..1.45
+A28,62,filtered,CA_C_N_deg[4-5],130.90263879695502,105..130
+A28,63,filtered,C_N_A[4-5],1.1713001323315915,1.2..1.45
+A28,63,filtered,Carbonyl_deg[4-5],-143.71172054322022,within 35 of 180
+A28,63,filtered,Receptor_clash_N1_A93O,1.9427204365787145,>=2.149
+A28,64,passed,,,
+A28,65,filtered,C_N_A[3-4],1.1906930754816694,1.2..1.45
+A28,66,filtered,C_N_A[4-5],1.0413135934962134,1.2..1.45
+A28,66,filtered,Carbonyl_deg[1-2],129.24340764408686,within 35 of 180
+A28,66,filtered,Carbonyl_deg[4-5],-123.80626759916127,within 35 of 180
+A28,66,filtered,Adjacent_O4_N5_A,1.4975012520862885,>=1.65
+A28,66,filtered,Receptor_clash_O5_A136CB,1.8964318705641452,>=2.254
+A28,67,filtered,C_N_A[3-4],1.1938756216624884,1.2..1.45
+A28,67,filtered,C_N_A[4-5],1.0872708954073975,1.2..1.45
+A28,67,filtered,Carbonyl_deg[1-2],142.18270615569608,within 35 of 180
+A28,68,filtered,C_N_A[4-5],1.167931932948149,1.2..1.45
+A28,69,filtered,Receptor_clash_N1_A94CD1,1.74282352966381,>=2.275
+A28,70,filtered,C_N_A[2-3],1.1829289919517576,1.2..1.45
+A28,70,filtered,C_N_A[4-5],1.1168191438187294,1.2..1.45
+A28,71,filtered,C_N_A[1-2],1.1798118494065037,1.2..1.45
+A28,72,passed,,,
+A28,73,passed,,,
+A28,74,passed,,,
+A28,75,filtered,C_N_A[3-4],1.1950656885711337,1.2..1.45
+A28,76,filtered,C_N_A[2-3],1.1583600476535783,1.2..1.45
+A28,77,passed,,,
+A28,78,passed,,,
+A28,79,filtered,C_N_A[2-3],1.1851970300334034,1.2..1.45
+A28,80,filtered,C_N_A[1-2],1.1838450067470825,1.2..1.45
+A28,80,filtered,C_N_A[4-5],1.0147063614662108,1.2..1.45
+A28,80,filtered,Carbonyl_deg[4-5],115.44059144332458,within 35 of 180
+A28,80,filtered,Adjacent_O4_N5_A,1.3324030921609276,>=1.65
+A28,81,passed,,,
+A28,82,filtered,C_N_A[4-5],1.1846261013501287,1.2..1.45
+A28,83,filtered,C_N_A[3-4],1.1687176733497286,1.2..1.45
+A28,83,filtered,Carbonyl_deg[3-4],140.70911824402185,within 35 of 180
+A28,84,filtered,C_N_A[4-5],1.1919236552732704,1.2..1.45
+A28,84,filtered,Carbonyl_deg[4-5],-143.90228202270262,within 35 of 180
+A28,85,filtered,C_N_A[4-5],1.1573158600831503,1.2..1.45
+A28,85,filtered,Carbonyl_deg[4-5],127.30986734138064,within 35 of 180
+A28,86,filtered,C_N_A[4-5],1.0808343998966732,1.2..1.45
+A28,86,filtered,Carbonyl_deg[4-5],71.6451964061133,within 35 of 180
+A28,86,filtered,Adjacent_O4_N5_A,0.2976541617380808,>=1.65
+A28,86,filtered,Adjacent_O4_CA5_A,1.4649522176508019,>=1.65
+A28,87,filtered,C_N_A[3-4],1.195101669315207,1.2..1.45
+A28,87,filtered,C_N_A[4-5],1.1203187046550636,1.2..1.45
+A28,88,passed,,,
+A28,89,filtered,C_N_A[4-5],1.1874139968856692,1.2..1.45
+A28,89,filtered,Receptor_clash_O5_A86O,1.5220157060280086,>=2.128
+A28,90,passed,,,
+A28,91,filtered,Carbonyl_deg[1-2],131.44512080729118,within 35 of 180
+A28,92,filtered,C_N_A[4-5],0.8587455967863834,1.2..1.45
+A28,92,filtered,CA_C_N_deg[4-5],144.47129734812626,105..130
+A28,92,filtered,C_N_CA_deg[4-5],149.47324620175405,110..135
+A28,92,filtered,Adjacent_O4_N5_A,1.5519281555536013,>=1.65
+A28,93,filtered,C_N_A[1-2],1.1876687248555464,1.2..1.45
+A28,93,filtered,C_N_A[3-4],1.1354118195615195,1.2..1.45
+A28,93,filtered,C_N_A[4-5],1.1763868411368765,1.2..1.45
+A28,93,filtered,Carbonyl_deg[3-4],141.38849768412257,within 35 of 180
+A28,94,filtered,C_N_A[4-5],1.1989899916179454,1.2..1.45
+A28,94,filtered,Carbonyl_deg[1-2],139.69744499353385,within 35 of 180
+A28,95,filtered,Carbonyl_deg[1-2],-144.08693093186992,within 35 of 180
+A28,96,passed,,,
+A28,97,filtered,C_N_A[2-3],1.1964054496699674,1.2..1.45
+A28,97,filtered,C_N_A[3-4],1.1654484115566766,1.2..1.45
+A28,97,filtered,C_N_A[4-5],1.166504607792014,1.2..1.45
+A28,98,passed,,,
+A28,99,passed,,,
+A64,0,filtered,C_N_A[1-2],1.1960108695158258,1.2..1.45
+A64,1,filtered,C_N_A[1-2],1.1382982913103217,1.2..1.45
+A64,1,filtered,C_N_A[3-4],1.192171548058416,1.2..1.45
+A64,1,filtered,C_N_A[4-5],1.1749659569536428,1.2..1.45
+A64,1,filtered,Carbonyl_deg[2-3],107.94423972222924,within 35 of 180
+A64,1,filtered,Adjacent_O2_N3_A,0.5159786817301649,>=1.65
+A64,1,filtered,Adjacent_O2_CA3_A,1.4688042755929056,>=1.65
+A64,2,passed,,,
+A64,3,filtered,C_N_A[3-4],1.150045651267813,1.2..1.45
+A64,3,filtered,C_N_A[4-5],1.147295079741913,1.2..1.45
+A64,4,filtered,Receptor_clash_O5_A131O,2.124786467090668,>=2.128
+A64,5,passed,,,
+A64,6,filtered,C_N_A[4-5],1.1550428563477662,1.2..1.45
+A64,6,filtered,Receptor_clash_O5_A86O,1.260544963391338,>=2.128
+A64,7,passed,,,
+A64,8,filtered,C_N_A[3-4],1.169905979128238,1.2..1.45
+A64,8,filtered,C_N_A[4-5],1.136948107874762,1.2..1.45
+A64,9,filtered,C_N_A[2-3],1.1142015078072711,1.2..1.45
+A64,9,filtered,C_N_A[3-4],1.1395003290916599,1.2..1.45
+A64,9,filtered,Carbonyl_deg[3-4],121.43755422314331,within 35 of 180
+A64,9,filtered,Adjacent_O3_N4_A,1.5623587936194419,>=1.65
+A64,10,filtered,Carbonyl_deg[1-2],142.61429521145692,within 35 of 180
+A64,11,passed,,,
+A64,12,filtered,C_N_A[4-5],1.1479364093886035,1.2..1.45
+A64,12,filtered,Receptor_clash_N1_A93O,2.0545153638923344,>=2.149
+A64,13,filtered,Receptor_clash_O1_A135O,2.094633954949933,>=2.128
+A64,14,passed,,,
+A64,15,passed,,,
+A64,16,filtered,C_N_A[2-3],0.7863059201099778,1.2..1.45
+A64,16,filtered,C_N_A[3-4],1.1949983263586623,1.2..1.45
+A64,16,filtered,CA_C_N_deg[2-3],170.71685702031016,105..130
+A64,16,filtered,C_N_CA_deg[2-3],168.69142609887314,110..135
+A64,16,filtered,Carbonyl_deg[2-3],66.88663981244498,within 35 of 180
+A64,16,filtered,Adjacent_O2_N3_A,1.0136552668437153,>=1.65
+A64,16,filtered,Receptor_clash_O5_A134CG2,1.827486863425803,>=2.254
+A64,17,passed,,,
+A64,18,filtered,C_N_A[4-5],1.0170231069154723,1.2..1.45
+A64,18,filtered,CA_C_N_deg[4-5],132.29064648273308,105..130
+A64,18,filtered,Carbonyl_deg[3-4],119.07807137474103,within 35 of 180
+A64,18,filtered,Carbonyl_deg[4-5],128.14984030597205,within 35 of 180
+A64,18,filtered,Adjacent_O3_N4_A,1.5477680704808472,>=1.65
+A64,18,filtered,Adjacent_O4_N5_A,1.5286912703355147,>=1.65
+A64,19,passed,,,
+A64,20,passed,,,
+A64,21,filtered,C_N_A[1-2],1.1974205610394382,1.2..1.45
+A64,21,filtered,C_N_A[4-5],1.185062867530664,1.2..1.45
+A64,22,filtered,C_N_A[4-5],1.143646798622721,1.2..1.45
+A64,23,filtered,C_N_A[4-5],1.0863314411357154,1.2..1.45
+A64,24,passed,,,
+A64,25,passed,,,
+A64,26,filtered,C_N_A[4-5],1.187262818418904,1.2..1.45
+A64,27,passed,,,
+A64,28,filtered,C_N_A[3-4],1.197850157573976,1.2..1.45
+A64,29,passed,,,
+A64,30,passed,,,
+A64,31,filtered,C_N_A[3-4],1.1866174615266671,1.2..1.45
+A64,31,filtered,C_N_A[4-5],1.1363260975617882,1.2..1.45
+A64,32,passed,,,
+A64,33,filtered,C_N_A[4-5],0.7616042279294409,1.2..1.45
+A64,33,filtered,CA_C_N_deg[4-5],162.4120072474858,105..130
+A64,33,filtered,C_N_CA_deg[4-5],165.19154373481763,110..135
+A64,33,filtered,Adjacent_O4_N5_A,1.271585624328932,>=1.65
+A64,34,filtered,Receptor_clash_N1_A137O,2.003560013086008,>=2.149
+A64,35,filtered,C_N_A[4-5],1.1911729513383031,1.2..1.45
+A64,36,passed,,,
+A64,37,passed,,,
+A64,38,passed,,,
+A64,39,filtered,C_N_A[4-5],1.1582875290703958,1.2..1.45
+A64,39,filtered,Carbonyl_deg[4-5],144.0726074807071,within 35 of 180
+A64,40,passed,,,
+A64,41,filtered,Receptor_clash_CA1_A94CD2,2.2653549612035593,>=2.38
+A64,42,filtered,Carbonyl_deg[3-4],116.43531450102685,within 35 of 180
+A64,42,filtered,Carbonyl_deg[4-5],-132.8289575679921,within 35 of 180
+A64,42,filtered,Adjacent_O3_N4_A,1.4525756434692139,>=1.65
+A64,42,filtered,Receptor_clash_O5_A135O,2.0224854612679675,>=2.128
+A64,43,filtered,Receptor_clash_C5_A94CD1,1.995659896059988,>=2.38
+A64,43,filtered,Receptor_clash_O5_A94CD1,1.5767493733609588,>=2.254
+A64,44,passed,,,
+A64,45,filtered,C_N_A[4-5],1.1605162644271734,1.2..1.45
+A64,45,filtered,Receptor_clash_N1_A93O,2.0349223173480206,>=2.149
+A64,46,filtered,Receptor_clash_N1_A94CD1,1.7087234842706345,>=2.275
+A64,46,filtered,Receptor_clash_CA1_A94CD1,1.9487097123875827,>=2.38
+A64,47,filtered,Carbonyl_deg[4-5],113.62642800221927,within 35 of 180
+A64,47,filtered,Adjacent_O4_N5_A,1.3395708267949087,>=1.65
+A64,48,passed,,,
+A64,49,filtered,C_N_A[4-5],1.1999537491086916,1.2..1.45
+A64,49,filtered,Carbonyl_deg[4-5],-133.0311373474862,within 35 of 180
+A64,50,filtered,C_N_A[3-4],1.1502421484191911,1.2..1.45
+A64,50,filtered,C_N_A[4-5],1.083124184939104,1.2..1.45
+A64,50,filtered,Carbonyl_deg[4-5],134.1497969514493,within 35 of 180
+A64,51,filtered,C_N_A[4-5],1.0578629400825055,1.2..1.45
+A64,51,filtered,Carbonyl_deg[4-5],96.02596184836364,within 35 of 180
+A64,51,filtered,Adjacent_O4_N5_A,0.8159589450456448,>=1.65
+A64,52,passed,,,
+A64,53,filtered,C_N_A[4-5],1.1996737056383286,1.2..1.45
+A64,54,filtered,C_N_A[1-2],1.1920272647888572,1.2..1.45
+A64,54,filtered,C_N_A[4-5],1.1759336715988713,1.2..1.45
+A64,55,filtered,Receptor_clash_N1_A93O,1.8707225324154633,>=2.149
+A64,56,passed,,,
+A64,57,filtered,C_N_A[4-5],1.0545472962366378,1.2..1.45
+A64,58,filtered,C_N_A[4-5],1.1364972503266344,1.2..1.45
+A64,59,filtered,C_N_A[4-5],1.157758610419286,1.2..1.45
+A64,60,passed,,,
+A64,61,filtered,C_N_A[3-4],1.1837622227457678,1.2..1.45
+A64,62,filtered,C_N_A[1-2],1.1981656813646449,1.2..1.45
+A64,62,filtered,C_N_A[2-3],1.1728827733409677,1.2..1.45
+A64,62,filtered,C_N_A[3-4],1.132849504568014,1.2..1.45
+A64,62,filtered,C_N_A[4-5],0.8710442009450514,1.2..1.45
+A64,62,filtered,CA_C_N_deg[4-5],144.10255668802668,105..130
+A64,62,filtered,C_N_CA_deg[4-5],143.16761572072744,110..135
+A64,62,filtered,Carbonyl_deg[4-5],-118.19841163301614,within 35 of 180
+A64,62,filtered,Adjacent_O4_N5_A,1.271686282068026,>=1.65
+A64,63,filtered,C_N_A[4-5],1.170525095843741,1.2..1.45
+A64,63,filtered,Carbonyl_deg[4-5],-144.2984077799764,within 35 of 180
+A64,63,filtered,Receptor_clash_N1_A93O,1.9383984961101417,>=2.149
+A64,64,passed,,,
+A64,65,filtered,C_N_A[1-2],1.197212595991203,1.2..1.45
+A64,66,filtered,C_N_A[2-3],1.1770615956694874,1.2..1.45
+A64,66,filtered,C_N_A[4-5],0.8690230146549627,1.2..1.45
+A64,66,filtered,CA_C_N_deg[4-5],150.59604656590545,105..130
+A64,66,filtered,C_N_CA_deg[4-5],150.8915884598058,110..135
+A64,66,filtered,Carbonyl_deg[2-3],107.00425418985841,within 35 of 180
+A64,66,filtered,Adjacent_O2_N3_A,1.0080962255657937,>=1.65
+A64,66,filtered,Adjacent_O4_N5_A,1.478055479337635,>=1.65
+A64,67,filtered,C_N_A[1-2],1.1227933915017507,1.2..1.45
+A64,67,filtered,C_N_A[3-4],1.1405542512305165,1.2..1.45
+A64,67,filtered,C_N_A[4-5],1.0818622832874822,1.2..1.45
+A64,67,filtered,Carbonyl_deg[1-2],144.33145041960594,within 35 of 180
+A64,68,filtered,C_N_A[4-5],1.1615463830601005,1.2..1.45
+A64,69,filtered,C_N_A[3-4],1.1468465459685517,1.2..1.45
+A64,69,filtered,C_N_A[4-5],1.1713735527149298,1.2..1.45
+A64,70,filtered,C_N_A[4-5],1.09129097861203,1.2..1.45
+A64,70,filtered,Carbonyl_deg[4-5],-144.84406899523185,within 35 of 180
+A64,71,passed,,,
+A64,72,passed,,,
+A64,73,passed,,,
+A64,74,passed,,,
+A64,75,passed,,,
+A64,76,filtered,C_N_A[2-3],1.160264624988628,1.2..1.45
+A64,77,passed,,,
+A64,78,filtered,C_N_A[3-4],1.1584787438705986,1.2..1.45
+A64,79,filtered,C_N_A[1-2],1.182863474793268,1.2..1.45
+A64,79,filtered,C_N_A[2-3],1.1448777227285045,1.2..1.45
+A64,79,filtered,C_N_A[4-5],1.1895015762915158,1.2..1.45
+A64,79,filtered,Carbonyl_deg[1-2],140.14635953371723,within 35 of 180
+A64,80,passed,,,
+A64,81,filtered,C_N_A[2-3],1.1973311989587476,1.2..1.45
+A64,81,filtered,C_N_A[3-4],1.1898188937817382,1.2..1.45
+A64,81,filtered,C_N_A[4-5],1.1746301545592974,1.2..1.45
+A64,82,filtered,C_N_A[4-5],1.1944027796350773,1.2..1.45
+A64,83,filtered,C_N_A[4-5],1.1961308456853705,1.2..1.45
+A64,84,filtered,C_N_A[4-5],1.189523013648749,1.2..1.45
+A64,85,filtered,C_N_A[4-5],1.1577655203019301,1.2..1.45
+A64,85,filtered,Carbonyl_deg[4-5],130.82145984992172,within 35 of 180
+A64,86,passed,,,
+A64,87,filtered,C_N_A[4-5],1.1890874652438312,1.2..1.45
+A64,87,filtered,Receptor_clash_CA1_A150NZ,1.9250556723397119,>=2.275
+A64,87,filtered,Receptor_clash_C1_A150NZ,1.1605169053241198,>=2.275
+A64,87,filtered,Receptor_clash_O1_A150NZ,1.684732322511017,>=2.149
+A64,87,filtered,Receptor_clash_N2_A150NZ,1.7034598089553459,>=2.17
+A64,88,passed,,,
+A64,89,passed,,,
+A64,90,passed,,,
+A64,91,filtered,Receptor_clash_N1_A135O,1.7749705663848179,>=2.149
+A64,92,filtered,C_N_A[3-4],1.1994836389046761,1.2..1.45
+A64,92,filtered,C_N_A[4-5],1.0581280640829829,1.2..1.45
+A64,93,filtered,C_N_A[1-2],1.1038410211620169,1.2..1.45
+A64,93,filtered,C_N_A[4-5],1.1455867492250398,1.2..1.45
+A64,93,filtered,Carbonyl_deg[1-2],123.21032450665267,within 35 of 180
+A64,93,filtered,Adjacent_O1_N2_A,1.5631317922683283,>=1.65
+A64,94,filtered,C_N_A[4-5],1.1593795754626715,1.2..1.45
+A64,94,filtered,Carbonyl_deg[4-5],127.3120346145284,within 35 of 180
+A64,95,filtered,C_N_A[4-5],1.1987814646548407,1.2..1.45
+A64,96,passed,,,
+A64,97,passed,,,
+A64,98,passed,,,
+A64,99,passed,,,
+A65,0,filtered,C_N_A[1-2],1.197127395058686,1.2..1.45
+A65,1,filtered,C_N_A[1-2],1.145918845294031,1.2..1.45
+A65,1,filtered,C_N_A[3-4],1.1902751782676144,1.2..1.45
+A65,1,filtered,C_N_A[4-5],1.191710115758021,1.2..1.45
+A65,1,filtered,Carbonyl_deg[2-3],109.06727569570195,within 35 of 180
+A65,1,filtered,Adjacent_O2_N3_A,1.0107947368284038,>=1.65
+A65,2,passed,,,
+A65,3,filtered,C_N_A[3-4],1.1468400062781228,1.2..1.45
+A65,3,filtered,C_N_A[4-5],1.1428652588997508,1.2..1.45
+A65,4,filtered,Receptor_clash_O5_A131O,2.0983529317083276,>=2.128
+A65,5,passed,,,
+A65,6,filtered,C_N_A[4-5],1.1608212610044673,1.2..1.45
+A65,6,filtered,Receptor_clash_O5_A86O,1.3067125243738276,>=2.128
+A65,7,filtered,C_N_A[4-5],0.974850244909443,1.2..1.45
+A65,7,filtered,Carbonyl_deg[4-5],139.7608081197083,within 35 of 180
+A65,8,filtered,C_N_A[3-4],1.1591483942964367,1.2..1.45
+A65,8,filtered,C_N_A[4-5],1.118517769192784,1.2..1.45
+A65,8,filtered,Carbonyl_deg[1-2],144.97347613171235,within 35 of 180
+A65,9,filtered,C_N_A[2-3],1.1103125686039952,1.2..1.45
+A65,9,filtered,C_N_A[3-4],1.1532545252458375,1.2..1.45
+A65,9,filtered,Carbonyl_deg[2-3],-133.14554157630448,within 35 of 180
+A65,9,filtered,Carbonyl_deg[3-4],124.51048977023356,within 35 of 180
+A65,9,filtered,Adjacent_O3_N4_A,1.6474225323213243,>=1.65
+A65,10,filtered,C_N_A[1-2],1.1978405570024728,1.2..1.45
+A65,10,filtered,Carbonyl_deg[1-2],142.57461599711385,within 35 of 180
+A65,11,passed,,,
+A65,12,filtered,C_N_A[4-5],1.1484324098526666,1.2..1.45
+A65,12,filtered,Receptor_clash_N1_A93O,2.057686427467046,>=2.149
+A65,13,passed,,,
+A65,14,filtered,C_N_A[4-5],1.1306007252783792,1.2..1.45
+A65,14,filtered,Carbonyl_deg[4-5],-143.93432973445923,within 35 of 180
+A65,15,passed,,,
+A65,16,filtered,C_N_A[4-5],1.1146075542539617,1.2..1.45
+A65,16,filtered,Carbonyl_deg[4-5],87.17848994785957,within 35 of 180
+A65,16,filtered,Adjacent_O4_N5_A,0.5714866577620152,>=1.65
+A65,16,filtered,Adjacent_O4_CA5_A,1.5908331150689556,>=1.65
+A65,17,passed,,,
+A65,18,filtered,C_N_A[4-5],1.0947817134022657,1.2..1.45
+A65,18,filtered,Carbonyl_deg[4-5],140.9808086728606,within 35 of 180
+A65,19,passed,,,
+A65,20,passed,,,
+A65,21,filtered,C_N_A[4-5],1.1052696503568655,1.2..1.45
+A65,21,filtered,Carbonyl_deg[1-2],135.8765120023582,within 35 of 180
+A65,22,filtered,C_N_A[3-4],1.1736903339467344,1.2..1.45
+A65,22,filtered,C_N_A[4-5],1.1920910200148327,1.2..1.45
+A65,23,filtered,C_N_A[4-5],1.0347970815575407,1.2..1.45
+A65,24,passed,,,
+A65,25,passed,,,
+A65,26,filtered,C_N_A[4-5],1.1908261837900636,1.2..1.45
+A65,27,passed,,,
+A65,28,filtered,C_N_A[3-4],1.1970100250206763,1.2..1.45
+A65,29,passed,,,
+A65,30,filtered,Carbonyl_deg[1-2],-144.23250993315614,within 35 of 180
+A65,31,filtered,C_N_A[2-3],1.1995303247521496,1.2..1.45
+A65,31,filtered,C_N_A[3-4],1.052636214463474,1.2..1.45
+A65,31,filtered,C_N_A[4-5],1.0281765412612756,1.2..1.45
+A65,31,filtered,CA_C_N_deg[4-5],134.15007284315712,105..130
+A65,31,filtered,Carbonyl_deg[3-4],118.93385117410516,within 35 of 180
+A65,31,filtered,Carbonyl_deg[4-5],117.80574176957808,within 35 of 180
+A65,31,filtered,Adjacent_O3_N4_A,1.4348473786434484,>=1.65
+A65,31,filtered,Adjacent_O4_N5_A,1.372679860710431,>=1.65
+A65,32,passed,,,
+A65,33,filtered,C_N_A[4-5],0.8718371407550847,1.2..1.45
+A65,33,filtered,CA_C_N_deg[4-5],142.71101817139382,105..130
+A65,33,filtered,C_N_CA_deg[4-5],145.51896889126235,110..135
+A65,33,filtered,Adjacent_O4_N5_A,1.5830078963795489,>=1.65
+A65,34,filtered,Receptor_clash_N1_A137O,1.9905644452157938,>=2.149
+A65,35,passed,,,
+A65,36,passed,,,
+A65,37,passed,,,
+A65,38,passed,,,
+A65,39,filtered,C_N_A[3-4],1.179686822847489,1.2..1.45
+A65,39,filtered,C_N_A[4-5],1.1640111683312975,1.2..1.45
+A65,40,passed,,,
+A65,41,filtered,Receptor_clash_CA1_A94CD2,2.3121777752922945,>=2.38
+A65,42,filtered,C_N_A[3-4],1.1939995812394584,1.2..1.45
+A65,42,filtered,Carbonyl_deg[3-4],117.54927878167237,within 35 of 180
+A65,42,filtered,Adjacent_O3_N4_A,1.4863125512488973,>=1.65
+A65,42,filtered,Receptor_clash_O5_A135O,1.9887418315737995,>=2.128
+A65,43,filtered,Receptor_clash_C5_A94CD1,1.9366234512069107,>=2.38
+A65,43,filtered,Receptor_clash_O5_A94CD1,1.508069703678777,>=2.254
+A65,44,filtered,C_N_A[4-5],1.1691578165500132,1.2..1.45
+A65,45,filtered,C_N_A[4-5],1.1601715390406695,1.2..1.45
+A65,45,filtered,Receptor_clash_N1_A93O,2.0283737464925475,>=2.149
+A65,46,filtered,Receptor_clash_N1_A94CD1,1.6633862826477703,>=2.275
+A65,46,filtered,Receptor_clash_CA1_A94CD1,1.965515174590894,>=2.38
+A65,47,passed,,,
+A65,48,passed,,,
+A65,49,filtered,C_N_A[4-5],1.1865635254801978,1.2..1.45
+A65,49,filtered,Carbonyl_deg[4-5],-137.56375633489702,within 35 of 180
+A65,50,passed,,,
+A65,51,passed,,,
+A65,52,passed,,,
+A65,53,filtered,C_N_A[4-5],1.1980442395838315,1.2..1.45
+A65,54,filtered,C_N_A[1-2],1.190702733682928,1.2..1.45
+A65,54,filtered,C_N_A[4-5],1.185083119447747,1.2..1.45
+A65,55,filtered,C_N_A[3-4],1.1974080340468738,1.2..1.45
+A65,55,filtered,C_N_A[4-5],1.1336688228931742,1.2..1.45
+A65,55,filtered,Receptor_clash_N1_A134CG2,2.023726680320062,>=2.275
+A65,56,passed,,,
+A65,57,filtered,C_N_A[3-4],1.1963419243677804,1.2..1.45
+A65,57,filtered,C_N_A[4-5],1.0740940368515255,1.2..1.45
+A65,58,filtered,C_N_A[4-5],1.1406441162781669,1.2..1.45
+A65,59,filtered,C_N_A[4-5],1.1535311005777005,1.2..1.45
+A65,60,filtered,Carbonyl_deg[2-3],-133.97920131644463,within 35 of 180
+A65,61,filtered,C_N_A[3-4],1.1818214755198877,1.2..1.45
+A65,62,filtered,Receptor_clash_N1_A93O,2.0350940395990977,>=2.149
+A65,63,filtered,Receptor_clash_N1_A93O,2.0361698886869286,>=2.149
+A65,64,passed,,,
+A65,65,filtered,C_N_A[1-2],1.1997974829111755,1.2..1.45
+A65,66,filtered,C_N_A[4-5],1.0537082138808622,1.2..1.45
+A65,66,filtered,Carbonyl_deg[1-2],133.13860463169794,within 35 of 180
+A65,66,filtered,Carbonyl_deg[2-3],111.4662161070886,within 35 of 180
+A65,66,filtered,Adjacent_O2_N3_A,1.1369718554124395,>=1.65
+A65,66,filtered,Receptor_clash_O5_A136CB,1.9187529210406917,>=2.254
+A65,67,filtered,C_N_A[1-2],1.1695546160825525,1.2..1.45
+A65,67,filtered,C_N_A[2-3],1.1878510007572503,1.2..1.45
+A65,67,filtered,C_N_A[3-4],1.1325903937434776,1.2..1.45
+A65,67,filtered,C_N_A[4-5],1.1484006269590767,1.2..1.45
+A65,67,filtered,Carbonyl_deg[1-2],138.0853363928535,within 35 of 180
+A65,68,filtered,C_N_A[4-5],1.1657829986751391,1.2..1.45
+A65,69,filtered,Receptor_clash_N1_A94CD1,1.779069937553675,>=2.275
+A65,70,filtered,C_N_A[1-2],1.1034722470456608,1.2..1.45
+A65,70,filtered,C_N_A[2-3],1.1792056648439218,1.2..1.45
+A65,70,filtered,C_N_A[3-4],1.1543799201302836,1.2..1.45
+A65,70,filtered,C_N_A[4-5],1.0496956701825522,1.2..1.45
+A65,70,filtered,Carbonyl_deg[1-2],138.5858280454312,within 35 of 180
+A65,70,filtered,Carbonyl_deg[3-4],106.22343438411181,within 35 of 180
+A65,70,filtered,Carbonyl_deg[4-5],122.88610954040978,within 35 of 180
+A65,70,filtered,Adjacent_O3_N4_A,0.289616988451989,>=1.65
+A65,70,filtered,Adjacent_O3_CA4_A,1.3973063372074144,>=1.65
+A65,70,filtered,Adjacent_O4_N5_A,1.4945771977385474,>=1.65
+A65,71,passed,,,
+A65,72,passed,,,
+A65,73,passed,,,
+A65,74,passed,,,
+A65,75,passed,,,
+A65,76,filtered,C_N_A[2-3],1.1590897290546571,1.2..1.45
+A65,77,passed,,,
+A65,78,filtered,C_N_A[3-4],1.1785401987204336,1.2..1.45
+A65,79,passed,,,
+A65,80,passed,,,
+A65,81,filtered,C_N_A[2-3],1.1992681101405132,1.2..1.45
+A65,81,filtered,C_N_A[4-5],1.166501178739223,1.2..1.45
+A65,81,filtered,Carbonyl_deg[4-5],107.12390927637499,within 35 of 180
+A65,81,filtered,Adjacent_O4_N5_A,0.9509768661749867,>=1.65
+A65,82,filtered,C_N_A[4-5],1.193209956378173,1.2..1.45
+A65,83,filtered,C_N_A[4-5],1.1750795717737585,1.2..1.45
+A65,84,filtered,C_N_A[4-5],1.1860105395821756,1.2..1.45
+A65,85,filtered,C_N_A[4-5],1.1579879101268673,1.2..1.45
+A65,85,filtered,Carbonyl_deg[4-5],125.12434388627281,within 35 of 180
+A65,86,passed,,,
+A65,87,filtered,C_N_A[4-5],1.1886130573067084,1.2..1.45
+A65,87,filtered,Receptor_clash_CA1_A150NZ,1.871382649026511,>=2.275
+A65,87,filtered,Receptor_clash_C1_A150NZ,1.1936781222368422,>=2.275
+A65,87,filtered,Receptor_clash_O1_A150NZ,1.7360313796339106,>=2.149
+A65,87,filtered,Receptor_clash_N2_A150NZ,1.7595084365809062,>=2.17
+A65,88,passed,,,
+A65,89,filtered,C_N_A[4-5],1.1681853448832509,1.2..1.45
+A65,90,passed,,,
+A65,91,filtered,Carbonyl_deg[1-2],137.44801240820846,within 35 of 180
+A65,92,filtered,C_N_A[4-5],0.8498858746914174,1.2..1.45
+A65,92,filtered,CA_C_N_deg[4-5],144.15424488911754,105..130
+A65,92,filtered,C_N_CA_deg[4-5],150.21197166261064,110..135
+A65,92,filtered,Adjacent_O4_N5_A,1.5314065430185397,>=1.65
+A65,93,filtered,C_N_A[4-5],1.1126401035375266,1.2..1.45
+A65,93,filtered,Carbonyl_deg[4-5],138.8002805535761,within 35 of 180
+A65,93,filtered,Receptor_clash_N1_A93O,2.092596196235271,>=2.149
+A65,94,filtered,C_N_A[4-5],1.1684113145634965,1.2..1.45
+A65,94,filtered,Carbonyl_deg[4-5],126.60014089509448,within 35 of 180
+A65,95,filtered,C_N_A[1-2],1.1912522822643397,1.2..1.45
+A65,95,filtered,Receptor_clash_N1_A89O,1.5030524827319043,>=2.149
+A65,96,passed,,,
+A65,97,passed,,,
+A65,98,passed,,,
+A65,99,passed,,,
+A66,0,filtered,C_N_A[1-2],1.199351908323827,1.2..1.45
+A66,1,filtered,C_N_A[1-2],1.1513196775874226,1.2..1.45
+A66,1,filtered,C_N_A[3-4],1.18766367293102,1.2..1.45
+A66,1,filtered,C_N_A[4-5],1.1752876243711563,1.2..1.45
+A66,1,filtered,Carbonyl_deg[2-3],134.19807112168616,within 35 of 180
+A66,2,filtered,Carbonyl_deg[1-2],143.35195442900525,within 35 of 180
+A66,3,filtered,Receptor_clash_O2_A130CD,1.9718082561813133,>=2.254
+A66,4,passed,,,
+A66,5,passed,,,
+A66,6,filtered,C_N_A[4-5],1.1547800656402074,1.2..1.45
+A66,6,filtered,Receptor_clash_O5_A86O,1.2915142325220377,>=2.128
+A66,7,passed,,,
+A66,8,filtered,C_N_A[3-4],1.1264319775290494,1.2..1.45
+A66,8,filtered,C_N_A[4-5],1.0711213750084532,1.2..1.45
+A66,8,filtered,Carbonyl_deg[3-4],142.78484985975277,within 35 of 180
+A66,9,filtered,C_N_A[2-3],1.115365410975254,1.2..1.45
+A66,9,filtered,C_N_A[3-4],1.1461592385004813,1.2..1.45
+A66,9,filtered,Carbonyl_deg[2-3],-136.82232076657124,within 35 of 180
+A66,9,filtered,Carbonyl_deg[3-4],122.52541295607233,within 35 of 180
+A66,9,filtered,Adjacent_O3_N4_A,1.5942963965335926,>=1.65
+A66,10,filtered,C_N_A[1-2],1.1970150374995294,1.2..1.45
+A66,10,filtered,Carbonyl_deg[1-2],141.17742650888266,within 35 of 180
+A66,11,passed,,,
+A66,12,filtered,C_N_A[4-5],1.1619191021753614,1.2..1.45
+A66,12,filtered,Receptor_clash_N1_A93O,2.058204426968208,>=2.149
+A66,13,filtered,C_N_A[3-4],1.197491127315772,1.2..1.45
+A66,14,filtered,C_N_A[4-5],1.1452768224320276,1.2..1.45
+A66,14,filtered,Carbonyl_deg[1-2],-135.15001971762055,within 35 of 180
+A66,15,passed,,,
+A66,16,passed,,,
+A66,17,passed,,,
+A66,18,filtered,Carbonyl_deg[1-2],131.2851332130591,within 35 of 180
+A66,19,passed,,,
+A66,20,passed,,,
+A66,21,filtered,C_N_A[3-4],1.192292329925843,1.2..1.45
+A66,21,filtered,C_N_A[4-5],0.9638277854471716,1.2..1.45
+A66,21,filtered,CA_C_N_deg[4-5],133.4190972947883,105..130
+A66,22,passed,,,
+A66,23,filtered,C_N_A[3-4],1.1997620597435135,1.2..1.45
+A66,23,filtered,C_N_A[4-5],1.143076987783414,1.2..1.45
+A66,23,filtered,Carbonyl_deg[3-4],121.59234386840623,within 35 of 180
+A66,23,filtered,Adjacent_O3_N4_A,1.6099593162561585,>=1.65
+A66,24,passed,,,
+A66,25,passed,,,
+A66,26,filtered,C_N_A[4-5],1.1832725806000872,1.2..1.45
+A66,27,passed,,,
+A66,28,filtered,C_N_A[3-4],1.1989266032580967,1.2..1.45
+A66,29,passed,,,
+A66,30,filtered,Receptor_clash_CA5_A87OE2,1.7763057274837109,>=2.254
+A66,31,filtered,C_N_A[2-3],1.1853560646489292,1.2..1.45
+A66,31,filtered,C_N_A[3-4],1.109834672372423,1.2..1.45
+A66,31,filtered,C_N_A[4-5],1.1144949528822456,1.2..1.45
+A66,32,passed,,,
+A66,33,filtered,C_N_A[1-2],1.1847852126018465,1.2..1.45
+A66,33,filtered,C_N_A[4-5],1.13207199417705,1.2..1.45
+A66,33,filtered,Carbonyl_deg[1-2],119.43376504477438,within 35 of 180
+A66,33,filtered,Adjacent_O1_N2_A,1.5431908501543183,>=1.65
+A66,34,filtered,Receptor_clash_N1_A137O,1.9860334820687628,>=2.149
+A66,35,filtered,Receptor_clash_N1_A93O,2.1336494040319876,>=2.149
+A66,36,passed,,,
+A66,37,filtered,C_N_A[4-5],0.9814932501041475,1.2..1.45
+A66,37,filtered,CA_C_N_deg[4-5],131.7776581362148,105..130
+A66,38,filtered,C_N_A[4-5],1.1998024837447239,1.2..1.45
+A66,39,filtered,C_N_A[3-4],1.16370142218698,1.2..1.45
+A66,39,filtered,C_N_A[4-5],1.149503371025939,1.2..1.45
+A66,39,filtered,Carbonyl_deg[4-5],142.04148785716347,within 35 of 180
+A66,40,passed,,,
+A66,41,passed,,,
+A66,42,filtered,C_N_A[4-5],1.1977165774923562,1.2..1.45
+A66,42,filtered,Carbonyl_deg[3-4],114.05681184134569,within 35 of 180
+A66,42,filtered,Carbonyl_deg[4-5],-134.21834179535568,within 35 of 180
+A66,42,filtered,Adjacent_O3_N4_A,1.360065071972662,>=1.65
+A66,42,filtered,Receptor_clash_O5_A135O,2.0647850595261374,>=2.128
+A66,43,filtered,Carbonyl_deg[4-5],-144.4217606676611,within 35 of 180
+A66,43,filtered,Receptor_clash_C5_A94CD1,1.9136087441055405,>=2.38
+A66,43,filtered,Receptor_clash_O5_A94CD1,1.4699273993824236,>=2.254
+A66,44,passed,,,
+A66,45,filtered,C_N_A[4-5],1.1607127120868463,1.2..1.45
+A66,45,filtered,Receptor_clash_N1_A93O,2.03761436601733,>=2.149
+A66,46,filtered,Receptor_clash_N1_A94CD1,1.7184453228581957,>=2.275
+A66,46,filtered,Receptor_clash_CA1_A94CD1,1.9838009081536256,>=2.38
+A66,47,filtered,C_N_A[1-2],1.1464959659763325,1.2..1.45
+A66,47,filtered,C_N_A[3-4],1.1826973408273125,1.2..1.45
+A66,47,filtered,C_N_A[4-5],1.136912485638195,1.2..1.45
+A66,47,filtered,Carbonyl_deg[4-5],121.01570108929245,within 35 of 180
+A66,47,filtered,Adjacent_O4_N5_A,1.5350752424555643,>=1.65
+A66,48,passed,,,
+A66,49,filtered,C_N_A[4-5],1.1951016693152103,1.2..1.45
+A66,49,filtered,Carbonyl_deg[4-5],-131.27867000846663,within 35 of 180
+A66,50,filtered,C_N_A[3-4],1.1695405080628898,1.2..1.45
+A66,50,filtered,C_N_A[4-5],0.9775919394103034,1.2..1.45
+A66,50,filtered,CA_C_N_deg[4-5],131.6346149694021,105..130
+A66,50,filtered,Carbonyl_deg[3-4],139.0283484236434,within 35 of 180
+A66,51,passed,,,
+A66,52,filtered,C_N_A[4-5],1.1459760032391602,1.2..1.45
+A66,53,filtered,C_N_A[4-5],1.1993690007666526,1.2..1.45
+A66,54,filtered,C_N_A[1-2],1.1972748222526048,1.2..1.45
+A66,54,filtered,C_N_A[4-5],1.1864514317914578,1.2..1.45
+A66,55,filtered,C_N_A[3-4],1.1911582598462715,1.2..1.45
+A66,55,filtered,C_N_A[4-5],1.140209191332888,1.2..1.45
+A66,55,filtered,Receptor_clash_N1_A134CG2,2.1715410659182495,>=2.275
+A66,56,passed,,,
+A66,57,filtered,C_N_A[4-5],1.1312493093920535,1.2..1.45
+A66,58,filtered,C_N_A[4-5],1.125206203324528,1.2..1.45
+A66,59,filtered,C_N_A[4-5],1.1543565307131092,1.2..1.45
+A66,60,filtered,C_N_A[1-2],1.1823916440841418,1.2..1.45
+A66,60,filtered,Carbonyl_deg[2-3],-105.91299240847343,within 35 of 180
+A66,60,filtered,Adjacent_O2_N3_A,0.6881765761779464,>=1.65
+A66,60,filtered,Adjacent_O2_CA3_A,1.5941988583611546,>=1.65
+A66,61,passed,,,
+A66,62,filtered,C_N_A[1-2],1.1973524961347002,1.2..1.45
+A66,62,filtered,C_N_A[2-3],1.1720558860395685,1.2..1.45
+A66,62,filtered,C_N_A[3-4],1.125386155948258,1.2..1.45
+A66,62,filtered,C_N_A[4-5],0.898051780244325,1.2..1.45
+A66,62,filtered,CA_C_N_deg[4-5],140.52700592452413,105..130
+A66,62,filtered,C_N_CA_deg[4-5],140.19938988993545,110..135
+A66,62,filtered,Carbonyl_deg[4-5],-120.05444324876741,within 35 of 180
+A66,62,filtered,Adjacent_O4_N5_A,1.3166161171731103,>=1.65
+A66,63,filtered,Receptor_clash_N1_A93O,2.0917924185912367,>=2.149
+A66,64,passed,,,
+A66,65,passed,,,
+A66,66,filtered,C_N_A[4-5],0.8916058546241151,1.2..1.45
+A66,66,filtered,CA_C_N_deg[4-5],154.35119242691582,105..130
+A66,66,filtered,C_N_CA_deg[4-5],154.86682630244727,110..135
+A66,66,filtered,Adjacent_O4_N5_A,1.4257114013712617,>=1.65
+A66,67,filtered,C_N_A[1-2],1.1916719347202904,1.2..1.45
+A66,67,filtered,C_N_A[2-3],1.189535203346247,1.2..1.45
+A66,67,filtered,C_N_A[3-4],1.1327087004168366,1.2..1.45
+A66,67,filtered,C_N_A[4-5],1.1669554404517744,1.2..1.45
+A66,67,filtered,Carbonyl_deg[1-2],137.3230314093955,within 35 of 180
+A66,68,filtered,C_N_A[4-5],1.154177629310153,1.2..1.45
+A66,69,filtered,Receptor_clash_N1_A94CD1,1.8307533397225269,>=2.275
+A66,70,filtered,C_N_A[4-5],1.0899674307060774,1.2..1.45
+A66,71,passed,,,
+A66,72,passed,,,
+A66,73,filtered,C_N_A[4-5],1.1997774793685714,1.2..1.45
+A66,74,passed,,,
+A66,75,passed,,,
+A66,76,filtered,C_N_A[2-3],1.161625154686315,1.2..1.45
+A66,77,passed,,,
+A66,78,filtered,C_N_A[3-4],1.187863628536542,1.2..1.45
+A66,79,passed,,,
+A66,80,passed,,,
+A66,81,filtered,C_N_A[3-4],1.1908093886092754,1.2..1.45
+A66,81,filtered,C_N_A[4-5],1.179967796170727,1.2..1.45
+A66,82,filtered,C_N_A[4-5],1.1920524317327652,1.2..1.45
+A66,83,filtered,C_N_A[1-2],1.1387826833948622,1.2..1.45
+A66,83,filtered,C_N_A[3-4],0.6951798328490238,1.2..1.45
+A66,83,filtered,C_N_A[4-5],0.8396922055134249,1.2..1.45
+A66,83,filtered,CA_C_N_deg[3-4],160.96748138436496,105..130
+A66,83,filtered,CA_C_N_deg[4-5],140.48919198711465,105..130
+A66,83,filtered,C_N_CA_deg[3-4],163.57038388483255,110..135
+A66,83,filtered,C_N_CA_deg[4-5],140.98854718387807,110..135
+A66,83,filtered,Carbonyl_deg[1-2],144.86596007260113,within 35 of 180
+A66,83,filtered,Adjacent_O3_N4_A,1.2746219047231215,>=1.65
+A66,83,filtered,Adjacent_O4_N5_A,1.5613234770540043,>=1.65
+A66,84,passed,,,
+A66,85,filtered,C_N_A[3-4],1.1991534513981101,1.2..1.45
+A66,85,filtered,C_N_A[4-5],1.1589805865500928,1.2..1.45
+A66,85,filtered,Carbonyl_deg[4-5],139.56094725087297,within 35 of 180
+A66,86,passed,,,
+A66,87,filtered,C_N_A[4-5],1.1962528996830049,1.2..1.45
+A66,87,filtered,Receptor_clash_CA1_A150NZ,1.9017270529170942,>=2.275
+A66,87,filtered,Receptor_clash_C1_A150NZ,1.1862577223916142,>=2.275
+A66,87,filtered,Receptor_clash_O1_A150NZ,1.7160469126909144,>=2.149
+A66,87,filtered,Receptor_clash_N2_A150NZ,1.7379278095647788,>=2.17
+A66,88,passed,,,
+A66,89,filtered,C_N_A[4-5],1.1678600087339237,1.2..1.45
+A66,90,passed,,,
+A66,91,filtered,Carbonyl_deg[1-2],141.5845061843363,within 35 of 180
+A66,92,filtered,C_N_A[4-5],0.9850248727824076,1.2..1.45
+A66,92,filtered,CA_C_N_deg[4-5],132.65433257007817,105..130
+A66,92,filtered,Carbonyl_deg[4-5],-112.10425763566934,within 35 of 180
+A66,92,filtered,Adjacent_O4_N5_A,1.251721214967613,>=1.65
+A66,93,filtered,C_N_A[1-2],1.1301066321369848,1.2..1.45
+A66,93,filtered,C_N_A[4-5],1.0904476145143311,1.2..1.45
+A66,93,filtered,Carbonyl_deg[4-5],144.60814753986583,within 35 of 180
+A66,94,filtered,C_N_A[4-5],1.1706387145486006,1.2..1.45
+A66,94,filtered,Carbonyl_deg[4-5],125.6303043286892,within 35 of 180
+A66,95,filtered,C_N_A[1-2],1.177289259273184,1.2..1.45
+A66,95,filtered,Receptor_clash_N1_A89O,1.7745128788645805,>=2.149
+A66,96,passed,,,
+A66,97,passed,,,
+A66,98,filtered,C_N_A[2-3],1.1341618050348923,1.2..1.45
+A66,98,filtered,C_N_A[4-5],1.1324548556123568,1.2..1.45
+A66,99,passed,,,
+A67,0,filtered,C_N_A[1-2],1.1954961313195458,1.2..1.45
+A67,1,filtered,C_N_A[1-2],1.155518931043538,1.2..1.45
+A67,1,filtered,C_N_A[3-4],1.1890555075352864,1.2..1.45
+A67,1,filtered,Carbonyl_deg[2-3],136.29348114782326,within 35 of 180
+A67,2,filtered,C_N_A[1-2],1.1884948464339242,1.2..1.45
+A67,2,filtered,C_N_A[4-5],1.1618924218704603,1.2..1.45
+A67,3,filtered,C_N_A[3-4],1.158804987907803,1.2..1.45
+A67,3,filtered,C_N_A[4-5],1.1486444184341849,1.2..1.45
+A67,4,passed,,,
+A67,5,filtered,C_N_A[4-5],1.1967397377876279,1.2..1.45
+A67,6,filtered,C_N_A[4-5],1.1557979927305637,1.2..1.45
+A67,6,filtered,Receptor_clash_O5_A86O,1.2884075574129166,>=2.128
+A67,7,filtered,C_N_A[4-5],1.069825219369967,1.2..1.45
+A67,8,filtered,C_N_A[3-4],1.1898945331414899,1.2..1.45
+A67,8,filtered,C_N_A[4-5],1.0693483997276094,1.2..1.45
+A67,9,filtered,C_N_A[2-3],1.1478070395323412,1.2..1.45
+A67,9,filtered,C_N_A[3-4],1.1527311048115267,1.2..1.45
+A67,9,filtered,Carbonyl_deg[3-4],124.09847144589119,within 35 of 180
+A67,9,filtered,Adjacent_O3_N4_A,1.6320162376643195,>=1.65
+A67,10,filtered,C_N_A[1-2],1.1985069878811692,1.2..1.45
+A67,10,filtered,Carbonyl_deg[1-2],141.92830873241877,within 35 of 180
+A67,11,filtered,C_N_A[1-2],1.168674890634689,1.2..1.45
+A67,12,filtered,C_N_A[4-5],1.1557824189699366,1.2..1.45
+A67,12,filtered,Receptor_clash_N1_A93O,2.066467798925262,>=2.149
+A67,13,filtered,Receptor_clash_O1_A135O,2.042968143933362,>=2.128
+A67,14,filtered,C_N_A[4-5],1.1832003211629047,1.2..1.45
+A67,15,passed,,,
+A67,16,filtered,Receptor_clash_O4_A135O,2.1053818897566594,>=2.128
+A67,16,filtered,Receptor_clash_O5_A134CG2,2.1410529445060513,>=2.254
+A67,17,filtered,C_N_A[4-5],1.1984460772183254,1.2..1.45
+A67,18,filtered,Carbonyl_deg[1-2],130.01190243741533,within 35 of 180
+A67,19,passed,,,
+A67,20,passed,,,
+A67,21,filtered,C_N_A[3-4],1.1718877932635001,1.2..1.45
+A67,21,filtered,C_N_A[4-5],1.1910894172983,1.2..1.45
+A67,22,filtered,C_N_A[1-2],1.1891408663400638,1.2..1.45
+A67,22,filtered,C_N_A[3-4],1.189632716429736,1.2..1.45
+A67,22,filtered,C_N_A[4-5],1.0858144408691508,1.2..1.45
+A67,23,filtered,C_N_A[4-5],1.1413965130488162,1.2..1.45
+A67,23,filtered,Carbonyl_deg[3-4],143.70764395503892,within 35 of 180
+A67,24,passed,,,
+A67,25,passed,,,
+A67,26,filtered,C_N_A[4-5],1.1802215893636308,1.2..1.45
+A67,27,passed,,,
+A67,28,filtered,C_N_A[3-4],1.1970810331802957,1.2..1.45
+A67,29,passed,,,
+A67,30,passed,,,
+A67,31,filtered,C_N_A[3-4],1.1889966358236645,1.2..1.45
+A67,31,filtered,C_N_A[4-5],1.1466935074377995,1.2..1.45
+A67,32,passed,,,
+A67,33,filtered,C_N_A[1-2],1.1867185850065707,1.2..1.45
+A67,33,filtered,C_N_A[3-4],1.1913723179594184,1.2..1.45
+A67,33,filtered,C_N_A[4-5],1.162603113706477,1.2..1.45
+A67,33,filtered,Carbonyl_deg[1-2],127.92080217933125,within 35 of 180
+A67,34,filtered,Receptor_clash_N1_A137O,1.9896930419612033,>=2.149
+A67,35,filtered,C_N_A[4-5],1.1899436961470076,1.2..1.45
+A67,36,passed,,,
+A67,37,passed,,,
+A67,38,passed,,,
+A67,39,filtered,C_N_A[4-5],1.1614955875938575,1.2..1.45
+A67,39,filtered,Carbonyl_deg[4-5],144.7797097061953,within 35 of 180
+A67,40,passed,,,
+A67,41,filtered,Receptor_clash_CA1_A94CD2,2.267234243735372,>=2.38
+A67,42,filtered,Carbonyl_deg[3-4],114.44537771682957,within 35 of 180
+A67,42,filtered,Carbonyl_deg[4-5],-136.53170366156752,within 35 of 180
+A67,42,filtered,Adjacent_O3_N4_A,1.3781255385486488,>=1.65
+A67,43,filtered,Receptor_clash_C5_A94CD1,1.879467583784236,>=2.38
+A67,43,filtered,Receptor_clash_O5_A94CD1,1.4462434888242686,>=2.254
+A67,44,passed,,,
+A67,45,filtered,C_N_A[4-5],1.1585003236943883,1.2..1.45
+A67,45,filtered,Receptor_clash_N1_A93O,2.0495411185341412,>=2.149
+A67,46,filtered,Receptor_clash_N1_A94CD1,1.788935591201501,>=2.275
+A67,46,filtered,Receptor_clash_CA1_A94CD1,1.9912802099445628,>=2.38
+A67,47,passed,,,
+A67,48,passed,,,
+A67,49,filtered,C_N_A[4-5],1.1958114399854174,1.2..1.45
+A67,49,filtered,Carbonyl_deg[4-5],-131.7500507980822,within 35 of 180
+A67,50,filtered,C_N_A[1-2],1.1980504997703587,1.2..1.45
+A67,50,filtered,C_N_A[2-3],1.1849767930217028,1.2..1.45
+A67,50,filtered,C_N_A[3-4],1.1737026880773493,1.2..1.45
+A67,50,filtered,C_N_A[4-5],1.1330070608782643,1.2..1.45
+A67,51,filtered,C_N_A[4-5],0.9761746769917775,1.2..1.45
+A67,51,filtered,CA_C_N_deg[4-5],138.5539562458589,105..130
+A67,51,filtered,C_N_CA_deg[4-5],139.41022791765712,110..135
+A67,51,filtered,Adjacent_O4_N5_A,1.641368331606288,>=1.65
+A67,52,filtered,C_N_A[4-5],1.0641132458530906,1.2..1.45
+A67,53,passed,,,
+A67,54,filtered,C_N_A[1-2],1.1954057888432699,1.2..1.45
+A67,54,filtered,C_N_A[4-5],1.1859030314490289,1.2..1.45
+A67,55,filtered,C_N_A[3-4],1.1932061850325784,1.2..1.45
+A67,55,filtered,C_N_A[4-5],1.1365456436061006,1.2..1.45
+A67,55,filtered,Carbonyl_deg[3-4],-143.46074323881473,within 35 of 180
+A67,55,filtered,Receptor_clash_N1_A134CG2,2.25658171399856,>=2.275
+A67,56,passed,,,
+A67,57,filtered,C_N_A[4-5],1.1433481534510836,1.2..1.45
+A67,58,filtered,C_N_A[4-5],1.1448012928015048,1.2..1.45
+A67,59,filtered,C_N_A[4-5],1.1633941722391414,1.2..1.45
+A67,60,passed,,,
+A67,61,passed,,,
+A67,62,filtered,C_N_A[2-3],1.1760212583112621,1.2..1.45
+A67,62,filtered,C_N_A[3-4],1.1330264780665953,1.2..1.45
+A67,62,filtered,C_N_A[4-5],0.9494240359291523,1.2..1.45
+A67,62,filtered,CA_C_N_deg[4-5],136.94962273332558,105..130
+A67,62,filtered,C_N_CA_deg[4-5],139.8154453731506,110..135
+A67,62,filtered,Carbonyl_deg[4-5],-119.8246929106382,within 35 of 180
+A67,62,filtered,Adjacent_O4_N5_A,1.353574896339318,>=1.65
+A67,63,filtered,Receptor_clash_N1_A93O,2.0774578103376955,>=2.149
+A67,64,passed,,,
+A67,65,passed,,,
+A67,66,filtered,C_N_A[4-5],0.9752507369902375,1.2..1.45
+A67,66,filtered,CA_C_N_deg[4-5],143.13827802039242,105..130
+A67,66,filtered,C_N_CA_deg[4-5],142.99779685326286,110..135
+A67,66,filtered,Adjacent_O4_N5_A,1.646645377730132,>=1.65
+A67,67,filtered,C_N_A[1-2],1.1595253339190141,1.2..1.45
+A67,67,filtered,C_N_A[2-3],1.1934760156785729,1.2..1.45
+A67,67,filtered,C_N_A[3-4],1.134836552107835,1.2..1.45
+A67,67,filtered,C_N_A[4-5],1.1423007484896424,1.2..1.45
+A67,67,filtered,Carbonyl_deg[1-2],138.97977760845797,within 35 of 180
+A67,68,filtered,C_N_A[4-5],1.153939773125096,1.2..1.45
+A67,69,filtered,C_N_A[1-2],1.1583186090191258,1.2..1.45
+A67,69,filtered,C_N_A[2-3],1.1979707842848284,1.2..1.45
+A67,69,filtered,C_N_A[3-4],1.164153769911866,1.2..1.45
+A67,69,filtered,C_N_A[4-5],1.189208560345914,1.2..1.45
+A67,69,filtered,Carbonyl_deg[2-3],108.5343784868153,within 35 of 180
+A67,69,filtered,Adjacent_O2_N3_A,1.0127684829219386,>=1.65
+A67,70,filtered,C_N_A[1-2],1.1981857118159958,1.2..1.45
+A67,70,filtered,C_N_A[2-3],1.1851670768292544,1.2..1.45
+A67,70,filtered,C_N_A[4-5],1.0729012070083637,1.2..1.45
+A67,71,passed,,,
+A67,72,passed,,,
+A67,73,passed,,,
+A67,74,passed,,,
+A67,75,passed,,,
+A67,76,filtered,C_N_A[2-3],1.1639441567360538,1.2..1.45
+A67,77,passed,,,
+A67,78,filtered,C_N_A[3-4],1.1734802938268714,1.2..1.45
+A67,79,passed,,,
+A67,80,passed,,,
+A67,81,filtered,C_N_A[3-4],1.1743721726948408,1.2..1.45
+A67,81,filtered,C_N_A[4-5],1.1787985408881407,1.2..1.45
+A67,82,filtered,C_N_A[4-5],1.1879709592410095,1.2..1.45
+A67,83,filtered,C_N_A[3-4],1.157804819475197,1.2..1.45
+A67,84,filtered,C_N_A[4-5],1.192166515215049,1.2..1.45
+A67,85,filtered,C_N_A[3-4],1.1981406428295491,1.2..1.45
+A67,85,filtered,C_N_A[4-5],1.158467090598606,1.2..1.45
+A67,85,filtered,Carbonyl_deg[4-5],130.05291369275574,within 35 of 180
+A67,86,passed,,,
+A67,87,filtered,C_N_A[4-5],1.1955689022385954,1.2..1.45
+A67,87,filtered,Receptor_clash_CA1_A150NZ,1.8593040732738735,>=2.275
+A67,87,filtered,Receptor_clash_C1_A150NZ,1.2237870976127072,>=2.275
+A67,87,filtered,Receptor_clash_O1_A150NZ,1.758705623237676,>=2.149
+A67,87,filtered,Receptor_clash_N2_A150NZ,1.8011858667442544,>=2.17
+A67,88,passed,,,
+A67,89,filtered,C_N_A[3-4],1.1783709093490042,1.2..1.45
+A67,89,filtered,C_N_A[4-5],0.9832568331824584,1.2..1.45
+A67,89,filtered,CA_C_N_deg[4-5],131.88327648633083,105..130
+A67,90,passed,,,
+A67,91,filtered,Carbonyl_deg[1-2],136.1327530345669,within 35 of 180
+A67,92,passed,,,
+A67,93,filtered,C_N_A[1-2],1.1391865518869166,1.2..1.45
+A67,93,filtered,C_N_A[4-5],1.1885979135098632,1.2..1.45
+A67,94,filtered,C_N_A[4-5],1.176429343394661,1.2..1.45
+A67,94,filtered,Carbonyl_deg[1-2],141.71773091216332,within 35 of 180
+A67,94,filtered,Carbonyl_deg[4-5],127.23817264209302,within 35 of 180
+A67,95,filtered,C_N_A[1-2],1.1860800984756472,1.2..1.45
+A67,95,filtered,Receptor_clash_N1_A89O,1.883129904656006,>=2.149
+A67,96,passed,,,
+A67,97,passed,,,
+A67,98,passed,,,
+A67,99,passed,,,
+A68,0,filtered,C_N_A[1-2],1.164414874518529,1.2..1.45
+A68,0,filtered,C_N_A[4-5],1.1928071931372641,1.2..1.45
+A68,1,filtered,C_N_A[1-2],1.1627820088047454,1.2..1.45
+A68,1,filtered,C_N_A[3-4],1.187347463887469,1.2..1.45
+A68,2,filtered,C_N_A[1-2],1.1991517835536922,1.2..1.45
+A68,2,filtered,C_N_A[2-3],1.1485281885961662,1.2..1.45
+A68,2,filtered,C_N_A[4-5],1.1587734895138027,1.2..1.45
+A68,2,filtered,Carbonyl_deg[4-5],-143.3241756684968,within 35 of 180
+A68,3,filtered,C_N_A[3-4],1.156003892727005,1.2..1.45
+A68,4,passed,,,
+A68,5,filtered,C_N_A[4-5],1.091024289372147,1.2..1.45
+A68,6,filtered,C_N_A[4-5],1.15448906447831,1.2..1.45
+A68,6,filtered,Receptor_clash_O5_A86O,1.2704662659684842,>=2.128
+A68,7,filtered,C_N_A[3-4],1.1759277188671071,1.2..1.45
+A68,7,filtered,C_N_A[4-5],1.0949694059652992,1.2..1.45
+A68,8,filtered,C_N_A[3-4],1.1842753058305315,1.2..1.45
+A68,8,filtered,C_N_A[4-5],1.0752181174068822,1.2..1.45
+A68,9,filtered,C_N_A[2-3],1.1251248819575543,1.2..1.45
+A68,9,filtered,C_N_A[3-4],1.1384542151531616,1.2..1.45
+A68,9,filtered,Carbonyl_deg[2-3],-136.88439327895156,within 35 of 180
+A68,9,filtered,Carbonyl_deg[3-4],122.7881971744367,within 35 of 180
+A68,9,filtered,Adjacent_O3_N4_A,1.5941671806934188,>=1.65
+A68,10,filtered,C_N_A[1-2],1.139814897253057,1.2..1.45
+A68,10,filtered,C_N_A[3-4],0.7634801896578586,1.2..1.45
+A68,10,filtered,C_N_A[4-5],1.1452873002002588,1.2..1.45
+A68,10,filtered,CA_C_N_deg[3-4],159.6400110674332,105..130
+A68,10,filtered,C_N_CA_deg[3-4],159.6443680511951,110..135
+A68,10,filtered,Adjacent_O3_N4_A,1.280210139000623,>=1.65
+A68,11,filtered,C_N_A[1-2],1.1971382543382372,1.2..1.45
+A68,11,filtered,Carbonyl_deg[1-2],138.15600361537088,within 35 of 180
+A68,12,filtered,C_N_A[4-5],1.1644316210065764,1.2..1.45
+A68,12,filtered,Receptor_clash_N1_A93O,2.055836796830104,>=2.149
+A68,13,passed,,,
+A68,14,filtered,C_N_A[4-5],1.0253238512782206,1.2..1.45
+A68,14,filtered,Carbonyl_deg[1-2],141.11932719031114,within 35 of 180
+A68,14,filtered,Carbonyl_deg[4-5],123.54352495502712,within 35 of 180
+A68,14,filtered,Adjacent_O4_N5_A,1.4837294227722253,>=1.65
+A68,15,filtered,C_N_A[4-5],1.1598866323912855,1.2..1.45
+A68,16,passed,,,
+A68,17,filtered,C_N_A[4-5],1.196162196359674,1.2..1.45
+A68,18,filtered,Carbonyl_deg[1-2],129.1568148284896,within 35 of 180
+A68,19,passed,,,
+A68,20,passed,,,
+A68,21,filtered,C_N_A[1-2],1.1927858148049917,1.2..1.45
+A68,21,filtered,C_N_A[4-5],0.7054509196251713,1.2..1.45
+A68,21,filtered,CA_C_N_deg[4-5],145.70383117243472,105..130
+A68,21,filtered,C_N_CA_deg[4-5],145.52872421055807,110..135
+A68,21,filtered,Adjacent_O4_N5_A,1.4514396301603436,>=1.65
+A68,22,passed,,,
+A68,23,filtered,C_N_A[4-5],1.1508661955240498,1.2..1.45
+A68,23,filtered,Carbonyl_deg[3-4],136.22456685939804,within 35 of 180
+A68,24,passed,,,
+A68,25,passed,,,
+A68,26,filtered,C_N_A[4-5],1.1727923942454632,1.2..1.45
+A68,27,passed,,,
+A68,28,filtered,C_N_A[3-4],1.1987718715418716,1.2..1.45
+A68,29,passed,,,
+A68,30,filtered,Carbonyl_deg[1-2],-143.18661278846997,within 35 of 180
+A68,31,passed,,,
+A68,32,passed,,,
+A68,33,filtered,C_N_A[1-2],1.1738270741467836,1.2..1.45
+A68,33,filtered,C_N_A[3-4],1.190864391943937,1.2..1.45
+A68,33,filtered,C_N_A[4-5],1.181311982500812,1.2..1.45
+A68,33,filtered,Carbonyl_deg[1-2],127.76954112860967,within 35 of 180
+A68,34,filtered,Receptor_clash_N1_A137O,1.9616805874929362,>=2.149
+A68,35,filtered,C_N_A[4-5],1.1920989891783302,1.2..1.45
+A68,36,passed,,,
+A68,37,filtered,C_N_A[4-5],0.9110548830888295,1.2..1.45
+A68,37,filtered,CA_C_N_deg[4-5],137.8714461769489,105..130
+A68,37,filtered,C_N_CA_deg[4-5],139.78843989634663,110..135
+A68,37,filtered,Carbonyl_deg[4-5],136.68807165737687,within 35 of 180
+A68,37,filtered,Adjacent_O4_N5_A,1.506872920985707,>=1.65
+A68,38,passed,,,
+A68,39,filtered,C_N_A[4-5],1.196378284657494,1.2..1.45
+A68,40,passed,,,
+A68,41,filtered,C_N_A[4-5],1.0003549370098597,1.2..1.45
+A68,41,filtered,CA_C_N_deg[4-5],134.79421955098613,105..130
+A68,41,filtered,C_N_CA_deg[4-5],135.2047254564278,110..135
+A68,42,filtered,Carbonyl_deg[3-4],114.84450055618417,within 35 of 180
+A68,42,filtered,Carbonyl_deg[4-5],-136.29505328093967,within 35 of 180
+A68,42,filtered,Adjacent_O3_N4_A,1.3940150644810119,>=1.65
+A68,43,filtered,Receptor_clash_C5_A94CD1,1.9174072097779291,>=2.38
+A68,43,filtered,Receptor_clash_O5_A94CD1,1.4907143525429563,>=2.254
+A68,44,passed,,,
+A68,45,filtered,C_N_A[4-5],1.1558083751210673,1.2..1.45
+A68,45,filtered,Receptor_clash_N1_A93O,2.041682982291017,>=2.149
+A68,46,filtered,Receptor_clash_N1_A94CD1,1.851223184689289,>=2.275
+A68,46,filtered,Receptor_clash_CA1_A94CD1,2.0626622734814384,>=2.38
+A68,47,passed,,,
+A68,48,filtered,C_N_A[4-5],1.199251016259732,1.2..1.45
+A68,49,filtered,Carbonyl_deg[4-5],-135.91077967445318,within 35 of 180
+A68,50,filtered,C_N_A[1-2],1.1772794910300561,1.2..1.45
+A68,50,filtered,C_N_A[2-3],1.090033944425583,1.2..1.45
+A68,50,filtered,C_N_A[4-5],1.1764684441156923,1.2..1.45
+A68,50,filtered,Carbonyl_deg[2-3],132.23405566197772,within 35 of 180
+A68,51,passed,,,
+A68,52,passed,,,
+A68,53,passed,,,
+A68,54,filtered,C_N_A[4-5],1.189536464342307,1.2..1.45
+A68,55,filtered,C_N_A[4-5],1.0052248504687902,1.2..1.45
+A68,55,filtered,CA_C_N_deg[4-5],135.65650547683657,105..130
+A68,55,filtered,C_N_CA_deg[4-5],136.679701972825,110..135
+A68,56,passed,,,
+A68,57,filtered,C_N_A[4-5],1.050078092334088,1.2..1.45
+A68,57,filtered,Carbonyl_deg[4-5],-143.35958585883063,within 35 of 180
+A68,58,filtered,C_N_A[4-5],1.1274684031049391,1.2..1.45
+A68,59,filtered,C_N_A[4-5],1.1587868656487277,1.2..1.45
+A68,60,passed,,,
+A68,61,passed,,,
+A68,62,filtered,C_N_A[1-2],1.1956968679393634,1.2..1.45
+A68,62,filtered,C_N_A[2-3],1.1720900136081693,1.2..1.45
+A68,62,filtered,C_N_A[3-4],1.1241943782104575,1.2..1.45
+A68,62,filtered,C_N_A[4-5],0.9484418801381564,1.2..1.45
+A68,62,filtered,CA_C_N_deg[4-5],134.28289500662856,105..130
+A68,62,filtered,C_N_CA_deg[4-5],135.08223945208275,110..135
+A68,63,filtered,Receptor_clash_N1_A93O,1.9204021828940498,>=2.149
+A68,64,passed,,,
+A68,65,passed,,,
+A68,66,filtered,C_N_A[1-2],1.1837047773832803,1.2..1.45
+A68,66,filtered,C_N_A[2-3],1.1917726293215485,1.2..1.45
+A68,66,filtered,C_N_A[4-5],1.0756072703361559,1.2..1.45
+A68,66,filtered,Carbonyl_deg[2-3],107.20785641358367,within 35 of 180
+A68,66,filtered,Adjacent_O2_N3_A,0.8765004278378866,>=1.65
+A68,67,filtered,C_N_A[3-4],1.1372541492560084,1.2..1.45
+A68,67,filtered,C_N_A[4-5],1.1666936187362982,1.2..1.45
+A68,67,filtered,Carbonyl_deg[1-2],143.5226257296105,within 35 of 180
+A68,68,filtered,C_N_A[4-5],1.1616285981328118,1.2..1.45
+A68,69,filtered,Receptor_clash_N1_A94CD1,1.774378778547862,>=2.275
+A68,70,filtered,C_N_A[2-3],1.1343994005640186,1.2..1.45
+A68,70,filtered,C_N_A[3-4],1.025026828917171,1.2..1.45
+A68,70,filtered,C_N_A[4-5],1.0901912676223375,1.2..1.45
+A68,70,filtered,Carbonyl_deg[3-4],105.22256004801515,within 35 of 180
+A68,70,filtered,Adjacent_O3_N4_A,1.0931610128430296,>=1.65
+A68,71,passed,,,
+A68,72,filtered,C_N_A[4-5],1.006305122713784,1.2..1.45
+A68,72,filtered,Carbonyl_deg[4-5],136.4998297216725,within 35 of 180
+A68,73,filtered,C_N_A[4-5],1.1846387635055702,1.2..1.45
+A68,74,passed,,,
+A68,75,passed,,,
+A68,76,filtered,C_N_A[2-3],1.162817698523721,1.2..1.45
+A68,77,passed,,,
+A68,78,filtered,C_N_A[3-4],1.180038558692046,1.2..1.45
+A68,79,passed,,,
+A68,80,passed,,,
+A68,81,filtered,C_N_A[3-4],1.139888591047387,1.2..1.45
+A68,81,filtered,C_N_A[4-5],1.1967802638746996,1.2..1.45
+A68,82,filtered,C_N_A[4-5],1.1897033243628419,1.2..1.45
+A68,83,filtered,C_N_A[3-4],1.1474763614122938,1.2..1.45
+A68,83,filtered,C_N_A[4-5],1.1969644940431605,1.2..1.45
+A68,84,filtered,C_N_A[4-5],1.1957156852697066,1.2..1.45
+A68,85,filtered,C_N_A[3-4],1.1961020023392646,1.2..1.45
+A68,85,filtered,C_N_A[4-5],1.160759234294519,1.2..1.45
+A68,85,filtered,Carbonyl_deg[4-5],141.84938009433273,within 35 of 180
+A68,86,passed,,,
+A68,87,filtered,Receptor_clash_CA1_A150NZ,1.7875452495539421,>=2.275
+A68,87,filtered,Receptor_clash_C1_A150NZ,1.3247354923972599,>=2.275
+A68,87,filtered,Receptor_clash_O1_A150NZ,1.8737988265264307,>=2.149
+A68,87,filtered,Receptor_clash_N2_A150NZ,1.9353696582939777,>=2.17
+A68,88,passed,,,
+A68,89,filtered,C_N_A[4-5],1.1678784183295778,1.2..1.45
+A68,90,passed,,,
+A68,91,passed,,,
+A68,92,filtered,C_N_A[4-5],0.9890712815565943,1.2..1.45
+A68,92,filtered,CA_C_N_deg[4-5],132.8515140864345,105..130
+A68,92,filtered,Carbonyl_deg[4-5],-113.38681704156237,within 35 of 180
+A68,92,filtered,Adjacent_O4_N5_A,1.2788412724024838,>=1.65
+A68,93,filtered,C_N_A[3-4],1.1969465318049912,1.2..1.45
+A68,93,filtered,C_N_A[4-5],1.1592777924207807,1.2..1.45
+A68,94,filtered,C_N_A[4-5],1.1779112869821697,1.2..1.45
+A68,94,filtered,Carbonyl_deg[1-2],136.6162336890848,within 35 of 180
+A68,94,filtered,Carbonyl_deg[4-5],124.2528527817329,within 35 of 180
+A68,95,filtered,C_N_A[1-2],1.1885226123217023,1.2..1.45
+A68,96,passed,,,
+A68,97,passed,,,
+A68,98,filtered,C_N_A[4-5],0.8529531053932587,1.2..1.45
+A68,98,filtered,CA_C_N_deg[4-5],142.7237217785795,105..130
+A68,98,filtered,C_N_CA_deg[4-5],144.57215445767406,110..135
+A68,98,filtered,Adjacent_O4_N5_A,1.5440511649553628,>=1.65
+A68,99,passed,,,
+A69,0,filtered,C_N_A[1-2],1.1825383714704574,1.2..1.45
+A69,0,filtered,C_N_A[4-5],1.1967577031295835,1.2..1.45
+A69,1,filtered,C_N_A[1-2],1.1547233434896884,1.2..1.45
+A69,1,filtered,C_N_A[3-4],1.194489849266202,1.2..1.45
+A69,2,filtered,C_N_A[1-2],1.1237459677347037,1.2..1.45
+A69,2,filtered,C_N_A[2-3],1.0889885215189377,1.2..1.45
+A69,2,filtered,C_N_A[3-4],0.9506240055879103,1.2..1.45
+A69,2,filtered,C_N_A[4-5],1.182600947065411,1.2..1.45
+A69,2,filtered,CA_C_N_deg[3-4],138.7559212338058,105..130
+A69,2,filtered,C_N_CA_deg[3-4],143.17360060173615,110..135
+A69,2,filtered,Carbonyl_deg[2-3],128.98165835558353,within 35 of 180
+A69,2,filtered,Carbonyl_deg[4-5],124.64962532359584,within 35 of 180
+A69,2,filtered,Adjacent_O3_N4_A,1.6023027179656208,>=1.65
+A69,3,filtered,C_N_A[3-4],1.158237454065445,1.2..1.45
+A69,3,filtered,C_N_A[4-5],1.1682054613808301,1.2..1.45
+A69,4,passed,,,
+A69,5,filtered,C_N_A[4-5],1.1502773578576613,1.2..1.45
+A69,6,filtered,C_N_A[4-5],1.1588636675640487,1.2..1.45
+A69,6,filtered,Receptor_clash_O5_A86O,1.2793833187218002,>=2.128
+A69,7,filtered,C_N_A[3-4],1.1867977923808248,1.2..1.45
+A69,7,filtered,C_N_A[4-5],1.082270760946631,1.2..1.45
+A69,8,filtered,C_N_A[3-4],1.1967163406588903,1.2..1.45
+A69,8,filtered,C_N_A[4-5],1.072699864827064,1.2..1.45
+A69,9,filtered,C_N_A[2-3],1.1343636982908054,1.2..1.45
+A69,9,filtered,C_N_A[3-4],1.1443998427123263,1.2..1.45
+A69,9,filtered,Carbonyl_deg[2-3],-140.95299021288074,within 35 of 180
+A69,9,filtered,Carbonyl_deg[3-4],124.31822212449052,within 35 of 180
+A69,9,filtered,Adjacent_O3_N4_A,1.632739415828501,>=1.65
+A69,10,filtered,C_N_A[1-2],1.0879935661574487,1.2..1.45
+A69,10,filtered,C_N_A[3-4],0.7505591249195495,1.2..1.45
+A69,10,filtered,C_N_A[4-5],1.1856669009464689,1.2..1.45
+A69,10,filtered,CA_C_N_deg[3-4],166.71575299291308,105..130
+A69,10,filtered,C_N_CA_deg[3-4],165.5427744214123,110..135
+A69,10,filtered,Carbonyl_deg[1-2],73.01497156049827,within 35 of 180
+A69,10,filtered,Adjacent_O1_N2_A,0.17233978066598601,>=1.65
+A69,10,filtered,Adjacent_O1_CA2_A,1.4099145364170116,>=1.65
+A69,10,filtered,Adjacent_O3_N4_A,1.2083381149330674,>=1.65
+A69,11,passed,,,
+A69,12,filtered,C_N_A[4-5],1.1655775392482464,1.2..1.45
+A69,12,filtered,Receptor_clash_N1_A93O,2.061149545594082,>=2.149
+A69,13,filtered,Receptor_clash_O1_A135O,2.1044263085100665,>=2.128
+A69,14,passed,,,
+A69,15,filtered,C_N_A[4-5],1.1517786245628963,1.2..1.45
+A69,16,passed,,,
+A69,17,passed,,,
+A69,18,filtered,Carbonyl_deg[1-2],129.30843341439314,within 35 of 180
+A69,19,passed,,,
+A69,20,passed,,,
+A69,21,filtered,C_N_A[1-2],1.1759311204318068,1.2..1.45
+A69,21,filtered,C_N_A[4-5],1.1766273836691086,1.2..1.45
+A69,21,filtered,Carbonyl_deg[2-3],112.44233210654126,within 35 of 180
+A69,21,filtered,Adjacent_O2_N3_A,0.5496990085492206,>=1.65
+A69,21,filtered,Adjacent_O2_CA3_A,1.4389100041350749,>=1.65
+A69,22,filtered,C_N_A[1-2],1.1399552622800615,1.2..1.45
+A69,22,filtered,C_N_A[4-5],1.1683428435181198,1.2..1.45
+A69,23,filtered,C_N_A[3-4],1.1962441222426154,1.2..1.45
+A69,23,filtered,C_N_A[4-5],1.1428827586414978,1.2..1.45
+A69,23,filtered,Carbonyl_deg[3-4],121.34244555457839,within 35 of 180
+A69,23,filtered,Adjacent_O3_N4_A,1.5988605317537858,>=1.65
+A69,24,passed,,,
+A69,25,filtered,C_N_A[3-4],1.1902457729393545,1.2..1.45
+A69,26,filtered,C_N_A[2-3],1.193673322144712,1.2..1.45
+A69,26,filtered,C_N_A[4-5],1.1648162945288814,1.2..1.45
+A69,27,passed,,,
+A69,28,filtered,C_N_A[3-4],1.1976201401112125,1.2..1.45
+A69,29,passed,,,
+A69,30,filtered,Carbonyl_deg[1-2],-141.86094901549058,within 35 of 180
+A69,31,filtered,C_N_A[1-2],1.1948292765077366,1.2..1.45
+A69,31,filtered,C_N_A[2-3],1.1737857555789337,1.2..1.45
+A69,31,filtered,C_N_A[3-4],1.1320503522370386,1.2..1.45
+A69,31,filtered,C_N_A[4-5],1.0789981464302882,1.2..1.45
+A69,32,passed,,,
+A69,33,filtered,C_N_A[1-2],1.189743669871793,1.2..1.45
+A69,33,filtered,C_N_A[3-4],1.1881797002137362,1.2..1.45
+A69,33,filtered,Carbonyl_deg[1-2],133.69734442676477,within 35 of 180
+A69,34,filtered,Receptor_clash_N1_A137O,1.9511456454027447,>=2.149
+A69,35,filtered,C_N_A[4-5],1.199399016174352,1.2..1.45
+A69,36,passed,,,
+A69,37,filtered,C_N_A[4-5],0.9296822037664263,1.2..1.45
+A69,37,filtered,CA_C_N_deg[4-5],136.26448397684248,105..130
+A69,37,filtered,C_N_CA_deg[4-5],137.99706387164042,110..135
+A69,37,filtered,Carbonyl_deg[4-5],141.216876958946,within 35 of 180
+A69,37,filtered,Adjacent_O4_N5_A,1.5703356329141869,>=1.65
+A69,38,passed,,,
+A69,39,filtered,C_N_A[4-5],1.095024200645812,1.2..1.45
+A69,40,passed,,,
+A69,41,filtered,C_N_A[4-5],0.9943269080136534,1.2..1.45
+A69,41,filtered,CA_C_N_deg[4-5],135.01620638969916,105..130
+A69,41,filtered,C_N_CA_deg[4-5],135.60060304853985,110..135
+A69,42,filtered,C_N_A[4-5],1.1485543086854866,1.2..1.45
+A69,43,filtered,Carbonyl_deg[4-5],-143.85380464395507,within 35 of 180
+A69,43,filtered,Receptor_clash_C5_A94CD1,1.835340901663169,>=2.38
+A69,43,filtered,Receptor_clash_O5_A94CD1,1.3983492056210542,>=2.254
+A69,44,passed,,,
+A69,45,filtered,C_N_A[4-5],1.1595283523916091,1.2..1.45
+A69,45,filtered,Receptor_clash_N1_A93O,2.0526240637027353,>=2.149
+A69,46,filtered,Receptor_clash_N1_A94CD1,2.031312218437433,>=2.275
+A69,46,filtered,Receptor_clash_CA1_A94CD1,2.271534337688844,>=2.38
+A69,47,passed,,,
+A69,48,passed,,,
+A69,49,filtered,Carbonyl_deg[4-5],-133.66350834332954,within 35 of 180
+A69,50,filtered,C_N_A[1-2],1.186606084595894,1.2..1.45
+A69,50,filtered,C_N_A[2-3],1.107121492881428,1.2..1.45
+A69,50,filtered,C_N_A[3-4],1.1965797090039583,1.2..1.45
+A69,50,filtered,C_N_A[4-5],1.1034681690017156,1.2..1.45
+A69,50,filtered,Carbonyl_deg[2-3],112.58772460207321,within 35 of 180
+A69,50,filtered,Adjacent_O2_N3_A,1.2585964404844021,>=1.65
+A69,51,passed,,,
+A69,52,passed,,,
+A69,53,passed,,,
+A69,54,filtered,C_N_A[4-5],1.194253741882351,1.2..1.45
+A69,55,filtered,C_N_A[4-5],0.9283086771112281,1.2..1.45
+A69,55,filtered,CA_C_N_deg[4-5],141.9568947648061,105..130
+A69,55,filtered,C_N_CA_deg[4-5],143.8641751962506,110..135
+A69,55,filtered,Adjacent_O4_N5_A,1.6313509738863663,>=1.65
+A69,56,passed,,,
+A69,57,filtered,C_N_A[4-5],1.0437130831794723,1.2..1.45
+A69,57,filtered,Carbonyl_deg[4-5],-141.80565516056313,within 35 of 180
+A69,58,filtered,C_N_A[4-5],1.1259489331226364,1.2..1.45
+A69,59,filtered,C_N_A[4-5],1.156873372500205,1.2..1.45
+A69,60,filtered,C_N_A[3-4],1.107962995771971,1.2..1.45
+A69,60,filtered,C_N_A[4-5],1.1741741778799277,1.2..1.45
+A69,60,filtered,Carbonyl_deg[3-4],-141.37930042124609,within 35 of 180
+A69,61,passed,,,
+A69,62,filtered,C_N_A[1-2],1.1994073536542962,1.2..1.45
+A69,62,filtered,C_N_A[2-3],1.175476499127055,1.2..1.45
+A69,62,filtered,C_N_A[3-4],1.125847680638903,1.2..1.45
+A69,62,filtered,C_N_A[4-5],0.9697520301602893,1.2..1.45
+A69,62,filtered,CA_C_N_deg[4-5],132.98139150466875,105..130
+A69,63,filtered,C_N_A[4-5],1.1928931217841772,1.2..1.45
+A69,63,filtered,Receptor_clash_N1_A93O,1.8182416731557673,>=2.149
+A69,64,passed,,,
+A69,65,passed,,,
+A69,66,filtered,C_N_A[1-2],1.1678291827146636,1.2..1.45
+A69,66,filtered,C_N_A[2-3],1.1960409691979592,1.2..1.45
+A69,66,filtered,C_N_A[4-5],1.0686725410526847,1.2..1.45
+A69,66,filtered,Carbonyl_deg[2-3],107.57529784616446,within 35 of 180
+A69,66,filtered,Adjacent_O2_N3_A,0.7736620709327808,>=1.65
+A69,66,filtered,Adjacent_O2_CA3_A,1.5893353956921767,>=1.65
+A69,67,filtered,C_N_A[3-4],1.1711844432026934,1.2..1.45
+A69,67,filtered,C_N_A[4-5],1.0062171733775958,1.2..1.45
+A69,67,filtered,CA_C_N_deg[4-5],130.50117426625417,105..130
+A69,67,filtered,C_N_CA_deg[4-5],135.73145470557216,110..135
+A69,68,filtered,C_N_A[4-5],1.142550655332184,1.2..1.45
+A69,69,filtered,C_N_A[1-2],1.1529379861900642,1.2..1.45
+A69,69,filtered,C_N_A[2-3],1.172835026762075,1.2..1.45
+A69,69,filtered,C_N_A[3-4],1.1187086305200284,1.2..1.45
+A69,69,filtered,C_N_A[4-5],1.1856049088967169,1.2..1.45
+A69,69,filtered,Carbonyl_deg[2-3],102.64895171313441,within 35 of 180
+A69,69,filtered,Carbonyl_deg[3-4],122.3569135662684,within 35 of 180
+A69,69,filtered,Adjacent_O2_N3_A,0.5447476479985924,>=1.65
+A69,69,filtered,Adjacent_O2_CA3_A,1.5053431502484735,>=1.65
+A69,69,filtered,Adjacent_O3_N4_A,1.5556956643251274,>=1.65
+A69,70,filtered,C_N_A[2-3],1.1850907138274278,1.2..1.45
+A69,70,filtered,C_N_A[3-4],0.9939381268469356,1.2..1.45
+A69,70,filtered,C_N_A[4-5],1.0924843248303362,1.2..1.45
+A69,70,filtered,CA_C_N_deg[3-4],130.60501509200648,105..130
+A69,70,filtered,Carbonyl_deg[3-4],97.56281920716158,within 35 of 180
+A69,70,filtered,Carbonyl_deg[4-5],109.11048342015673,within 35 of 180
+A69,70,filtered,Adjacent_O3_N4_A,0.9240881992537298,>=1.65
+A69,70,filtered,Adjacent_O4_N5_A,1.1537222369357338,>=1.65
+A69,71,passed,,,
+A69,72,filtered,C_N_A[4-5],1.1550008658005417,1.2..1.45
+A69,73,passed,,,
+A69,74,passed,,,
+A69,75,passed,,,
+A69,76,filtered,C_N_A[2-3],1.1626031137064803,1.2..1.45
+A69,77,passed,,,
+A69,78,filtered,C_N_A[3-4],1.1824149018005485,1.2..1.45
+A69,79,passed,,,
+A69,80,passed,,,
+A69,81,filtered,C_N_A[3-4],1.1753008125582165,1.2..1.45
+A69,81,filtered,C_N_A[4-5],1.187587049441009,1.2..1.45
+A69,82,filtered,C_N_A[4-5],1.1909811081625081,1.2..1.45
+A69,83,passed,,,
+A69,84,filtered,C_N_A[4-5],1.1944161753760707,1.2..1.45
+A69,85,filtered,C_N_A[3-4],1.1983004631560477,1.2..1.45
+A69,85,filtered,C_N_A[4-5],1.1579158000476535,1.2..1.45
+A69,85,filtered,Carbonyl_deg[4-5],128.69927269099892,within 35 of 180
+A69,86,passed,,,
+A69,87,passed,,,
+A69,88,passed,,,
+A69,89,filtered,C_N_A[3-4],1.1616996169406255,1.2..1.45
+A69,89,filtered,C_N_A[4-5],1.0755528810802377,1.2..1.45
+A69,90,passed,,,
+A69,91,passed,,,
+A69,92,passed,,,
+A69,93,filtered,C_N_A[4-5],1.1840244929899075,1.2..1.45
+A69,94,filtered,C_N_A[4-5],1.177038232174299,1.2..1.45
+A69,94,filtered,Carbonyl_deg[1-2],136.73157585806587,within 35 of 180
+A69,94,filtered,Carbonyl_deg[4-5],126.66034543010372,within 35 of 180
+A69,95,filtered,C_N_A[1-2],1.1897260188799785,1.2..1.45
+A69,96,passed,,,
+A69,97,passed,,,
+A69,98,filtered,C_N_A[4-5],0.890308935145549,1.2..1.45
+A69,98,filtered,CA_C_N_deg[4-5],137.82312100542916,105..130
+A69,98,filtered,C_N_CA_deg[4-5],140.51004783682308,110..135
+A69,98,filtered,Adjacent_O4_N5_A,1.631179021444306,>=1.65
+A69,99,passed,,,
+A70,0,passed,,,
+A70,1,filtered,C_N_A[1-2],1.137778097873216,1.2..1.45
+A70,1,filtered,C_N_A[4-5],1.1437630873568179,1.2..1.45
+A70,2,filtered,C_N_A[1-2],1.1339320967324271,1.2..1.45
+A70,2,filtered,C_N_A[2-3],1.0521055080171389,1.2..1.45
+A70,2,filtered,C_N_A[3-4],1.1263001376187445,1.2..1.45
+A70,2,filtered,Carbonyl_deg[2-3],123.30545636790505,within 35 of 180
+A70,2,filtered,Adjacent_O2_N3_A,1.5599570506908216,>=1.65
+A70,3,passed,,,
+A70,4,passed,,,
+A70,5,filtered,C_N_A[4-5],1.0739818434219444,1.2..1.45
+A70,6,passed,,,
+A70,7,passed,,,
+A70,8,filtered,C_N_A[3-4],1.1803397815883367,1.2..1.45
+A70,8,filtered,C_N_A[4-5],1.0704783977269225,1.2..1.45
+A70,9,filtered,C_N_A[2-3],1.1600146550798403,1.2..1.45
+A70,9,filtered,C_N_A[3-4],1.1465020715201542,1.2..1.45
+A70,10,filtered,C_N_A[1-2],1.104786404695496,1.2..1.45
+A70,10,filtered,C_N_A[3-4],0.8446117451231673,1.2..1.45
+A70,10,filtered,C_N_A[4-5],1.162140266921338,1.2..1.45
+A70,10,filtered,CA_C_N_deg[3-4],149.5730150660364,105..130
+A70,10,filtered,C_N_CA_deg[3-4],149.40051231294638,110..135
+A70,10,filtered,Carbonyl_deg[1-2],-120.12742588114146,within 35 of 180
+A70,10,filtered,Adjacent_O1_N2_A,1.5054427920050633,>=1.65
+A70,10,filtered,Adjacent_O3_N4_A,1.4687726168471424,>=1.65
+A70,11,filtered,C_N_A[4-5],1.172109636510167,1.2..1.45
+A70,12,filtered,C_N_A[4-5],1.1646068005983838,1.2..1.45
+A70,12,filtered,Receptor_clash_N1_A93O,2.0596146723031143,>=2.149
+A70,13,passed,,,
+A70,14,passed,,,
+A70,15,filtered,C_N_A[4-5],1.1457351351861405,1.2..1.45
+A70,16,filtered,C_N_A[4-5],1.197565864576975,1.2..1.45
+A70,16,filtered,Receptor_clash_O4_A135O,1.9339859446332937,>=2.128
+A70,17,passed,,,
+A70,18,filtered,Carbonyl_deg[1-2],131.00221011208117,within 35 of 180
+A70,19,passed,,,
+A70,20,passed,,,
+A70,21,filtered,C_N_A[1-2],1.192165257000891,1.2..1.45
+A70,21,filtered,C_N_A[4-5],1.1925544012748437,1.2..1.45
+A70,21,filtered,Carbonyl_deg[2-3],111.03938972604405,within 35 of 180
+A70,21,filtered,Adjacent_O2_N3_A,0.8794941728061638,>=1.65
+A70,21,filtered,Adjacent_O2_CA3_A,1.6073282178820836,>=1.65
+A70,22,filtered,C_N_A[1-2],1.1332457809319223,1.2..1.45
+A70,22,filtered,C_N_A[4-5],1.1467650151622162,1.2..1.45
+A70,22,filtered,Carbonyl_deg[4-5],125.18997504265931,within 35 of 180
+A70,22,filtered,Adjacent_O4_N5_A,1.6250061538345013,>=1.65
+A70,23,filtered,C_N_A[3-4],1.1957169397478635,1.2..1.45
+A70,23,filtered,C_N_A[4-5],1.123698803060679,1.2..1.45
+A70,23,filtered,Carbonyl_deg[3-4],126.48176393165123,within 35 of 180
+A70,24,passed,,,
+A70,25,passed,,,
+A70,26,filtered,C_N_A[2-3],1.194993723832893,1.2..1.45
+A70,26,filtered,C_N_A[4-5],1.169598649110028,1.2..1.45
+A70,27,passed,,,
+A70,28,filtered,C_N_A[3-4],1.1982979596077104,1.2..1.45
+A70,29,passed,,,
+A70,30,passed,,,
+A70,31,passed,,,
+A70,32,passed,,,
+A70,33,passed,,,
+A70,34,filtered,Receptor_clash_N1_A137O,1.9222543956574913,>=2.149
+A70,35,passed,,,
+A70,36,passed,,,
+A70,37,filtered,C_N_A[4-5],0.9678481285821656,1.2..1.45
+A70,37,filtered,CA_C_N_deg[4-5],133.64850408132818,105..130
+A70,37,filtered,Carbonyl_deg[4-5],140.39271014182353,within 35 of 180
+A70,37,filtered,Adjacent_O4_N5_A,1.6144912511376477,>=1.65
+A70,38,passed,,,
+A70,39,passed,,,
+A70,40,passed,,,
+A70,41,filtered,C_N_A[4-5],0.9895635401529292,1.2..1.45
+A70,41,filtered,CA_C_N_deg[4-5],135.46323110776945,105..130
+A70,41,filtered,C_N_CA_deg[4-5],136.0545564348496,110..135
+A70,42,filtered,Carbonyl_deg[3-4],114.54439543864176,within 35 of 180
+A70,42,filtered,Carbonyl_deg[4-5],-137.52191722605858,within 35 of 180
+A70,42,filtered,Adjacent_O3_N4_A,1.3822496156628181,>=1.65
+A70,43,filtered,Carbonyl_deg[4-5],-144.36075454285947,within 35 of 180
+A70,43,filtered,Receptor_clash_C5_A94CD1,1.8577297924635632,>=2.38
+A70,43,filtered,Receptor_clash_O5_A94CD1,1.4255202521722528,>=2.254
+A70,44,passed,,,
+A70,45,filtered,C_N_A[4-5],1.15932264706595,1.2..1.45
+A70,45,filtered,Receptor_clash_N1_A93O,2.0513801757799572,>=2.149
+A70,46,filtered,Receptor_clash_N1_A94CD1,2.0295058288761183,>=2.275
+A70,46,filtered,Receptor_clash_CA1_A94CD1,2.2238921240733593,>=2.38
+A70,47,passed,,,
+A70,48,passed,,,
+A70,49,filtered,Carbonyl_deg[4-5],-136.73175889124406,within 35 of 180
+A70,50,filtered,C_N_A[1-2],1.1736566789312777,1.2..1.45
+A70,50,filtered,C_N_A[2-3],1.0988580436070874,1.2..1.45
+A70,50,filtered,C_N_A[4-5],1.1789779472068174,1.2..1.45
+A70,50,filtered,Carbonyl_deg[2-3],134.3133451247354,within 35 of 180
+A70,51,passed,,,
+A70,52,passed,,,
+A70,53,passed,,,
+A70,54,passed,,,
+A70,55,filtered,C_N_A[4-5],1.0273451221473724,1.2..1.45
+A70,55,filtered,CA_C_N_deg[4-5],131.4490489897359,105..130
+A70,55,filtered,Adjacent_O4_O5_A,1.618806350370543,>=1.65
+A70,56,passed,,,
+A70,57,filtered,C_N_A[4-5],1.0362861573909021,1.2..1.45
+A70,57,filtered,Carbonyl_deg[4-5],136.26754105638628,within 35 of 180
+A70,58,filtered,C_N_A[4-5],1.1357680220890185,1.2..1.45
+A70,59,filtered,C_N_A[4-5],1.1817668974886755,1.2..1.45
+A70,60,filtered,C_N_A[1-2],1.1761811085032725,1.2..1.45
+A70,60,filtered,C_N_A[4-5],1.1084069649727037,1.2..1.45
+A70,60,filtered,Carbonyl_deg[1-2],137.7036424409244,within 35 of 180
+A70,61,passed,,,
+A70,62,filtered,C_N_A[1-2],1.1898693205558295,1.2..1.45
+A70,62,filtered,C_N_A[3-4],1.0848068952583199,1.2..1.45
+A70,62,filtered,C_N_A[4-5],1.0838376262152885,1.2..1.45
+A70,63,filtered,Receptor_clash_N1_A93O,1.816640106746511,>=2.149
+A70,64,passed,,,
+A70,65,passed,,,
+A70,66,filtered,C_N_A[1-2],1.16306276700787,1.2..1.45
+A70,66,filtered,C_N_A[2-3],1.1921497389170568,1.2..1.45
+A70,66,filtered,C_N_A[3-4],1.1994507076157828,1.2..1.45
+A70,66,filtered,C_N_A[4-5],1.0645515487753527,1.2..1.45
+A70,66,filtered,Carbonyl_deg[2-3],107.2907794182628,within 35 of 180
+A70,66,filtered,Adjacent_O2_N3_A,0.7558366225580769,>=1.65
+A70,66,filtered,Adjacent_O2_CA3_A,1.5786225007898502,>=1.65
+A70,67,filtered,C_N_A[3-4],1.1794613177209345,1.2..1.45
+A70,67,filtered,C_N_A[4-5],1.1670976822871337,1.2..1.45
+A70,68,filtered,C_N_A[4-5],1.1402933833009823,1.2..1.45
+A70,69,filtered,C_N_A[2-3],1.1104710712125756,1.2..1.45
+A70,69,filtered,Carbonyl_deg[2-3],119.19400779101387,within 35 of 180
+A70,69,filtered,Adjacent_O2_N3_A,1.4815738253627446,>=1.65
+A70,70,filtered,C_N_A[3-4],1.173683943828152,1.2..1.45
+A70,70,filtered,C_N_A[4-5],1.0894337978968718,1.2..1.45
+A70,71,passed,,,
+A70,72,passed,,,
+A70,73,passed,,,
+A70,74,passed,,,
+A70,75,filtered,C_N_A[3-4],1.0940900328583592,1.2..1.45
+A70,76,filtered,C_N_A[2-3],1.1639746560814799,1.2..1.45
+A70,77,passed,,,
+A70,78,filtered,C_N_A[3-4],1.1779511874436888,1.2..1.45
+A70,79,passed,,,
+A70,80,passed,,,
+A70,81,filtered,C_N_A[3-4],1.1698487081669993,1.2..1.45
+A70,82,filtered,C_N_A[4-5],1.188112368423123,1.2..1.45
+A70,83,filtered,C_N_A[2-3],1.1388217595392185,1.2..1.45
+A70,84,filtered,C_N_A[4-5],1.1931303365517123,1.2..1.45
+A70,85,filtered,C_N_A[3-4],1.197177931637566,1.2..1.45
+A70,85,filtered,C_N_A[4-5],1.1616428022417211,1.2..1.45
+A70,85,filtered,Carbonyl_deg[4-5],136.9715724926378,within 35 of 180
+A70,86,filtered,C_N_A[4-5],1.1659746995539797,1.2..1.45
+A70,87,passed,,,
+A70,88,passed,,,
+A70,89,passed,,,
+A70,90,passed,,,
+A70,91,filtered,C_N_A[1-2],1.194686988294422,1.2..1.45
+A70,91,filtered,C_N_A[2-3],1.1939020060289711,1.2..1.45
+A70,92,passed,,,
+A70,93,filtered,C_N_A[4-5],1.1756844814830225,1.2..1.45
+A70,93,filtered,Receptor_clash_O1_A139O,2.083068749555689,>=2.128
+A70,94,filtered,C_N_A[4-5],1.1850552729725314,1.2..1.45
+A70,94,filtered,Carbonyl_deg[4-5],125.27114740996821,within 35 of 180
+A70,95,passed,,,
+A70,96,passed,,,
+A70,97,passed,,,
+A70,98,filtered,C_N_A[2-3],1.1703725902463715,1.2..1.45
+A70,98,filtered,C_N_A[4-5],0.9345469490614154,1.2..1.45
+A70,98,filtered,CA_C_N_deg[4-5],134.16902946301727,105..130
+A70,98,filtered,C_N_CA_deg[4-5],137.3106059777754,110..135
+A70,99,passed,,,
+A71,0,passed,,,
+A71,1,filtered,C_N_A[1-2],1.1473316870024972,1.2..1.45
+A71,1,filtered,C_N_A[4-5],1.1207702708405518,1.2..1.45
+A71,2,filtered,C_N_A[1-2],1.1342808294245292,1.2..1.45
+A71,2,filtered,C_N_A[2-3],1.0408213103121966,1.2..1.45
+A71,2,filtered,C_N_A[3-4],1.1039066989560309,1.2..1.45
+A71,2,filtered,C_N_A[4-5],1.1945501245238752,1.2..1.45
+A71,2,filtered,Carbonyl_deg[2-3],122.28664722779382,within 35 of 180
+A71,2,filtered,Adjacent_O2_N3_A,1.533423946597939,>=1.65
+A71,3,passed,,,
+A71,4,passed,,,
+A71,5,filtered,C_N_A[4-5],1.0894829048681778,1.2..1.45
+A71,6,filtered,C_N_A[4-5],1.1971954727612368,1.2..1.45
+A71,7,filtered,C_N_A[4-5],1.1839970439152299,1.2..1.45
+A71,8,filtered,C_N_A[4-5],1.1561993772702013,1.2..1.45
+A71,9,filtered,C_N_A[2-3],1.1561492118234569,1.2..1.45
+A71,9,filtered,C_N_A[3-4],1.140900521517983,1.2..1.45
+A71,10,filtered,C_N_A[1-2],1.1458298302976777,1.2..1.45
+A71,10,filtered,C_N_A[3-4],0.9963418088186397,1.2..1.45
+A71,10,filtered,C_N_A[4-5],1.1368768622854457,1.2..1.45
+A71,10,filtered,CA_C_N_deg[3-4],134.49657312104432,105..130
+A71,10,filtered,C_N_CA_deg[3-4],135.96176584054422,110..135
+A71,10,filtered,Carbonyl_deg[1-2],-135.7189093122566,within 35 of 180
+A71,11,filtered,C_N_A[4-5],1.187933499822276,1.2..1.45
+A71,12,filtered,C_N_A[4-5],1.1603215071694577,1.2..1.45
+A71,12,filtered,Receptor_clash_N1_A93O,2.054152159359972,>=2.149
+A71,13,passed,,,
+A71,14,filtered,C_N_A[4-5],1.1951489446926729,1.2..1.45
+A71,15,filtered,C_N_A[4-5],1.1489286313779468,1.2..1.45
+A71,16,filtered,C_N_A[4-5],1.1608608874451747,1.2..1.45
+A71,16,filtered,Receptor_clash_N1_A91O,2.059308731500113,>=2.149
+A71,16,filtered,Receptor_clash_O4_A135O,1.6941352374461633,>=2.128
+A71,17,passed,,,
+A71,18,filtered,Carbonyl_deg[1-2],131.48185791573158,within 35 of 180
+A71,19,passed,,,
+A71,20,passed,,,
+A71,21,filtered,C_N_A[1-2],1.1864371032633776,1.2..1.45
+A71,21,filtered,C_N_A[4-5],1.1907363268163111,1.2..1.45
+A71,21,filtered,Carbonyl_deg[2-3],110.85015235288334,within 35 of 180
+A71,21,filtered,Adjacent_O2_N3_A,0.7504192161718659,>=1.65
+A71,21,filtered,Adjacent_O2_CA3_A,1.5350908767887343,>=1.65
+A71,22,filtered,C_N_A[4-5],1.0934687924216253,1.2..1.45
+A71,22,filtered,Carbonyl_deg[4-5],140.9431141228338,within 35 of 180
+A71,22,filtered,Receptor_clash_CA1_A94CD2,2.2957622919308367,>=2.38
+A71,23,filtered,C_N_A[1-2],1.196856716570535,1.2..1.45
+A71,23,filtered,C_N_A[4-5],1.182737502576121,1.2..1.45
+A71,23,filtered,Carbonyl_deg[4-5],-144.73443911056833,within 35 of 180
+A71,24,filtered,C_N_A[4-5],1.1973424739814407,1.2..1.45
+A71,25,passed,,,
+A71,26,filtered,C_N_A[4-5],1.179733444469553,1.2..1.45
+A71,27,passed,,,
+A71,28,filtered,C_N_A[3-4],1.1981531621625017,1.2..1.45
+A71,29,passed,,,
+A71,30,passed,,,
+A71,31,passed,,,
+A71,32,passed,,,
+A71,33,filtered,C_N_A[1-2],1.1663708672630684,1.2..1.45
+A71,33,filtered,C_N_A[4-5],1.163444884814057,1.2..1.45
+A71,33,filtered,Carbonyl_deg[1-2],116.81858428161607,within 35 of 180
+A71,33,filtered,Adjacent_O1_N2_A,1.4456019507457785,>=1.65
+A71,34,filtered,Receptor_clash_N1_A137O,1.9232612090915484,>=2.149
+A71,35,passed,,,
+A71,36,passed,,,
+A71,37,passed,,,
+A71,38,passed,,,
+A71,39,filtered,C_N_A[3-4],1.1775945821886242,1.2..1.45
+A71,39,filtered,C_N_A[4-5],1.1403582770340175,1.2..1.45
+A71,39,filtered,Carbonyl_deg[4-5],144.57489384239426,within 35 of 180
+A71,39,filtered,Receptor_clash_CA4_A123NH1,2.266149396119781,>=2.275
+A71,40,passed,,,
+A71,41,filtered,C_N_A[4-5],0.9842489522473472,1.2..1.45
+A71,41,filtered,CA_C_N_deg[4-5],135.40479671851563,105..130
+A71,41,filtered,C_N_CA_deg[4-5],136.5273579590442,110..135
+A71,42,filtered,C_N_A[2-3],1.180180494670199,1.2..1.45
+A71,42,filtered,C_N_A[3-4],1.1181350544545174,1.2..1.45
+A71,42,filtered,C_N_A[4-5],1.07433933186866,1.2..1.45
+A71,43,filtered,Carbonyl_deg[4-5],-143.84947453975516,within 35 of 180
+A71,43,filtered,Receptor_clash_C5_A94CD1,1.8225204131570996,>=2.38
+A71,43,filtered,Receptor_clash_O5_A94CD1,1.3854477527900422,>=2.254
+A71,44,passed,,,
+A71,45,filtered,C_N_A[4-5],1.157046239352604,1.2..1.45
+A71,46,filtered,Receptor_clash_N1_A94CD1,2.0798490618690986,>=2.275
+A71,46,filtered,Receptor_clash_CA1_A94CD1,2.2955462780170186,>=2.38
+A71,47,filtered,C_N_A[4-5],1.1998937452958078,1.2..1.45
+A71,48,passed,,,
+A71,49,filtered,Carbonyl_deg[4-5],-142.01312338131987,within 35 of 180
+A71,50,filtered,C_N_A[1-2],1.179822444268626,1.2..1.45
+A71,50,filtered,C_N_A[2-3],1.1064018257396357,1.2..1.45
+A71,50,filtered,C_N_A[4-5],1.1698777713932338,1.2..1.45
+A71,50,filtered,Carbonyl_deg[2-3],124.75120709726758,within 35 of 180
+A71,50,filtered,Adjacent_O2_N3_A,1.6080939027308105,>=1.65
+A71,51,passed,,,
+A71,52,filtered,C_N_A[1-2],1.1955789392591356,1.2..1.45
+A71,52,filtered,C_N_A[4-5],1.1440126747549626,1.2..1.45
+A71,53,filtered,Receptor_clash_N1_A104CE1,2.0047644361992227,>=2.275
+A71,53,filtered,Receptor_clash_CA1_A104CE1,2.370717155307509,>=2.38
+A71,54,passed,,,
+A71,55,filtered,C_N_A[4-5],1.0270754597399367,1.2..1.45
+A71,55,filtered,CA_C_N_deg[4-5],131.4119402766187,105..130
+A71,55,filtered,Adjacent_O4_O5_A,1.6085366020081735,>=1.65
+A71,56,passed,,,
+A71,57,filtered,C_N_A[4-5],1.0893842297371468,1.2..1.45
+A71,57,filtered,Carbonyl_deg[4-5],144.33156301025494,within 35 of 180
+A71,58,filtered,C_N_A[4-5],1.1264461815817042,1.2..1.45
+A71,59,filtered,C_N_A[4-5],1.1583470982395585,1.2..1.45
+A71,60,passed,,,
+A71,61,passed,,,
+A71,62,filtered,C_N_A[3-4],1.1211962361692094,1.2..1.45
+A71,62,filtered,C_N_A[4-5],1.1520334196541326,1.2..1.45
+A71,62,filtered,Carbonyl_deg[3-4],117.85737290045918,within 35 of 180
+A71,62,filtered,Adjacent_O3_N4_A,1.4505040503218203,>=1.65
+A71,63,filtered,Receptor_clash_N1_A93O,2.0461616701074044,>=2.149
+A71,64,passed,,,
+A71,65,passed,,,
+A71,66,filtered,C_N_A[1-2],1.1886075887356584,1.2..1.45
+A71,66,filtered,C_N_A[4-5],1.0569451262955907,1.2..1.45
+A71,66,filtered,Carbonyl_deg[1-2],123.16912646640672,within 35 of 180
+A71,66,filtered,Adjacent_O1_N2_A,1.6316194409236489,>=1.65
+A71,67,filtered,C_N_A[1-2],1.199804567419216,1.2..1.45
+A71,67,filtered,C_N_A[3-4],1.1592730480779754,1.2..1.45
+A71,67,filtered,C_N_A[4-5],1.116872866534058,1.2..1.45
+A71,68,filtered,C_N_A[4-5],1.0916231034564978,1.2..1.45
+A71,69,filtered,C_N_A[1-2],1.0801152716261375,1.2..1.45
+A71,69,filtered,C_N_A[2-3],0.9050585616411772,1.2..1.45
+A71,69,filtered,C_N_A[3-4],1.1283678478226864,1.2..1.45
+A71,69,filtered,CA_C_N_deg[2-3],140.70602244535164,105..130
+A71,69,filtered,C_N_CA_deg[2-3],139.55280008408153,110..135
+A71,69,filtered,Carbonyl_deg[2-3],84.85115836643469,within 35 of 180
+A71,69,filtered,Carbonyl_deg[3-4],140.33526418600403,within 35 of 180
+A71,69,filtered,Adjacent_O2_N3_A,0.8642534350524775,>=1.65
+A71,70,filtered,C_N_A[1-2],1.1961346078096722,1.2..1.45
+A71,70,filtered,C_N_A[4-5],1.0097960190058197,1.2..1.45
+A71,70,filtered,CA_C_N_deg[4-5],134.01521032979616,105..130
+A71,70,filtered,Carbonyl_deg[1-2],143.89472924978864,within 35 of 180
+A71,70,filtered,Carbonyl_deg[4-5],-141.06430986580148,within 35 of 180
+A71,70,filtered,Adjacent_O4_N5_A,1.6430076080164686,>=1.65
+A71,71,filtered,C_N_A[3-4],1.1894843420575167,1.2..1.45
+A71,71,filtered,C_N_A[4-5],1.1801347380701894,1.2..1.45
+A71,72,passed,,,
+A71,73,passed,,,
+A71,74,passed,,,
+A71,75,passed,,,
+A71,76,filtered,C_N_A[2-3],1.162164790380435,1.2..1.45
+A71,77,passed,,,
+A71,78,filtered,C_N_A[3-4],1.1808657840753956,1.2..1.45
+A71,79,passed,,,
+A71,80,passed,,,
+A71,81,filtered,C_N_A[4-5],1.1215640864435683,1.2..1.45
+A71,82,filtered,C_N_A[4-5],1.1907669797235734,1.2..1.45
+A71,83,filtered,C_N_A[4-5],1.178071729564884,1.2..1.45
+A71,84,filtered,C_N_A[4-5],1.1935463962494295,1.2..1.45
+A71,85,filtered,C_N_A[3-4],1.1984314748870692,1.2..1.45
+A71,85,filtered,C_N_A[4-5],1.1576640272548864,1.2..1.45
+A71,85,filtered,Carbonyl_deg[4-5],130.5744733834388,within 35 of 180
+A71,86,filtered,C_N_A[4-5],1.1829006720769082,1.2..1.45
+A71,87,passed,,,
+A71,88,passed,,,
+A71,89,passed,,,
+A71,90,passed,,,
+A71,91,filtered,C_N_A[1-2],1.1699346135575264,1.2..1.45
+A71,91,filtered,C_N_A[2-3],1.1786445605015947,1.2..1.45
+A71,92,filtered,C_N_A[4-5],1.001878735177066,1.2..1.45
+A71,92,filtered,CA_C_N_deg[4-5],131.73249366962594,105..130
+A71,92,filtered,Carbonyl_deg[4-5],-114.64214621321108,within 35 of 180
+A71,92,filtered,Adjacent_O4_N5_A,1.3099946564776512,>=1.65
+A71,93,filtered,C_N_A[1-2],1.1521675225417523,1.2..1.45
+A71,93,filtered,C_N_A[3-4],1.176508818496485,1.2..1.45
+A71,93,filtered,Carbonyl_deg[1-2],136.6985457412226,within 35 of 180
+A71,93,filtered,Receptor_clash_O1_A139O,1.5308010874654199,>=2.128
+A71,94,filtered,C_N_A[4-5],1.1894002690431833,1.2..1.45
+A71,94,filtered,Carbonyl_deg[4-5],125.64727474472866,within 35 of 180
+A71,95,filtered,C_N_A[1-2],1.1887215822050194,1.2..1.45
+A71,95,filtered,C_N_A[4-5],1.1533486029817668,1.2..1.45
+A71,96,passed,,,
+A71,97,passed,,,
+A71,98,filtered,C_N_A[4-5],0.9238230350018349,1.2..1.45
+A71,98,filtered,CA_C_N_deg[4-5],134.16439592522175,105..130
+A71,98,filtered,C_N_CA_deg[4-5],137.36568256617846,110..135
+A71,99,passed,,,
+A72,0,filtered,C_N_A[1-2],1.1885066259806867,1.2..1.45
+A72,1,passed,,,
+A72,2,filtered,C_N_A[1-2],1.1492789043569878,1.2..1.45
+A72,2,filtered,C_N_A[2-3],1.1863102460992265,1.2..1.45
+A72,2,filtered,C_N_A[4-5],1.0737690626945813,1.2..1.45
+A72,2,filtered,Carbonyl_deg[4-5],118.65739460622082,within 35 of 180
+A72,2,filtered,Adjacent_O4_N5_A,1.443993421037643,>=1.65
+A72,3,passed,,,
+A72,4,passed,,,
+A72,5,filtered,C_N_A[4-5],1.1914079905724995,1.2..1.45
+A72,6,filtered,C_N_A[4-5],1.1989937447710062,1.2..1.45
+A72,7,passed,,,
+A72,8,filtered,C_N_A[4-5],1.159559830280439,1.2..1.45
+A72,9,filtered,Receptor_clash_N1_A89O,2.0883630240201634,>=2.149
+A72,10,filtered,C_N_A[1-2],1.1218845751680506,1.2..1.45
+A72,10,filtered,C_N_A[3-4],0.8807303787198463,1.2..1.45
+A72,10,filtered,C_N_A[4-5],1.1429212571301675,1.2..1.45
+A72,10,filtered,CA_C_N_deg[3-4],145.89322845099366,105..130
+A72,10,filtered,C_N_CA_deg[3-4],146.26020134027476,110..135
+A72,10,filtered,Carbonyl_deg[1-2],113.22101967119063,within 35 of 180
+A72,10,filtered,Adjacent_O1_N2_A,1.3003268819800673,>=1.65
+A72,10,filtered,Adjacent_O3_N4_A,1.5333036229005679,>=1.65
+A72,11,passed,,,
+A72,12,filtered,C_N_A[4-5],1.177968590413174,1.2..1.45
+A72,12,filtered,Receptor_clash_N1_A93O,2.0796998929448023,>=2.149
+A72,13,passed,,,
+A72,14,passed,,,
+A72,15,filtered,C_N_A[4-5],1.1145981338581168,1.2..1.45
+A72,16,filtered,C_N_A[2-3],1.1560570920157878,1.2..1.45
+A72,16,filtered,C_N_A[3-4],1.1913458775687271,1.2..1.45
+A72,16,filtered,C_N_A[4-5],1.0518445702669166,1.2..1.45
+A72,16,filtered,Carbonyl_deg[3-4],132.92795482446692,within 35 of 180
+A72,16,filtered,Carbonyl_deg[4-5],133.51181586958214,within 35 of 180
+A72,17,filtered,C_N_A[1-2],1.1960568548359263,1.2..1.45
+A72,18,filtered,Carbonyl_deg[1-2],-138.54946156405046,within 35 of 180
+A72,19,passed,,,
+A72,20,passed,,,
+A72,21,passed,,,
+A72,22,filtered,C_N_A[4-5],1.0863668809384803,1.2..1.45
+A72,22,filtered,Carbonyl_deg[4-5],138.82285731871346,within 35 of 180
+A72,22,filtered,Receptor_clash_CA1_A94CD2,2.1787990616787876,>=2.38
+A72,23,filtered,C_N_A[4-5],1.1647338751835117,1.2..1.45
+A72,23,filtered,Carbonyl_deg[2-3],131.47072430062948,within 35 of 180
+A72,23,filtered,Carbonyl_deg[4-5],141.14229316070123,within 35 of 180
+A72,24,filtered,C_N_A[4-5],1.1879772725098763,1.2..1.45
+A72,25,passed,,,
+A72,26,filtered,C_N_A[4-5],1.1818959345052322,1.2..1.45
+A72,27,passed,,,
+A72,28,filtered,C_N_A[3-4],1.1992401761115243,1.2..1.45
+A72,29,passed,,,
+A72,30,passed,,,
+A72,31,passed,,,
+A72,32,passed,,,
+A72,33,filtered,C_N_A[1-2],1.1282468701485497,1.2..1.45
+A72,33,filtered,C_N_A[3-4],1.1788812493207286,1.2..1.45
+A72,33,filtered,C_N_A[4-5],1.1420766173948238,1.2..1.45
+A72,33,filtered,Carbonyl_deg[2-3],-115.8008416619739,within 35 of 180
+A72,33,filtered,Adjacent_O2_N3_A,0.41016216305261505,>=1.65
+A72,33,filtered,Adjacent_O2_CA3_A,1.425907079721536,>=1.65
+A72,34,filtered,Receptor_clash_N1_A137O,1.8949121275103948,>=2.149
+A72,35,passed,,,
+A72,36,passed,,,
+A72,37,passed,,,
+A72,38,passed,,,
+A72,39,filtered,C_N_A[2-3],1.1829091258418816,1.2..1.45
+A72,39,filtered,C_N_A[3-4],1.1897247580848247,1.2..1.45
+A72,40,passed,,,
+A72,41,filtered,C_N_A[4-5],0.9690227035523994,1.2..1.45
+A72,41,filtered,CA_C_N_deg[4-5],136.56329630935764,105..130
+A72,41,filtered,C_N_CA_deg[4-5],137.6326216106405,110..135
+A72,42,filtered,C_N_A[3-4],1.1938354157923103,1.2..1.45
+A72,42,filtered,C_N_A[4-5],1.166411591163258,1.2..1.45
+A72,42,filtered,Receptor_clash_N3_A113CE1,2.182708493054304,>=2.275
+A72,43,filtered,Receptor_clash_O5_A131O,2.096774338157051,>=2.128
+A72,44,passed,,,
+A72,45,filtered,C_N_A[4-5],1.1650287550099374,1.2..1.45
+A72,45,filtered,Receptor_clash_N1_A93O,2.0445265567904514,>=2.149
+A72,46,filtered,Receptor_clash_N1_A91O,1.5085887352845402,>=2.149
+A72,47,filtered,C_N_A[4-5],1.1738027943398335,1.2..1.45
+A72,48,passed,,,
+A72,49,passed,,,
+A72,50,filtered,C_N_A[2-3],1.1624160184718728,1.2..1.45
+A72,50,filtered,Carbonyl_deg[2-3],105.28958423361426,within 35 of 180
+A72,50,filtered,Adjacent_O2_N3_A,0.8619686769250964,>=1.65
+A72,51,passed,,,
+A72,52,filtered,C_N_A[1-2],1.0458647140046375,1.2..1.45
+A72,52,filtered,C_N_A[2-3],1.14887162033014,1.2..1.45
+A72,52,filtered,C_N_A[4-5],1.1791662308597557,1.2..1.45
+A72,53,filtered,Receptor_clash_N1_A104CE1,2.1850424969555005,>=2.275
+A72,54,passed,,,
+A72,55,filtered,C_N_A[4-5],1.030726442854748,1.2..1.45
+A72,55,filtered,CA_C_N_deg[4-5],130.5524135917318,105..130
+A72,55,filtered,Adjacent_O4_O5_A,1.6425866796001956,>=1.65
+A72,56,passed,,,
+A72,57,filtered,C_N_A[4-5],1.1355976400116348,1.2..1.45
+A72,58,filtered,C_N_A[4-5],1.1325806814527597,1.2..1.45
+A72,59,filtered,C_N_A[4-5],1.1456784016468133,1.2..1.45
+A72,60,passed,,,
+A72,61,filtered,Receptor_clash_N1_A91O,2.0443195826145164,>=2.149
+A72,62,filtered,C_N_A[2-3],1.1839704388201626,1.2..1.45
+A72,62,filtered,C_N_A[3-4],1.1453248447492972,1.2..1.45
+A72,62,filtered,C_N_A[4-5],1.0459005688878849,1.2..1.45
+A72,63,filtered,C_N_A[2-3],1.1896205277314265,1.2..1.45
+A72,63,filtered,Carbonyl_deg[2-3],141.14117944920588,within 35 of 180
+A72,64,passed,,,
+A72,65,passed,,,
+A72,66,filtered,C_N_A[4-5],0.9122773701018749,1.2..1.45
+A72,66,filtered,CA_C_N_deg[4-5],148.14293402558005,105..130
+A72,66,filtered,C_N_CA_deg[4-5],145.93202256629667,110..135
+A72,66,filtered,Adjacent_O4_N5_A,1.5453297382759437,>=1.65
+A72,67,filtered,C_N_A[1-2],1.1932614969066935,1.2..1.45
+A72,68,filtered,C_N_A[4-5],1.1134141188255158,1.2..1.45
+A72,68,filtered,Carbonyl_deg[4-5],143.33720903596176,within 35 of 180
+A72,69,filtered,C_N_A[1-2],1.1543751556578141,1.2..1.45
+A72,69,filtered,C_N_A[2-3],1.1928725833046878,1.2..1.45
+A72,69,filtered,C_N_A[3-4],1.1356698463902228,1.2..1.45
+A72,69,filtered,Carbonyl_deg[1-2],125.41500582265185,within 35 of 180
+A72,69,filtered,Carbonyl_deg[2-3],99.8639043096903,within 35 of 180
+A72,69,filtered,Adjacent_O2_N3_A,0.5557175541585841,>=1.65
+A72,69,filtered,Adjacent_O2_CA3_A,1.5532485313046327,>=1.65
+A72,69,filtered,Receptor_clash_C4_A107NH2,1.360149093807342,>=2.275
+A72,69,filtered,Receptor_clash_O4_A107NH2,0.9480308207543144,>=2.149
+A72,69,filtered,Receptor_clash_N5_A107NH2,1.7339271052771903,>=2.17
+A72,69,filtered,Receptor_clash_CA5_A107NH2,1.867889125207339,>=2.275
+A72,69,filtered,Receptor_clash_C5_A107NH2,2.169207361842183,>=2.275
+A72,70,filtered,C_N_A[1-2],1.1390359959193537,1.2..1.45
+A72,70,filtered,C_N_A[4-5],1.0397783417632838,1.2..1.45
+A72,70,filtered,CA_C_N_deg[4-5],130.918030809802,105..130
+A72,70,filtered,Carbonyl_deg[4-5],-137.01143267592582,within 35 of 180
+A72,71,passed,,,
+A72,72,filtered,C_N_A[4-5],1.1321965377088927,1.2..1.45
+A72,72,filtered,Receptor_clash_N3_A74NH2,2.0962667511833533,>=2.17
+A72,73,passed,,,
+A72,74,passed,,,
+A72,75,passed,,,
+A72,76,filtered,C_N_A[4-5],1.0563034601855665,1.2..1.45
+A72,77,passed,,,
+A72,78,filtered,C_N_A[3-4],1.1896495282224921,1.2..1.45
+A72,79,passed,,,
+A72,80,filtered,C_N_A[4-5],1.1853615482206263,1.2..1.45
+A72,81,filtered,C_N_A[3-4],1.143609198983638,1.2..1.45
+A72,82,filtered,C_N_A[4-5],1.1910579330998163,1.2..1.45
+A72,83,filtered,C_N_A[3-4],1.1715186724931024,1.2..1.45
+A72,84,filtered,C_N_A[4-5],1.193419456854965,1.2..1.45
+A72,85,filtered,C_N_A[3-4],1.1969774433964924,1.2..1.45
+A72,85,filtered,C_N_A[4-5],1.155147609615328,1.2..1.45
+A72,85,filtered,Carbonyl_deg[4-5],128.57708348257063,within 35 of 180
+A72,86,filtered,C_N_A[4-5],1.1758120598122825,1.2..1.45
+A72,87,passed,,,
+A72,88,filtered,Carbonyl_deg[1-2],117.1813996744587,within 35 of 180
+A72,88,filtered,Adjacent_O1_N2_A,1.5308220014097005,>=1.65
+A72,89,filtered,C_N_A[3-4],1.1753471827506987,1.2..1.45
+A72,89,filtered,C_N_A[4-5],1.0732120014237632,1.2..1.45
+A72,89,filtered,Carbonyl_deg[1-2],-141.68467248659394,within 35 of 180
+A72,89,filtered,Receptor_clash_O1_A108O,1.6920391195904376,>=2.128
+A72,90,filtered,C_N_A[4-5],1.1967012994059967,1.2..1.45
+A72,91,filtered,C_N_A[1-2],1.1962445402174244,1.2..1.45
+A72,91,filtered,C_N_A[2-3],1.191899744106022,1.2..1.45
+A72,92,filtered,C_N_A[4-5],0.7440416654999926,1.2..1.45
+A72,92,filtered,CA_C_N_deg[4-5],165.06306954388984,105..130
+A72,92,filtered,C_N_CA_deg[4-5],164.03432026288567,110..135
+A72,92,filtered,Adjacent_O4_N5_A,1.2314243785145709,>=1.65
+A72,93,filtered,C_N_A[1-2],1.1877558671713628,1.2..1.45
+A72,93,filtered,C_N_A[3-4],1.1800194913644437,1.2..1.45
+A72,93,filtered,C_N_A[4-5],1.159422701175029,1.2..1.45
+A72,94,filtered,C_N_A[4-5],1.1907984716147406,1.2..1.45
+A72,94,filtered,Carbonyl_deg[4-5],124.30813141487147,within 35 of 180
+A72,95,passed,,,
+A72,96,passed,,,
+A72,97,passed,,,
+A72,98,filtered,C_N_A[2-3],1.1953769280022095,1.2..1.45
+A72,98,filtered,C_N_A[4-5],0.954029873746097,1.2..1.45
+A72,98,filtered,CA_C_N_deg[4-5],130.7344797397935,105..130
+A72,99,passed,,,
+A73,0,filtered,C_N_A[1-2],1.1917365480675657,1.2..1.45
+A73,1,passed,,,
+A73,2,filtered,C_N_A[1-2],1.1356134905855946,1.2..1.45
+A73,2,filtered,C_N_A[3-4],1.1823408983875991,1.2..1.45
+A73,2,filtered,Carbonyl_deg[1-2],130.08353263322633,within 35 of 180
+A73,3,passed,,,
+A73,4,passed,,,
+A73,5,filtered,C_N_A[1-2],1.1834766579869667,1.2..1.45
+A73,5,filtered,C_N_A[4-5],1.1884250081515448,1.2..1.45
+A73,6,filtered,C_N_A[4-5],1.137889713460844,1.2..1.45
+A73,7,passed,,,
+A73,8,filtered,C_N_A[4-5],1.1502408443452181,1.2..1.45
+A73,8,filtered,Carbonyl_deg[1-2],139.3921087932933,within 35 of 180
+A73,9,filtered,C_N_A[2-3],1.1973575071798739,1.2..1.45
+A73,9,filtered,C_N_A[3-4],1.149078326312004,1.2..1.45
+A73,9,filtered,Carbonyl_deg[3-4],141.49530440639555,within 35 of 180
+A73,10,filtered,C_N_A[2-3],1.1358397774334177,1.2..1.45
+A73,10,filtered,C_N_A[3-4],1.1037286804283006,1.2..1.45
+A73,10,filtered,C_N_A[4-5],1.1433446549488038,1.2..1.45
+A73,10,filtered,Carbonyl_deg[2-3],111.93403395182476,within 35 of 180
+A73,10,filtered,Carbonyl_deg[3-4],133.25266274433056,within 35 of 180
+A73,10,filtered,Carbonyl_deg[4-5],135.66333633365315,within 35 of 180
+A73,10,filtered,Adjacent_O2_N3_A,1.1958703943153637,>=1.65
+A73,11,filtered,C_N_A[1-2],1.1934567440841752,1.2..1.45
+A73,11,filtered,C_N_A[4-5],1.192653344438358,1.2..1.45
+A73,12,filtered,C_N_A[4-5],1.1735237534877583,1.2..1.45
+A73,12,filtered,Receptor_clash_N1_A93O,2.0732039405939497,>=2.149
+A73,13,passed,,,
+A73,14,passed,,,
+A73,15,filtered,C_N_A[4-5],1.1240320280134368,1.2..1.45
+A73,16,filtered,C_N_A[2-3],1.187136891853674,1.2..1.45
+A73,17,filtered,C_N_A[1-2],1.1976301599408745,1.2..1.45
+A73,17,filtered,C_N_A[4-5],1.1999537491086898,1.2..1.45
+A73,18,passed,,,
+A73,19,passed,,,
+A73,20,filtered,C_N_A[2-3],0.9613376097916912,1.2..1.45
+A73,20,filtered,C_N_A[3-4],1.1703529382199203,1.2..1.45
+A73,20,filtered,CA_C_N_deg[2-3],137.21413626851975,105..130
+A73,20,filtered,C_N_CA_deg[2-3],142.47042907970382,110..135
+A73,20,filtered,Carbonyl_deg[3-4],139.81903813268664,within 35 of 180
+A73,21,filtered,C_N_A[3-4],1.1815887609485805,1.2..1.45
+A73,21,filtered,C_N_A[4-5],1.1691868969501846,1.2..1.45
+A73,21,filtered,Carbonyl_deg[1-2],-134.51676594178102,within 35 of 180
+A73,22,filtered,C_N_A[4-5],1.1890601330462651,1.2..1.45
+A73,23,passed,,,
+A73,24,filtered,C_N_A[4-5],1.1806447391150292,1.2..1.45
+A73,25,passed,,,
+A73,26,filtered,C_N_A[4-5],1.1787489130429767,1.2..1.45
+A73,27,passed,,,
+A73,28,passed,,,
+A73,29,passed,,,
+A73,30,passed,,,
+A73,31,passed,,,
+A73,32,passed,,,
+A73,33,filtered,C_N_A[3-4],1.1737947009592418,1.2..1.45
+A73,33,filtered,C_N_A[4-5],1.1720247437661035,1.2..1.45
+A73,34,filtered,Receptor_clash_N1_A137O,1.6792263363042002,>=2.149
+A73,35,passed,,,
+A73,36,passed,,,
+A73,37,passed,,,
+A73,38,passed,,,
+A73,39,filtered,C_N_A[2-3],1.1754411937651308,1.2..1.45
+A73,39,filtered,C_N_A[3-4],1.1739335585969046,1.2..1.45
+A73,40,passed,,,
+A73,41,filtered,C_N_A[4-5],0.9643448553292541,1.2..1.45
+A73,41,filtered,CA_C_N_deg[4-5],136.66283849307806,105..130
+A73,41,filtered,C_N_CA_deg[4-5],137.79272357586694,110..135
+A73,42,filtered,C_N_A[1-2],1.072904003161513,1.2..1.45
+A73,42,filtered,C_N_A[3-4],1.1755632692458533,1.2..1.45
+A73,42,filtered,C_N_A[4-5],1.0968030816878664,1.2..1.45
+A73,43,filtered,C_N_A[3-4],1.0813440710523181,1.2..1.45
+A73,43,filtered,CA_C_N_deg[3-4],130.16468964323883,105..130
+A73,43,filtered,Carbonyl_deg[3-4],124.14981747890963,within 35 of 180
+A73,43,filtered,Adjacent_O3_N4_A,1.5253933918828928,>=1.65
+A73,44,filtered,C_N_A[4-5],1.088138777913921,1.2..1.45
+A73,45,filtered,C_N_A[4-5],1.162430643092309,1.2..1.45
+A73,45,filtered,Receptor_clash_N1_A93O,2.055931094397048,>=2.149
+A73,46,filtered,Receptor_clash_N1_A94CD1,2.1934751293933132,>=2.275
+A73,46,filtered,Receptor_clash_CA1_A94CD1,2.350736605950804,>=2.38
+A73,47,filtered,C_N_A[4-5],1.1417447175266469,1.2..1.45
+A73,48,passed,,,
+A73,49,passed,,,
+A73,50,passed,,,
+A73,51,passed,,,
+A73,52,filtered,C_N_A[1-2],1.1078614534317883,1.2..1.45
+A73,52,filtered,C_N_A[4-5],1.1747961525303052,1.2..1.45
+A73,53,filtered,Receptor_clash_N1_A104CE1,2.1172519688288127,>=2.275
+A73,53,filtered,Receptor_clash_CA1_A104CE1,2.3676334941378645,>=2.38
+A73,54,passed,,,
+A73,55,filtered,C_N_A[4-5],1.0336121129321192,1.2..1.45
+A73,55,filtered,CA_C_N_deg[4-5],130.6512036183485,105..130
+A73,55,filtered,Adjacent_O4_O5_A,1.604624878281524,>=1.65
+A73,56,passed,,,
+A73,57,filtered,C_N_A[4-5],1.1319341853659128,1.2..1.45
+A73,58,filtered,C_N_A[4-5],1.1196517315665626,1.2..1.45
+A73,59,filtered,C_N_A[4-5],1.1509070336043656,1.2..1.45
+A73,60,filtered,C_N_A[3-4],1.155087875444981,1.2..1.45
+A73,60,filtered,C_N_A[4-5],1.1113005893996426,1.2..1.45
+A73,61,filtered,Receptor_clash_N1_A91O,2.0029031326002738,>=2.149
+A73,62,filtered,C_N_A[4-5],1.1483775511564118,1.2..1.45
+A73,63,passed,,,
+A73,64,filtered,C_N_A[4-5],1.17929173659447,1.2..1.45
+A73,65,passed,,,
+A73,66,filtered,C_N_A[4-5],1.0603042016327173,1.2..1.45
+A73,66,filtered,CA_C_N_deg[4-5],130.21238046177842,105..130
+A73,67,filtered,C_N_A[3-4],1.1604908444274777,1.2..1.45
+A73,67,filtered,C_N_A[4-5],1.1210793905874796,1.2..1.45
+A73,67,filtered,Receptor_clash_O5_A94CD2,2.24562523063482,>=2.254
+A73,68,filtered,C_N_A[4-5],1.130807233793631,1.2..1.45
+A73,69,filtered,C_N_A[2-3],1.1225854087774356,1.2..1.45
+A73,69,filtered,C_N_A[3-4],1.0800911998530485,1.2..1.45
+A73,69,filtered,C_N_A[4-5],1.1497651934199462,1.2..1.45
+A73,70,passed,,,
+A73,71,filtered,C_N_A[4-5],1.1387840005901027,1.2..1.45
+A73,71,filtered,Carbonyl_deg[3-4],-139.90110028586747,within 35 of 180
+A73,71,filtered,Carbonyl_deg[4-5],111.95586607836584,within 35 of 180
+A73,71,filtered,Adjacent_O4_N5_A,1.2829886983134318,>=1.65
+A73,72,filtered,C_N_A[1-2],1.1799152511939157,1.2..1.45
+A73,72,filtered,C_N_A[2-3],1.1033625877289845,1.2..1.45
+A73,72,filtered,C_N_A[3-4],1.1976982090660422,1.2..1.45
+A73,72,filtered,C_N_A[4-5],0.9400069148681863,1.2..1.45
+A73,72,filtered,CA_C_N_deg[4-5],136.3624691698283,105..130
+A73,72,filtered,C_N_CA_deg[4-5],141.57420959420296,110..135
+A73,72,filtered,Carbonyl_deg[4-5],112.33997166941539,within 35 of 180
+A73,72,filtered,Adjacent_O4_N5_A,1.2408029658249509,>=1.65
+A73,73,passed,,,
+A73,74,passed,,,
+A73,75,filtered,C_N_A[3-4],1.1714661753546305,1.2..1.45
+A73,76,passed,,,
+A73,77,passed,,,
+A73,78,filtered,C_N_A[3-4],1.185577074677137,1.2..1.45
+A73,79,passed,,,
+A73,80,filtered,C_N_A[3-4],1.1988386046503519,1.2..1.45
+A73,80,filtered,C_N_A[4-5],1.180141516937693,1.2..1.45
+A73,81,passed,,,
+A73,82,filtered,C_N_A[4-5],1.1888372470611785,1.2..1.45
+A73,83,filtered,C_N_A[4-5],1.1791768315227387,1.2..1.45
+A73,84,filtered,C_N_A[1-2],1.1788697977300113,1.2..1.45
+A73,84,filtered,C_N_A[3-4],1.0910866143437028,1.2..1.45
+A73,84,filtered,C_N_A[4-5],1.153518530410328,1.2..1.45
+A73,84,filtered,Carbonyl_deg[3-4],114.66885956513926,within 35 of 180
+A73,84,filtered,Adjacent_O3_N4_A,1.3341851445732718,>=1.65
+A73,85,filtered,C_N_A[3-4],1.1964957166659644,1.2..1.45
+A73,85,filtered,C_N_A[4-5],1.158589228329006,1.2..1.45
+A73,86,filtered,C_N_A[4-5],1.1767212924053005,1.2..1.45
+A73,87,filtered,C_N_A[4-5],1.1968600586534748,1.2..1.45
+A73,88,filtered,Carbonyl_deg[1-2],115.07960526100422,within 35 of 180
+A73,88,filtered,Adjacent_O1_N2_A,1.4264014161518468,>=1.65
+A73,89,filtered,C_N_A[1-2],1.1407449320509826,1.2..1.45
+A73,89,filtered,C_N_A[3-4],1.1915758473550897,1.2..1.45
+A73,89,filtered,C_N_A[4-5],1.0715283477351372,1.2..1.45
+A73,89,filtered,Carbonyl_deg[1-2],118.55046962144314,within 35 of 180
+A73,89,filtered,Adjacent_O1_N2_A,1.4758326463390081,>=1.65
+A73,90,passed,,,
+A73,91,filtered,C_N_A[3-4],1.1863861091567096,1.2..1.45
+A73,92,filtered,C_N_A[4-5],0.8270876616175584,1.2..1.45
+A73,92,filtered,CA_C_N_deg[4-5],152.51947135053632,105..130
+A73,92,filtered,C_N_CA_deg[4-5],152.62746192249688,110..135
+A73,92,filtered,Adjacent_O4_N5_A,1.3909813082856335,>=1.65
+A73,93,filtered,C_N_A[1-2],1.1923309104439106,1.2..1.45
+A73,93,filtered,C_N_A[4-5],1.1841575064154235,1.2..1.45
+A73,93,filtered,Carbonyl_deg[1-2],-142.1595900939831,within 35 of 180
+A73,94,filtered,C_N_A[4-5],1.1896138028788985,1.2..1.45
+A73,94,filtered,Carbonyl_deg[4-5],123.51101812088032,within 35 of 180
+A73,95,filtered,C_N_A[3-4],1.1999087465303329,1.2..1.45
+A73,96,passed,,,
+A73,97,passed,,,
+A73,98,filtered,C_N_A[4-5],0.9236389987435549,1.2..1.45
+A73,98,filtered,CA_C_N_deg[4-5],133.81899004475616,105..130
+A73,98,filtered,C_N_CA_deg[4-5],137.2987579398305,110..135
+A73,99,passed,,,
+A77,0,filtered,C_N_A[1-2],1.1974944676281374,1.2..1.45
+A77,1,filtered,C_N_A[1-2],1.1458948468336898,1.2..1.45
+A77,2,filtered,C_N_A[1-2],1.1296176344232598,1.2..1.45
+A77,2,filtered,C_N_A[2-3],1.0393613423636625,1.2..1.45
+A77,2,filtered,C_N_A[3-4],1.0907836632440013,1.2..1.45
+A77,2,filtered,C_N_A[4-5],1.1884788597194331,1.2..1.45
+A77,2,filtered,Carbonyl_deg[2-3],124.08124514938382,within 35 of 180
+A77,2,filtered,Adjacent_O2_N3_A,1.5696897782683048,>=1.65
+A77,3,filtered,C_N_A[3-4],1.1591414926573858,1.2..1.45
+A77,3,filtered,C_N_A[4-5],1.1556491682167225,1.2..1.45
+A77,4,filtered,C_N_A[1-2],1.1300424770777426,1.2..1.45
+A77,4,filtered,C_N_A[2-3],1.060817609205276,1.2..1.45
+A77,5,filtered,C_N_A[1-2],1.185061179855283,1.2..1.45
+A77,5,filtered,C_N_A[4-5],1.0715988055237848,1.2..1.45
+A77,6,filtered,C_N_A[4-5],1.157365110930861,1.2..1.45
+A77,6,filtered,Receptor_clash_O5_A86O,1.2917499944800999,>=2.128
+A77,7,filtered,C_N_A[3-4],1.1853628136566483,1.2..1.45
+A77,7,filtered,C_N_A[4-5],1.0784363680811209,1.2..1.45
+A77,8,filtered,C_N_A[3-4],1.1714153832010257,1.2..1.45
+A77,8,filtered,C_N_A[4-5],1.063807313379638,1.2..1.45
+A77,9,filtered,C_N_A[2-3],1.1360330100837746,1.2..1.45
+A77,9,filtered,C_N_A[3-4],1.1265318459768443,1.2..1.45
+A77,9,filtered,Carbonyl_deg[2-3],-139.7842161553774,within 35 of 180
+A77,9,filtered,Carbonyl_deg[3-4],119.76380339481058,within 35 of 180
+A77,9,filtered,Adjacent_O3_N4_A,1.5090477129633773,>=1.65
+A77,10,filtered,C_N_A[1-2],1.1439134582650887,1.2..1.45
+A77,10,filtered,C_N_A[2-3],1.1593493865095197,1.2..1.45
+A77,10,filtered,C_N_A[3-4],1.1454540584414552,1.2..1.45
+A77,10,filtered,C_N_A[4-5],1.10390307545545,1.2..1.45
+A77,11,passed,,,
+A77,12,filtered,C_N_A[4-5],1.1688233399449204,1.2..1.45
+A77,12,filtered,Receptor_clash_N1_A93O,2.066152406805448,>=2.149
+A77,13,passed,,,
+A77,14,filtered,C_N_A[3-4],1.1954149907040643,1.2..1.45
+A77,15,filtered,C_N_A[4-5],1.1411095477648054,1.2..1.45
+A77,16,filtered,C_N_A[4-5],1.1724035141537215,1.2..1.45
+A77,16,filtered,Receptor_clash_N1_A91O,1.835455654423066,>=2.149
+A77,17,passed,,,
+A77,18,filtered,Carbonyl_deg[1-2],129.00339827372204,within 35 of 180
+A77,19,passed,,,
+A77,20,passed,,,
+A77,21,filtered,C_N_A[1-2],1.1836621139497525,1.2..1.45
+A77,21,filtered,C_N_A[4-5],1.1813318754693756,1.2..1.45
+A77,21,filtered,Carbonyl_deg[2-3],110.31046505130928,within 35 of 180
+A77,21,filtered,Adjacent_O2_N3_A,0.7974597168509505,>=1.65
+A77,21,filtered,Adjacent_O2_CA3_A,1.5652590839857776,>=1.65
+A77,22,filtered,C_N_A[1-2],1.174223573260222,1.2..1.45
+A77,22,filtered,C_N_A[4-5],1.1451122215748093,1.2..1.45
+A77,23,passed,,,
+A77,24,passed,,,
+A77,25,passed,,,
+A77,26,filtered,C_N_A[2-3],1.1995720070091656,1.2..1.45
+A77,26,filtered,C_N_A[4-5],1.1717427192007657,1.2..1.45
+A77,27,passed,,,
+A77,28,filtered,C_N_A[3-4],1.198167767885615,1.2..1.45
+A77,29,passed,,,
+A77,30,filtered,C_N_A[1-2],1.1143491373891752,1.2..1.45
+A77,30,filtered,C_N_A[3-4],1.1868925814916855,1.2..1.45
+A77,30,filtered,C_N_A[4-5],1.1511424759776663,1.2..1.45
+A77,30,filtered,Receptor_clash_O1_A90CE,1.73702541936206,>=2.254
+A77,31,filtered,C_N_A[3-4],1.1552216237588333,1.2..1.45
+A77,31,filtered,C_N_A[4-5],1.0415574876117017,1.2..1.45
+A77,31,filtered,CA_C_N_deg[4-5],133.18206957091323,105..130
+A77,31,filtered,Carbonyl_deg[4-5],-144.97855852036986,within 35 of 180
+A77,32,passed,,,
+A77,33,filtered,C_N_A[4-5],1.1011757352938718,1.2..1.45
+A77,34,filtered,Receptor_clash_N1_A137O,1.9617014516634141,>=2.149
+A77,35,passed,,,
+A77,36,passed,,,
+A77,37,passed,,,
+A77,38,passed,,,
+A77,39,filtered,C_N_A[2-3],1.1813145220473673,1.2..1.45
+A77,39,filtered,C_N_A[3-4],1.1885171433345023,1.2..1.45
+A77,40,passed,,,
+A77,41,filtered,C_N_A[4-5],0.991141765843816,1.2..1.45
+A77,41,filtered,CA_C_N_deg[4-5],135.3883515454423,105..130
+A77,41,filtered,C_N_CA_deg[4-5],135.92125027261693,110..135
+A77,42,filtered,C_N_A[1-2],1.1587156683155717,1.2..1.45
+A77,42,filtered,Receptor_clash_N3_A113CE1,2.2607272880871907,>=2.275
+A77,43,filtered,Receptor_clash_C5_A94CD1,2.147175173054912,>=2.38
+A77,43,filtered,Receptor_clash_O5_A94CD1,1.7709754700032618,>=2.254
+A77,44,passed,,,
+A77,45,filtered,C_N_A[4-5],1.1632390124131868,1.2..1.45
+A77,45,filtered,Receptor_clash_N1_A93O,2.048112856118361,>=2.149
+A77,46,filtered,Receptor_clash_N1_A94CD1,2.081411486480422,>=2.275
+A77,46,filtered,Receptor_clash_CA1_A94CD1,2.3585851607791626,>=2.38
+A77,47,passed,,,
+A77,48,passed,,,
+A77,49,filtered,Carbonyl_deg[4-5],-141.14979404642636,within 35 of 180
+A77,50,filtered,C_N_A[1-2],1.1714209320308429,1.2..1.45
+A77,50,filtered,C_N_A[2-3],1.0953159361572358,1.2..1.45
+A77,50,filtered,C_N_A[4-5],1.186151760947983,1.2..1.45
+A77,50,filtered,Carbonyl_deg[2-3],131.6154498247393,within 35 of 180
+A77,51,passed,,,
+A77,52,filtered,C_N_A[1-2],1.1901180613703843,1.2..1.45
+A77,52,filtered,C_N_A[4-5],1.1591091406765814,1.2..1.45
+A77,53,filtered,C_N_A[2-3],1.1726640610166255,1.2..1.45
+A77,53,filtered,C_N_A[3-4],1.1010036330548616,1.2..1.45
+A77,53,filtered,C_N_A[4-5],1.1534166636562855,1.2..1.45
+A77,53,filtered,Carbonyl_deg[4-5],-105.74179929888484,within 35 of 180
+A77,53,filtered,Adjacent_O4_N5_A,1.0005368558928767,>=1.65
+A77,54,passed,,,
+A77,55,filtered,C_N_A[3-4],1.1945601701044615,1.2..1.45
+A77,55,filtered,C_N_A[4-5],1.1371741291464572,1.2..1.45
+A77,56,passed,,,
+A77,57,filtered,C_N_A[4-5],1.1129645097665983,1.2..1.45
+A77,57,filtered,Carbonyl_deg[4-5],139.32741797354646,within 35 of 180
+A77,58,filtered,C_N_A[4-5],1.1234349113322037,1.2..1.45
+A77,59,filtered,C_N_A[4-5],1.1550246750611,1.2..1.45
+A77,60,passed,,,
+A77,61,filtered,C_N_A[2-3],1.1309345692832957,1.2..1.45
+A77,61,filtered,C_N_A[3-4],1.1725054370876082,1.2..1.45
+A77,61,filtered,C_N_A[4-5],1.1933172252171667,1.2..1.45
+A77,62,filtered,C_N_A[2-3],1.18753947302816,1.2..1.45
+A77,62,filtered,C_N_A[3-4],1.140184195645596,1.2..1.45
+A77,62,filtered,C_N_A[4-5],1.0427602792588522,1.2..1.45
+A77,63,filtered,Receptor_clash_N1_A93O,2.0942260218733275,>=2.149
+A77,64,passed,,,
+A77,65,passed,,,
+A77,66,filtered,C_N_A[4-5],0.8495257500511668,1.2..1.45
+A77,66,filtered,CA_C_N_deg[4-5],157.1006328629325,105..130
+A77,66,filtered,C_N_CA_deg[4-5],164.6839765996365,110..135
+A77,66,filtered,Carbonyl_deg[4-5],65.24179785937719,within 35 of 180
+A77,66,filtered,Adjacent_O4_N5_A,0.8966164174272095,>=1.65
+A77,67,filtered,C_N_A[3-4],1.1630021496110852,1.2..1.45
+A77,67,filtered,C_N_A[4-5],1.1394261713687286,1.2..1.45
+A77,67,filtered,Receptor_clash_O5_A94CD2,2.137506155346989,>=2.254
+A77,68,filtered,C_N_A[4-5],1.1269578519181636,1.2..1.45
+A77,69,filtered,C_N_A[1-2],1.1296335689063128,1.2..1.45
+A77,69,filtered,Carbonyl_deg[1-2],131.55960095116762,within 35 of 180
+A77,69,filtered,Receptor_clash_N5_A107NH2,1.7594520041721105,>=2.17
+A77,70,filtered,C_N_A[2-3],0.9271903795877077,1.2..1.45
+A77,70,filtered,C_N_A[3-4],1.1013891228807313,1.2..1.45
+A77,70,filtered,C_N_A[4-5],1.0749944185901616,1.2..1.45
+A77,70,filtered,CA_C_N_deg[2-3],137.56540653609713,105..130
+A77,70,filtered,C_N_CA_deg[2-3],135.76046742512483,110..135
+A77,70,filtered,Carbonyl_deg[3-4],118.68515802786116,within 35 of 180
+A77,70,filtered,Carbonyl_deg[4-5],114.95690112411096,within 35 of 180
+A77,70,filtered,Adjacent_O2_N3_A,1.634996636082165,>=1.65
+A77,70,filtered,Adjacent_O3_N4_A,1.472482597520255,>=1.65
+A77,70,filtered,Adjacent_O4_N5_A,1.3324545020374954,>=1.65
+A77,71,passed,,,
+A77,72,passed,,,
+A77,73,passed,,,
+A77,74,passed,,,
+A77,75,passed,,,
+A77,76,filtered,C_N_A[2-3],1.1644518023516475,1.2..1.45
+A77,77,passed,,,
+A77,78,filtered,C_N_A[3-4],1.181545597935179,1.2..1.45
+A77,79,passed,,,
+A77,80,filtered,C_N_A[4-5],1.1770883569214325,1.2..1.45
+A77,81,filtered,C_N_A[3-4],1.1356126100039554,1.2..1.45
+A77,82,filtered,C_N_A[4-5],1.1889865432375581,1.2..1.45
+A77,83,filtered,C_N_A[3-4],1.1874316822453428,1.2..1.45
+A77,84,filtered,C_N_A[4-5],1.1925258907042637,1.2..1.45
+A77,84,filtered,Carbonyl_deg[4-5],-143.49934108704298,within 35 of 180
+A77,85,filtered,C_N_A[3-4],1.1976501993487074,1.2..1.45
+A77,85,filtered,C_N_A[4-5],1.155246294086244,1.2..1.45
+A77,85,filtered,Carbonyl_deg[4-5],115.33848958878261,within 35 of 180
+A77,85,filtered,Adjacent_O4_N5_A,1.3834840078584214,>=1.65
+A77,86,passed,,,
+A77,87,passed,,,
+A77,88,passed,,,
+A77,89,filtered,C_N_A[1-2],1.1966461465278684,1.2..1.45
+A77,89,filtered,C_N_A[3-4],1.1844403741852114,1.2..1.45
+A77,89,filtered,C_N_A[4-5],1.1610895744945786,1.2..1.45
+A77,89,filtered,Receptor_clash_O3_A108O,1.9243394105796812,>=2.128
+A77,90,passed,,,
+A77,91,filtered,C_N_A[1-2],1.13071039616694,1.2..1.45
+A77,92,filtered,C_N_A[4-5],0.799115761326231,1.2..1.45
+A77,92,filtered,CA_C_N_deg[4-5],152.2918695278415,105..130
+A77,92,filtered,C_N_CA_deg[4-5],154.37114297946704,110..135
+A77,92,filtered,Adjacent_O4_N5_A,1.3643555255137878,>=1.65
+A77,93,filtered,C_N_A[1-2],1.1517056915722876,1.2..1.45
+A77,93,filtered,C_N_A[4-5],1.1872872440989175,1.2..1.45
+A77,94,filtered,C_N_A[4-5],1.186149231757961,1.2..1.45
+A77,94,filtered,Carbonyl_deg[1-2],144.0601136724289,within 35 of 180
+A77,94,filtered,Carbonyl_deg[4-5],125.2469708009984,within 35 of 180
+A77,95,passed,,,
+A77,96,passed,,,
+A77,97,passed,,,
+A77,98,filtered,C_N_A[4-5],0.8918508843971618,1.2..1.45
+A77,98,filtered,CA_C_N_deg[4-5],137.72996852476064,105..130
+A77,98,filtered,C_N_CA_deg[4-5],140.1242076974654,110..135
+A77,98,filtered,Adjacent_O4_N5_A,1.6351810297334064,>=1.65
+A77,99,passed,,,

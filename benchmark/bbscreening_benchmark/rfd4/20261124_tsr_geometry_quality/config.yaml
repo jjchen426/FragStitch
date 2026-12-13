@@ -1,0 +1,12 @@
+test_id: 20261124_rfd4_tsr_geometry_quality
+output: runs/rfdscreening/bbscreening_benchmark/rfd4/20261124_tsr_geometry_quality
+workers: 16
+datasets:
+  linear:
+    k1: final/rfdscreening/bbscreening_benchmark/rfd4/20261123_linear_5mer_bb_ca_tsr_k1
+    k16: final/rfdscreening/bbscreening_benchmark/rfd4/20261116_linear_5mer_old_hotspot_bb_ca_tsr_k16
+    k16_updates: final/rfdscreening/bbscreening_benchmark/rfd4/20261122_linear_5mer_bb_ca_tsr_k16
+  cyclic:
+    k1: final/rfdscreening/bbscreening_benchmark/rfd4/20261123_cyclic_5mer_bb_ca_tsr_k1
+    k16: final/rfdscreening/bbscreening_benchmark/rfd4/20261117_cyclic_5mer_old_hotspot_bb_ca_tsr_k16
+    k16_updates: final/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_5mer_bb_ca_tsr_k16

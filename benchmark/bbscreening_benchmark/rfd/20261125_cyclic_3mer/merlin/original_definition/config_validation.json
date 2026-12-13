@@ -1,0 +1,103 @@
+{
+  "checked_at": "2026-11-25T14:25:18.152028+08:00",
+  "status": "validated",
+  "scope": "Authored Jun configs; Merlin deployment must adapt runtime paths and validate its relocated preparation definition. No generation, preparation, analysis or export was launched.",
+  "baseline_config": "/home/junjiechen/work/AFscreening/method_development/rfdscreening/20261117_bbscreening_cyclic/config_rfd_5mer.yaml",
+  "checks": [
+    {
+      "config": "/home/junjiechen/work/AFscreening/method_development/rfdscreening/20261125_bbscreening_rfd_cyclic_lengths/config_3mer.yaml",
+      "bytes": 2545,
+      "peptide_length": 3,
+      "changed_effective_fields_vs_5mer": [
+        "boltzgen",
+        "dataset",
+        "final_dir",
+        "gpu_packing",
+        "inputs_dir",
+        "output_dir",
+        "pdb_list",
+        "peptide_length",
+        "rfd4"
+      ],
+      "preparation_definition_matches": true,
+      "native_rfd_settings_match": true,
+      "targets": 24,
+      "hotspots": 588,
+      "samples_per_hotspot": 100,
+      "planned_samples": 58800,
+      "seed": 42,
+      "gpu_count": 8,
+      "cpu_threads": 1,
+      "workers": 1,
+      "gpu_packing": {
+        "enabled": true,
+        "utilization_target": 85
+      },
+      "inputs_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/shared/20261123_bbscreening_rfd4_sidechain_fixed_cyclic/inputs",
+      "output_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/20261125_bbscreening_rfd_cyclic_lengths/benchmark_rfd_3mer",
+      "final_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/20261125_bbscreening_rfd_cyclic_lengths/benchmark_rfd_3mer/results/analysis"
+    },
+    {
+      "config": "/home/junjiechen/work/AFscreening/method_development/rfdscreening/20261125_bbscreening_rfd_cyclic_lengths/config_4mer.yaml",
+      "bytes": 2545,
+      "peptide_length": 4,
+      "changed_effective_fields_vs_5mer": [
+        "boltzgen",
+        "dataset",
+        "final_dir",
+        "gpu_packing",
+        "inputs_dir",
+        "output_dir",
+        "pdb_list",
+        "peptide_length",
+        "rfd4"
+      ],
+      "preparation_definition_matches": true,
+      "native_rfd_settings_match": true,
+      "targets": 24,
+      "hotspots": 588,
+      "samples_per_hotspot": 100,
+      "planned_samples": 58800,
+      "seed": 42,
+      "gpu_count": 8,
+      "cpu_threads": 1,
+      "workers": 1,
+      "gpu_packing": {
+        "enabled": true,
+        "utilization_target": 85
+      },
+      "inputs_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/shared/20261123_bbscreening_rfd4_sidechain_fixed_cyclic/inputs",
+      "output_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/20261125_bbscreening_rfd_cyclic_lengths/benchmark_rfd_4mer",
+      "final_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/20261125_bbscreening_rfd_cyclic_lengths/benchmark_rfd_4mer/results/analysis"
+    }
+  ],
+  "dependency_counts": {
+    "current_inputs_metadata": {
+      "files": 5,
+      "bytes": 1150672
+    },
+    "reference_objects": {
+      "files": 168,
+      "bytes": 19378128
+    },
+    "source_dataset_representative_pdbs": {
+      "files": 48,
+      "bytes": 9737236
+    },
+    "source_dataset_preparation_metadata": {
+      "files": 26,
+      "bytes": 80847
+    },
+    "exact_pdb_list": {
+      "files": 1,
+      "bytes": 3792
+    }
+  },
+  "deployment_notes": [
+    "Keep the full 588-row current new-rule table; do not use the 176-row changed-only subset.",
+    "Normalize historical source_protein/source_peptide JSON paths from /home/tiger/work/rfdscreening_update_20261119/AFscreening/dataset/cyclic_targets to deployed shared/20261123_bbscreening_rfd4_tsr_k1_cyclic/source_dataset.",
+    "Port Jun project paths consistently in config, preparation.yaml, CSV metadata and pdb_paths.txt.",
+    "Current input target symlinks refer to historical 20261117 inputs and are not required by the current row paths.",
+    "Archive deployment metadata must explicitly cover copied source_dataset and reference_inputs."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_dir": "dataset/PepSet_dimer",
+  "peptide_chain": "L",
+  "legacy_cases": "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/results/dataset_selection/dataset_cases.csv.gz",
+  "supplement_metadata": "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/results/dataset_supplement_metadata.csv",
+  "supplement_selection": "runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/results/dataset_supplement/selection.csv",
+  "cached_metadata": "doc/project/AFscreening/reports/data/20260923_pepset_diverse_targets/source/rcsb_metadata.json",
+  "homology_config": "dataset/cyclic_targets/homology/config.json",
+  "selection": {
+    "experimental_method": "X-RAY DIFFRACTION",
+    "resolution_exclusive_max_A": 4.0,
+    "peptide_length_max": 20,
+    "peptide_cys_scope": "full_entity"
+  },
+  "output_dir": "runs/rfdscreening/bbscreening_benchmark/shared/20261201_linear_selection"
+}

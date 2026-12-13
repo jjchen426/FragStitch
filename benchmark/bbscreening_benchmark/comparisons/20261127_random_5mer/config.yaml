@@ -1,0 +1,6 @@
+source_comparison: ../../rfd4/20261124_fragment_length_comparison/config.yaml
+output_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261127_random_5mer
+generated_lengths: [5, 6, 7, 8, 9, 10]
+seed: 20261127
+draws: 200
+workers: 32

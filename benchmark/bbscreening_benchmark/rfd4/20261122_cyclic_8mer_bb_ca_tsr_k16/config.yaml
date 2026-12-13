@@ -1,0 +1,137 @@
+benchmark:
+  reference_type: cyclic
+  model: rfd4
+  seed: 42
+  peptide_length: 8
+  samples_per_hotspot: 100
+  gpu_count: 6
+  pdb_list: ../../shared/cyclic_imported_pdb_paths.txt
+  inputs_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_sidechain_fixed_cyclic/inputs
+  output_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_8mer_bb_ca_tsr_k16
+  final_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261122_cyclic_8mer_bb_ca_tsr_k16/results/analysis
+  hotspot_distance_max_A: 5.0
+  require_positive_receptor_sasa: true
+  sasa_probe_radius_A: 1.4
+  sasa_sphere_points: 100
+  native_interface_cutoff_A: 5.0
+  crop:
+    spatial_buffer_A: 8.0
+    min_sequence_buffer: 5
+    retained_regions:
+      3WNF:
+      - - A
+        - I33
+        - D83
+      - - B
+        - S154
+        - A188
+      - - B
+        - E254
+        - I305
+      3G5Y:
+      - - A
+        - D1
+        - I106
+      - - B
+        - D1
+        - S115
+      3P72:
+      - - A
+        - P30
+        - D249
+      4OU3:
+      - - A
+        - D122
+        - T462
+      4Z0D:
+      - - A
+        - N5
+        - E153
+      5GRD:
+      - - A
+        - G1
+        - R181
+      5JZU:
+      - - A
+        - A87
+        - I429
+      5TU6:
+      - - A
+        - I44
+        - K296
+      7UCX:
+      - - H
+        - E1
+        - S116
+      - - L
+        - D1
+        - K112
+    allowed_spatial_exceptions:
+      4Z0D:
+      - A:189
+      4OU3:
+      - A:792
+  cpu_threads: 1
+  workers: 1
+  analysis_python: /home/junjiechen/miniforge3/envs/chembio/bin/python
+  disk_reserve_GiB: 50
+  prefixes:
+  - 10
+  - 25
+  - 50
+  - 100
+  recall_thresholds_A:
+  - 2.5
+  - 2.0
+  - 1.5
+  - 1.0
+  rfd4:
+    batch_size: 100
+    root: /home/junjiechen/install/RFdiffusion4-proteina
+    script: /home/junjiechen/install/RFdiffusion4-proteina/run.sh
+    checkpoint_bundle: /home/junjiechen/install/RFdiffusion4-proteina/.cache/huggingface/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502
+    recycle_strategy: medium/front_loaded
+    compile_lengths: auto
+  boltzgen:
+    root: /home/junjiechen/install/boltz/boltzgen
+    python: /home/junjiechen/miniforge3/envs/bg/bin/python
+    checkpoint: /home/junjiechen/model_weights/boltzgen/models--boltzgen--boltzgen-1/snapshots/c1be29e1f82ffcc72264f64b993c43fb4e0d17f0/boltzgen1_diverse.ckpt
+    moldir: /home/junjiechen/model_weights/boltz/mols
+    sampling_steps: 500
+    recycling_steps: 3
+  rfd:
+    root: /home/junjiechen/install/RFdiffusion
+    python: /home/junjiechen/miniforge3/envs/SE3nv/bin/python
+    checkpoint: /home/junjiechen/install/RFdiffusion/models/Complex_base_ckpt.pt
+    diffusion_steps: 50
+dataset:
+  source_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_cyclic/source_dataset
+  representatives_dir: ../../../../../runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_cyclic/source_dataset/homology/nonredundant
+selection:
+  peptide_length_exclusive_max: 20
+  peptide_contact_fraction_min: 0.8
+  representatives:
+  - 3WNF
+  - 1VWB
+  - 5DVL
+  - 4GLY
+  - 7K2M
+  - 5TH2
+  - 2C9T
+  - 7BB7
+  - 5H5R
+  - 7N0W
+  - 5GRD
+  - 4Z0D
+  - 9HGD
+  - 3G5Y
+  - 3P72
+  - 1YF4
+  - 3P8F
+  - 5JZU
+  - 9HGC
+  - 4OU3
+  - 4W50
+  - 5TU6
+  - 7UCX
+  - 1JK4
