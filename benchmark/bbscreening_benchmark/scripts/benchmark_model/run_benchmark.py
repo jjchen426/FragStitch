@@ -250,9 +250,17 @@ def validate_task_inputs(root, models=MODELS, mapping_path=None):
             check(list(keys), [f"{name}_{site}" for name, site in selected if name == cid], f"Native input {path}")
 
 
-def run(config_path, *, prepare_only=False):
+def run(config_path, *, prepare_only=False, output_dir=None):
     config_path = Path(config_path).resolve()
     config = read_config(config_path)
+    if output_dir is not None:
+        old_root = Path(config["output_dir"]).resolve()
+        new_root = Path(output_dir).expanduser().resolve()
+        config["output_dir"] = str(new_root)
+        if Path(config["final_dir"]).resolve().is_relative_to(old_root):
+            config["final_dir"] = str(new_root / Path(config["final_dir"]).resolve().relative_to(old_root))
+        if Path(config["inputs_dir"]).resolve().is_relative_to(old_root):
+            config["inputs_dir"] = str(new_root / Path(config["inputs_dir"]).resolve().relative_to(old_root))
     root = Path(config["output_dir"])
     scripts = HERE
     work = root / "_work"
@@ -281,5 +289,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--prepare-only", action="store_true", help="Prepare inputs without starting generation")
+    parser.add_argument("--output-dir", type=Path, default=None, help="Isolated run output directory overriding config.yaml")
     args = parser.parse_args()
-    raise SystemExit(run(args.config, prepare_only=args.prepare_only))
+    raise SystemExit(run(args.config, prepare_only=args.prepare_only, output_dir=args.output_dir))

@@ -29,8 +29,8 @@ Length=1为逐残基，其余为连续窗口长度；各值是界面残基覆盖
 ## 来源与复现
 
 - [seed42](../20261122_cyclic_5mer_bb_ca_tsr_k16_filtered)与[seed142](../20261124_cyclic_5mer_bb_ca_tsr_k16_seed142_filtered)：原过滤后完整结果。
-- [分析证据](../../../../../../runs/rfdscreening/bbscreening_benchmark/rfd4/20261124_cyclic_5mer_bb_ca_tsr_k16_seed42_142_filtered)：来源清单、五次重采样和图件检查。
-- [分析脚本](../../../../../../method_development/rfdscreening/bbscreening_benchmark/scripts/final_analysis/plot_combined_seed_coverage.py)：直接合并已有RMSD数组，不重新拟合、推理或复制结构。
+- [分析证据](../../../../../runs/bbscreening_benchmark/rfd4/20261124_cyclic_5mer_bb_ca_tsr_k16_seed42_142_filtered)：来源清单、五次重采样和图件检查。
+- [分析脚本](../../../../../benchmark/bbscreening_benchmark/scripts/final_analysis/plot_combined_seed_coverage.py)：直接合并已有RMSD数组，不重新拟合、推理或复制结构。
 
 ```bash
 PYTHONPATH=/home/junjiechen/.agents/skills/nature-figure/scripts \

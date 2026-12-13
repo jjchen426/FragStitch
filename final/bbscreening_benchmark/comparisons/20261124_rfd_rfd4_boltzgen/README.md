@@ -2,7 +2,7 @@
 
 本目录保存三模型（RFD、RFD4 k16、BoltzGen）在现行 `0.70 × VDW` 受体碰撞过滤（`receptor_vdw_fraction = 0.70`：RFD4 与 BoltzGen 对比同一扩散产物自带受体的全部非水重原子；初代 RFD 对比完整晶体参考受体的全部非水重原子）下的 5-mer 对比结果，以及完整队列未筛选逐残基覆盖率对照。`0.70` 过滤上线前的历史对比图件与 CSV 归档于 [legacy_pre070](../../legacy_pre070/comparisons/20261124_rfd_rfd4_boltzgen/)。
 
-完整运行：[来源目录](../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen) · 实验定义：[配置与运行说明](../../../../../method_development/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/README.md)。
+完整运行：[来源目录](../../../../runs/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen) · 实验定义：[配置与运行说明](../../../../benchmark/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/README.md)。
 
 | File | Content |
 | --- | --- |

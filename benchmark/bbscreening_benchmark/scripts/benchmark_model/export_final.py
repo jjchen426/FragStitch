@@ -51,10 +51,26 @@ def _percent(values, threshold):
     return 100 * float(np.count_nonzero(values < threshold)) / len(values) if len(values) else ""
 
 
-def export_final(root, destination=None, *, filtered=False):
+REPO_ROOT = Path(__file__).resolve().parents[4]
+
+
+def _guard_final_publish(destination, allow_final_publish):
+    final_root = (REPO_ROOT / "final").resolve()
+    resolved = Path(destination).expanduser().resolve()
+    if (resolved == final_root or resolved.is_relative_to(final_root)) and not (
+        allow_final_publish or os.environ.get("FRAGSTITCH_ALLOW_FINAL_PUBLISH") == "1"
+    ):
+        raise PermissionError(
+            f"Refusing to publish inside repo final/ ({resolved}) without explicit "
+            "--allow-final-publish or FRAGSTITCH_ALLOW_FINAL_PUBLISH=1"
+        )
+
+
+def export_final(root, destination=None, *, filtered=False, allow_final_publish=False):
     """Export cached complete targets; automatic callers never read raw structures."""
     root = Path(root)
     destination = Path(destination) if destination is not None else root / ("results/review/filtered" if filtered else "results/review")
+    _guard_final_publish(destination, allow_final_publish)
     source = analysis_root(root)
     if filtered:
         from geometric_filter import (FILTER_FIELDS, SUMMARY_FIELDS, THRESHOLDS,
@@ -306,6 +322,7 @@ if __name__ == "__main__":
     parser.add_argument("--supplement-run", type=Path, action="append", default=[])
     parser.add_argument("--workers", type=int, default=1)
     parser.add_argument("--filtered", action="store_true", help="Export geometry-filtered caches to the exact --destination (default: RUN/results/review/filtered)")
+    parser.add_argument("--allow-final-publish", action="store_true", help="Explicitly authorize exporting into repo final/")
     args = parser.parse_args()
     if args.workers < 1:
         parser.error("--workers must be positive")
@@ -315,4 +332,4 @@ if __name__ == "__main__":
         parser.error("Run geometric_filter.py on the run directory before exporting --filtered")
     if args.recompute:
         recompute(args.run, supplement_runs=args.supplement_run, workers=args.workers)
-    export_final(args.run, args.destination, filtered=args.filtered)
+    export_final(args.run, args.destination, filtered=args.filtered, allow_final_publish=args.allow_final_publish)

@@ -2,8 +2,8 @@
 
 本目录保存三模型的几何筛选后比较，以及2026-11-25更新的完整队列未筛选逐残基覆盖率。两类图使用各自明确标记的数据文件。
 
-完整运行：[来源目录](../../../../../../runs/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen)。
-实验定义：[配置与运行说明](../../../../../../method_development/rfdscreening/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/README.md)。
+完整运行：[来源目录](../../../../../runs/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen)。
+实验定义：[配置与运行说明](../../../../../benchmark/bbscreening_benchmark/comparisons/20261124_rfd_rfd4_boltzgen/README.md)。
 
 | File | Content |
 | --- | --- |

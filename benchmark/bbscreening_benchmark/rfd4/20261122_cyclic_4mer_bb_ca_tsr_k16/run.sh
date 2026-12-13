@@ -3,9 +3,27 @@ set -euo pipefail
 here="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 scripts="$here/../../scripts"
 python=/home/junjiechen/miniforge3/envs/chembio/bin/python
-run="$("$python" -c 'from pathlib import Path; import sys,yaml; p=Path(sys.argv[1]).resolve(); print((p.parent / yaml.safe_load(p.read_text())["benchmark"]["output_dir"]).resolve())' "$here/config.yaml")"
+cfg_run="$("$python" -c 'from pathlib import Path; import sys,yaml; p=Path(sys.argv[1]).resolve(); print((p.parent / yaml.safe_load(p.read_text())["benchmark"]["output_dir"]).resolve())' "$here/config.yaml")"
+if [[ -n "${RUN_DIR:-}" ]]; then
+  run="$RUN_DIR"
+elif [[ -n "${RUN_ID:-}" ]]; then
+  run="${cfg_run}_runs/${RUN_ID}"
+else
+  run="$cfg_run"
+  if [[ -d "$run" && "${FRAGSTITCH_ALLOW_LOCKED_RERUN:-0}" != "1" ]]; then
+    echo "Refusing to overwrite historical/locked run directory: $run" >&2
+    echo "Pass RUN_ID=<r001> or RUN_DIR=<new_run_dir> for an isolated new run (or FRAGSTITCH_ALLOW_LOCKED_RERUN=1 to resume)." >&2
+    exit 2
+  fi
+fi
 final="$here/../../../../final/bbscreening_benchmark/rfd4/20261122_cyclic_4mer_bb_ca_tsr_k16"
-"$python" -B -u "$scripts/benchmark_model/run_benchmark.py" --config "$here/config.yaml" "$@"
+"$python" -B -u "$scripts/benchmark_model/run_benchmark.py" --config "$here/config.yaml" --output-dir "$run" "$@"
 "$python" -B "$scripts/benchmark_model/geometric_filter.py" "$run" --model rfd4 --workers 1
-"$python" -B "$scripts/benchmark_model/export_final.py" --run "$run" --destination "$final"
-"$python" -B "$scripts/benchmark_model/export_final.py" --run "$run" --destination "${final}_filtered" --filtered
+"$python" -B "$scripts/benchmark_model/export_final.py" --run "$run"
+"$python" -B "$scripts/benchmark_model/export_final.py" --run "$run" --filtered
+if [[ "${FRAGSTITCH_ALLOW_FINAL_PUBLISH:-0}" == "1" ]]; then
+  "$python" -B "$scripts/benchmark_model/export_final.py" --run "$run" --destination "$final" --allow-final-publish
+  "$python" -B "$scripts/benchmark_model/export_final.py" --run "$run" --destination "${final}_filtered" --filtered --allow-final-publish
+else
+  echo "[info] Review exports written under $run/results/review. Set FRAGSTITCH_ALLOW_FINAL_PUBLISH=1 after explicit authorization to publish to final/."
+fi

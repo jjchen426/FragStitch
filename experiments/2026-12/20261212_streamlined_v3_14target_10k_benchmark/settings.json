@@ -26,12 +26,14 @@
       "seed": 42,
       "include_raw_reference": true
     },
+    "upstream_backbone_admission": "full_070=True",
     "structure_prediction": {
       "method": "AlphaFold3",
       "seeds": [42, 43, 44],
       "samples_per_seed": 5,
-      "hit_criteria": "full_070=True, pLDDT>70, ipTM>0.70, bbRMSD<2.5A",
-      "strict_criteria": "Hit and max(|dphi|, |dpsi|)<60deg"
+      "hit_criteria": "pLDDT>70, ipTM>0.70, bbRMSD<2.5A",
+      "strict_criteria": "Hit and max(|dphi|, |dpsi|)<60deg",
+      "predicted_clash_reporting": "pred_full_070 recorded separately (does not gate Hit)"
     }
   },
   "archive_status": "pending_completion_and_authorization",

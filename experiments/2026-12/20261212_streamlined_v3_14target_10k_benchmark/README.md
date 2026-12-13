@@ -3,7 +3,7 @@
 - **实验 ID**：`20261212_streamlined_v3_14target_10k_benchmark`
 - **状态**：`active`（进行中；Phase 0 全 28 靶 `ProteinMPNN + Raw + 15-模型 AF3` 运行仍在旧仓稳定执行，待跑完后正式交接与归档）
 - **历史来源**：`AFscreening@84a4879aa6d0461c27bd4cf241e4da4bae346766`（路径 `method_development/rfdscreening/fragment_stitch/experiments/20261212_streamlined_v3_14target_10k_benchmark/`）；核心引擎提交 `c25ccb466bba59552f391ef09a84e0dddbfe3e26`（分支 `refactor/streamlined-pipeline`）。
-- **人工配置与入口**：[settings.json](settings.json) · [new14_manifest.json](new14_manifest.json) · [GOAL_LOG.md](GOAL_LOG.md) · [call.sh](call.sh)
+- **人工配置与入口**：[settings.json](settings.json) · [new14_manifest.json](new14_manifest.json)（历史来源快照，含 `47` 处旧仓数据绝对路径，在新仓独立复跑前须先做路径适配）· [GOAL_LOG.md](GOAL_LOG.md) · [call.sh](call.sh)
 - **新运行目录规范**：后续在 `FragStitch` 启动的独立运行写入 `runs/2026-12/20261212_streamlined_v3_14target_10k_benchmark/<R>/`（`<R>` 为 `r001`、`r002` 等）。
 
 ## 一、研究问题与受控对照条件

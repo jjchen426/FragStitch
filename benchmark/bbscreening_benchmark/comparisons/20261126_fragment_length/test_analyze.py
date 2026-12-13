@@ -12,14 +12,14 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[3]
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(REPO_ROOT / "benchmark/bbscreening_benchmark/scripts/benchmark_model"))
+sys.path.insert(0, str(REPO_ROOT / "benchmark/bbscreening_benchmark/scripts/final_analysis"))
 sys.path.insert(0, str(REPO_ROOT / "engine/src"))
-sys.path.insert(0, str(REPO_ROOT / "src"))
 
 import analysis  # noqa: E402
 import analyze  # noqa: E402
 import benchmark_common as common  # noqa: E402
 import compact_rmsd  # noqa: E402
-import fragment_stitch_v3.stitch.geometry as fs_geom  # noqa: E402
+import geometry_quality as fs_geom  # noqa: E402
 
 
 def test_interior_offsets():
