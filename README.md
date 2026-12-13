@@ -38,13 +38,17 @@ git -C FragStitch submodule update --init --recursive
 
 ## 环境与常用入口
 
-- **Python 环境**：复用本机既有的 `foundry` 环境（`/home/junjiechen/miniforge3/envs/foundry/bin/python`）以及 `ligandmpnn` / `alphafold3` 专用环境，不在仓库内保存虚拟环境或机器私有配置。
+- **Python 环境**：复用本机既有的 `foundry` 环境（`/home/junjiechen/miniforge3/envs/foundry/bin/python`，用于 `engine/` 与 `benchmark/tests/`）、`chembio` 环境（`/home/junjiechen/miniforge3/envs/chembio/bin/python`，用于 `benchmark/bbscreening_benchmark/`），以及 `ligandmpnn` / `alphafold3` 专用环境，不在仓库内保存虚拟环境或机器私有配置。
 - **引擎离线单测**：
   ```bash
   PYTHONPATH=engine/src /home/junjiechen/miniforge3/envs/foundry/bin/python -m unittest discover -s engine/tests -p "test_*.py"
   ```
+- **拼接共用审计单测**：
+  ```bash
+  PYTHONPATH=engine/src:benchmark /home/junjiechen/miniforge3/envs/foundry/bin/python -m unittest discover -s benchmark/tests -p "test_*.py"
+  ```
 - **基准公共单测**：
   ```bash
-  /home/junjiechen/miniforge3/envs/foundry/bin/python -m unittest discover -s benchmark/bbscreening_benchmark/scripts/tests -p "test_*.py"
+  /home/junjiechen/miniforge3/envs/chembio/bin/python -m unittest discover -s benchmark/bbscreening_benchmark/scripts/tests -p "test_*.py"
   ```
 - **实验检索与日常导航**：见 [INDEX.md](INDEX.md)。
