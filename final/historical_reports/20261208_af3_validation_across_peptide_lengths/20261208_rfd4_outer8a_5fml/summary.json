@@ -1,0 +1,132 @@
+{
+  "completed_utc": "2026-12-08T14:03:00.479916+00:00",
+  "wall_seconds": 1932.14,
+  "gpu_hours_actual": 2.361,
+  "pdb": "5fml",
+  "n_outer_hotspots": 22,
+  "readable_files": 2200,
+  "expected_files": 2200,
+  "bad_backbone_files": 0,
+  "clash_070_files": 90,
+  "clean_070_pct": 95.91,
+  "disk_MiB": 244.95,
+  "shards": [
+    {
+      "job_id": "5fml_outer_s00",
+      "pdb": "5fml",
+      "shard": 0,
+      "gpu": 1,
+      "seed": 1542,
+      "batch_size": 20,
+      "n_hotspots": 4,
+      "hotspot_ids": [
+        "A10",
+        "A11",
+        "A13",
+        "A16"
+      ],
+      "expected_files": 400,
+      "exit_code": 0,
+      "wall_seconds": 1545.19,
+      "disk_MiB": 44.46,
+      "readable_files": 400,
+      "bad_backbone_files": 0,
+      "clash_070_files": 9,
+      "clean_070_pct": 97.75
+    },
+    {
+      "job_id": "5fml_outer_s01",
+      "pdb": "5fml",
+      "shard": 1,
+      "gpu": 2,
+      "seed": 1543,
+      "batch_size": 20,
+      "n_hotspots": 4,
+      "hotspot_ids": [
+        "A44",
+        "A46",
+        "A54",
+        "A65"
+      ],
+      "expected_files": 400,
+      "exit_code": 0,
+      "wall_seconds": 1551.5,
+      "disk_MiB": 44.6,
+      "readable_files": 400,
+      "bad_backbone_files": 0,
+      "clash_070_files": 26,
+      "clean_070_pct": 93.5
+    },
+    {
+      "job_id": "5fml_outer_s02",
+      "pdb": "5fml",
+      "shard": 2,
+      "gpu": 3,
+      "seed": 1544,
+      "batch_size": 20,
+      "n_hotspots": 5,
+      "hotspot_ids": [
+        "A72",
+        "A75",
+        "A76",
+        "A78",
+        "A79"
+      ],
+      "expected_files": 500,
+      "exit_code": 0,
+      "wall_seconds": 1914.65,
+      "disk_MiB": 55.66,
+      "readable_files": 500,
+      "bad_backbone_files": 0,
+      "clash_070_files": 16,
+      "clean_070_pct": 96.8
+    },
+    {
+      "job_id": "5fml_outer_s03",
+      "pdb": "5fml",
+      "shard": 3,
+      "gpu": 4,
+      "seed": 1545,
+      "batch_size": 20,
+      "n_hotspots": 4,
+      "hotspot_ids": [
+        "A86",
+        "A92",
+        "A95",
+        "A101"
+      ],
+      "expected_files": 400,
+      "exit_code": 0,
+      "wall_seconds": 1562.7,
+      "disk_MiB": 44.52,
+      "readable_files": 400,
+      "bad_backbone_files": 0,
+      "clash_070_files": 17,
+      "clean_070_pct": 95.75
+    },
+    {
+      "job_id": "5fml_outer_s04",
+      "pdb": "5fml",
+      "shard": 4,
+      "gpu": 6,
+      "seed": 1546,
+      "batch_size": 20,
+      "n_hotspots": 5,
+      "hotspot_ids": [
+        "A111",
+        "A115",
+        "A172",
+        "A178",
+        "A179"
+      ],
+      "expected_files": 500,
+      "exit_code": 0,
+      "wall_seconds": 1927.06,
+      "disk_MiB": 55.71,
+      "readable_files": 500,
+      "bad_backbone_files": 0,
+      "clash_070_files": 22,
+      "clean_070_pct": 95.6
+    }
+  ]
+}

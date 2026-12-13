@@ -1,0 +1,152 @@
+{
+  "observed_at": "2026-12-01T03:24:51.759895+00:00",
+  "reason": "Controller exited -1; cause unconfirmed",
+  "archived_attempt": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch/trials/20261201_direct_rfd4_linear_baseline/recovery/attempt1",
+  "complete_pairs": 666,
+  "reused_pairs": 144,
+  "new_complete_pairs": 522,
+  "pending_pairs": 1755,
+  "completed_shards": 64,
+  "interrupted_shards": [
+    {
+      "pdb": "4r5i",
+      "shard": 4,
+      "gpu": 5,
+      "tag": "4r5i_s4",
+      "count": 4,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "mkllsf",
+        "mkllsy",
+        "mklltf",
+        "mkllth"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 164.14185738563538,
+      "first_input_created_utc": "2026-12-01T03:16:48.371043+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:32.512901+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 9,
+      "gpu": 6,
+      "tag": "4r5i_s9",
+      "count": 0,
+      "attempted_count": 8,
+      "completed_sequences": [],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 43.31649112701416,
+      "first_input_created_utc": "2026-12-01T03:19:03.208569+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:46.525060+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 3,
+      "gpu": 7,
+      "tag": "4r5i_s3",
+      "count": 7,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "malnap",
+        "mdlltf",
+        "melnap",
+        "mfhlty",
+        "mfylth",
+        "mhylth",
+        "mhylty"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 214.60642862319946,
+      "first_input_created_utc": "2026-12-01T03:16:15.682674+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:50.289102+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 6,
+      "gpu": 1,
+      "tag": "4r5i_s6",
+      "count": 3,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "mlylel",
+        "mlyltf",
+        "mlyltl"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 139.58158016204834,
+      "first_input_created_utc": "2026-12-01T03:17:28.955502+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:48.537082+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 8,
+      "gpu": 3,
+      "tag": "4r5i_s8",
+      "count": 0,
+      "attempted_count": 8,
+      "completed_sequences": [],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 31.396355628967285,
+      "first_input_created_utc": "2026-12-01T03:18:43.332343+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:14.728699+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 10,
+      "gpu": 4,
+      "tag": "4r5i_s10",
+      "count": 0,
+      "attempted_count": 8,
+      "completed_sequences": [],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 30.408344745635986,
+      "first_input_created_utc": "2026-12-01T03:19:11.236660+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:41.645004+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 5,
+      "gpu": 0,
+      "tag": "4r5i_s5",
+      "count": 2,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "mkyltl",
+        "mlhlsf"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 128.84145832061768,
+      "first_input_created_utc": "2026-12-01T03:17:27.867490+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:36.708948+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 7,
+      "gpu": 2,
+      "tag": "4r5i_s7",
+      "count": 2,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "mplvkk",
+        "mplvlp"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 128.15345072746277,
+      "first_input_created_utc": "2026-12-01T03:17:40.699635+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:48.853086+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    }
+  ],
+  "completed_shard_gpu_seconds": 34307.74,
+  "interrupted_shard_gpu_seconds_lower_bound": 880.445966720581,
+  "exact_interrupted_gpu_seconds": null,
+  "prior_orchestration_seconds_lower_bound": 4407.805236577988,
+  "note": "All completed bundles retained; 8 interrupted shard end times absent. The final combined orchestration time is a lower bound. Generation/audit and frozen selections are not rerun."
+}

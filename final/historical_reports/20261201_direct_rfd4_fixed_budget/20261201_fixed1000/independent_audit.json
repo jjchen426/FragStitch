@@ -1,0 +1,168 @@
+{
+  "targets": {
+    "5gu4": {
+      "n_audited": 987,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "1czy": {
+      "n_audited": 982,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "1ywo": {
+      "n_audited": 1000,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "3obq": {
+      "n_audited": 965,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "6e5x": {
+      "n_audited": 896,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "6h7b": {
+      "n_audited": 844,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "4lzf": {
+      "n_audited": 931,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "1f47": {
+      "n_audited": 622,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "5j3q": {
+      "n_audited": 846,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "2vzg": {
+      "n_audited": 972,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "3plu": {
+      "n_audited": 961,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "2cny": {
+      "n_audited": 858,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "4r5i": {
+      "n_audited": 956,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "3emw": {
+      "n_audited": 835,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "2xcb": {
+      "n_audited": 193,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "5wfv": {
+      "n_audited": 299,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "4m5s": {
+      "n_audited": 462,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "1rxz": {
+      "n_audited": 822,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "5d94": {
+      "n_audited": 648,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "5v3r": {
+      "n_audited": 916,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "5ei3": {
+      "n_audited": 948,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "6g5g": {
+      "n_audited": 933,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    },
+    "5fml": {
+      "n_audited": 939,
+      "n_failures": 0,
+      "failures": [],
+      "n_bb_rec_below_070": 0,
+      "n_bb_intra_below_070": 0
+    }
+  },
+  "n_failures": 0,
+  "n_bb_rec_below_070": 0,
+  "n_bb_intra_below_070": 0
+}

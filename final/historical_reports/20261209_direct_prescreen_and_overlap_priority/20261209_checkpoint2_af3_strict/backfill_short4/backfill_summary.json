@@ -1,0 +1,96 @@
+{
+  "completed_utc": "2026-12-09T14:57:54.541620+00:00",
+  "engine_commit": "5244118c1abc9fcbf6a660d734777e4164e0af72",
+  "engine_dirty": false,
+  "wall_seconds": 3505.02,
+  "jobs": [
+    {
+      "task_id": "1rxz_h5",
+      "arm": "arm3a_prescreen_ov_first",
+      "stitched_candidates": 1843,
+      "full_070_passed": 1843,
+      "disp_cap_violations": 0,
+      "ctrl_pool_exact": null,
+      "strict_selected_slots": 100,
+      "code_version": null,
+      "wall_s": 349.53
+    },
+    {
+      "task_id": "1rxz_h5",
+      "arm": "control_v32",
+      "stitched_candidates": 1575,
+      "full_070_passed": 1575,
+      "disp_cap_violations": 0,
+      "ctrl_pool_exact": true,
+      "strict_selected_slots": 100,
+      "code_version": null,
+      "wall_s": 369.7
+    },
+    {
+      "task_id": "2xcb_h5",
+      "arm": "arm3a_prescreen_ov_first",
+      "stitched_candidates": 6137,
+      "full_070_passed": 6137,
+      "disp_cap_violations": 0,
+      "ctrl_pool_exact": null,
+      "strict_selected_slots": 100,
+      "code_version": null,
+      "wall_s": 422.4
+    },
+    {
+      "task_id": "2xcb_h5",
+      "arm": "control_v32",
+      "stitched_candidates": 6406,
+      "full_070_passed": 6406,
+      "disp_cap_violations": 0,
+      "ctrl_pool_exact": true,
+      "strict_selected_slots": 100,
+      "code_version": null,
+      "wall_s": 273.85
+    },
+    {
+      "task_id": "3obq_h5",
+      "arm": "arm3a_prescreen_ov_first",
+      "stitched_candidates": 8959,
+      "full_070_passed": 8959,
+      "disp_cap_violations": 0,
+      "ctrl_pool_exact": null,
+      "strict_selected_slots": 100,
+      "code_version": null,
+      "wall_s": 1320.46
+    },
+    {
+      "task_id": "3obq_h5",
+      "arm": "control_v32",
+      "stitched_candidates": 8613,
+      "full_070_passed": 8613,
+      "disp_cap_violations": 0,
+      "ctrl_pool_exact": true,
+      "strict_selected_slots": 100,
+      "code_version": null,
+      "wall_s": 926.71
+    },
+    {
+      "task_id": "5i7z_h5",
+      "arm": "arm3a_prescreen_ov_first",
+      "stitched_candidates": 8713,
+      "full_070_passed": 8713,
+      "disp_cap_violations": 0,
+      "ctrl_pool_exact": null,
+      "strict_selected_slots": 100,
+      "code_version": null,
+      "wall_s": 3230.97
+    },
+    {
+      "task_id": "5i7z_h5",
+      "arm": "control_v32",
+      "stitched_candidates": 8723,
+      "full_070_passed": 8723,
+      "disp_cap_violations": 0,
+      "ctrl_pool_exact": true,
+      "strict_selected_slots": 100,
+      "code_version": null,
+      "wall_s": 1841.22
+    }
+  ]
+}

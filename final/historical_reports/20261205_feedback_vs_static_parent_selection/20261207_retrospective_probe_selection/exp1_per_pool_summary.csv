@@ -1,0 +1,8 @@
+pool_id,pdb,unique_chains,unique_reps,r_A,window_W,window_contact_clusters,window_rmsd_clusters,ceiling_chains_2p5A,ceiling_reps_2p5A,ceiling_window_2p5A,ceiling_chains_2p0A,ceiling_reps_2p0A,ceiling_window_2p0A,A_selected,A_hits,A_highs,A_added_2p5A,A_added_2p0A,A_hc_alt,B_selected,B_hits,B_highs,B_added_2p5A,B_added_2p0A,B_hc_alt,B0_selected,B0_hits,B0_highs,B0_added_2p5A,B0_added_2p0A,delta_B_minus_A_2p5A,delta_B_minus_A_2p0A,delta_B0_minus_A_2p5A,delta_B_minus_B0_2p5A,overlap_A_B,swapped_in_B_vs_A,overlap_A_B0,swapped_in_B0_vs_A,A_new_clusters_2p5A,B_new_clusters_2p5A,B0_new_clusters_2p5A
+3plu_b,3plu,550,246,53,53,3,4,0,0,0,0,0,0,15,0,0,0,0,2,15,0,0,0,0,1,15,0,0,0,0,0,0,0,0,14,1,15,0,[],[],[]
+3plu_c,3plu,502,255,15,30,4,5,0,0,0,0,0,0,15,4,4,0,0,0,15,3,3,0,0,0,15,2,2,0,0,0,0,0,0,12,3,9,6,[],[],[]
+2cny_b,2cny,485,308,15,30,2,3,3,3,0,4,4,0,15,15,15,0,0,0,15,15,15,0,0,0,15,15,15,0,0,0,0,0,0,14,1,14,1,[],[],[]
+2cny_c,2cny,565,307,18,30,2,3,3,3,0,8,8,1,15,8,8,0,0,7,15,8,8,0,0,7,15,8,8,0,0,0,0,0,0,14,1,14,1,[],[],[]
+4lzf_e0,4lzf,705,445,68,68,2,2,4,4,0,7,7,0,15,2,2,0,0,4,15,2,2,0,0,4,15,2,2,0,0,0,0,0,0,15,0,15,0,[],[],[]
+5j3q_e0,5j3q,439,247,36,36,4,2,3,3,0,4,4,0,15,0,0,0,0,0,15,0,0,0,0,0,15,0,0,0,0,0,0,0,0,12,3,15,0,[],[],[]
+5ei3_e0,5ei3,559,274,125,125,4,3,5,5,2,6,6,2,15,4,4,1,1,2,15,4,1,2,2,2,15,4,4,1,1,1,1,0,1,10,5,15,0,[1],"[1, 2]",[1]

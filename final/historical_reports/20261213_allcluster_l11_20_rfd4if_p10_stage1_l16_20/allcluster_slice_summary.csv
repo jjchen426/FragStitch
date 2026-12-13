@@ -1,0 +1,7 @@
+slice,n_targets,v5_zero_cluster_targets,1211_zero_cluster_targets,n_common_nonzero_targets,sum_N_v5,sum_N_1211,sum_S_v5,sum_S_1211,delta_sum_S,median_delta_S,paired_W_T_L,covered_targets_v5,covered_targets_1211,pooled_rate_v5,pooled_rate_1211,common_eq_mean_rate_v5,common_eq_mean_rate_1211,common_eq_mean_delta_rate,sum_v5_uniq_pass_vs_1211_pass,sum_v5_uniq_pass_vs_1211_all,sum_1211_uniq_pass_vs_v5_pass,sum_1211_uniq_pass_vs_v5_all,v5_size_top3_sum,v5_rand_top3_sum,v5_oracle_top3_sum,v5_size_top10_sum,v5_rand_top10_sum,v5_oracle_top10_sum,1211_size_top3_sum,1211_rand_top3_sum,1211_oracle_top3_sum,1211_size_top10_sum,1211_rand_top10_sum,1211_oracle_top10_sum
+ALL_INCLUDED,7,1,3,4,109,34,8,6,2,0.0,2W/4T/1L,3,2,0.0734,0.1765,0.0956,0.1889,-0.0933,5,3,3,0,2,1.15,7,6,3.82,8,2,2.27,4,6,6.0,6
+L16-20,7,1,3,4,109,34,8,6,2,0.0,2W/4T/1L,3,2,0.0734,0.1765,0.0956,0.1889,-0.0933,5,3,3,0,2,1.15,7,6,3.82,8,2,2.27,4,6,6.0,6
+L16-20_DEV14,4,0,1,3,82,29,6,5,1,0.0,1W/2T/1L,2,1,0.0732,0.1724,0.0923,0.1852,-0.0928,4,2,3,0,1,0.83,5,4,2.77,6,1,1.67,3,5,5.0,5
+L16-20_NEW14,3,1,2,1,27,5,2,1,1,0.0,1W/2T/0L,1,1,0.0741,0.2,0.1053,0.2,-0.0947,1,1,0,0,1,0.32,2,2,1.05,2,1,0.6,1,1,1.0,1
+ALL_DEV14,4,0,1,3,82,29,6,5,1,0.0,1W/2T/1L,2,1,0.0732,0.1724,0.0923,0.1852,-0.0928,4,2,3,0,1,0.83,5,4,2.77,6,1,1.67,3,5,5.0,5
+ALL_NEW14,3,1,2,1,27,5,2,1,1,0.0,1W/2T/0L,1,1,0.0741,0.2,0.1053,0.2,-0.0947,1,1,0,0,1,0.32,2,2,1.05,2,1,0.6,1,1,1.0,1

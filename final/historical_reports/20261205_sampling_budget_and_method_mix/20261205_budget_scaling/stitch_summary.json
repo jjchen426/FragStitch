@@ -1,0 +1,99 @@
+{
+  "generated_utc": "2026-12-05T01:39:43.856000+00:00",
+  "budgets": [
+    200
+  ],
+  "wall_seconds": 3267.01,
+  "results": [
+    {
+      "pdb": "1ywo",
+      "budget_h": 200,
+      "input_fragments": 2600,
+      "logical_candidates": 7558,
+      "unique_representatives": 728,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 21.99,
+        "stitch": 160.55,
+        "score": 549.1
+      },
+      "disk_MiB": 15.46,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "3obq",
+      "budget_h": 200,
+      "input_fragments": 3200,
+      "logical_candidates": 8444,
+      "unique_representatives": 1233,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 52.56,
+        "stitch": 182.89,
+        "score": 478.55
+      },
+      "disk_MiB": 18.16,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4m5s",
+      "budget_h": 200,
+      "input_fragments": 3600,
+      "logical_candidates": 3643,
+      "unique_representatives": 1196,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 41.65,
+        "stitch": 298.8,
+        "score": 633.54
+      },
+      "disk_MiB": 13.55,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "6h7b",
+      "budget_h": 200,
+      "input_fragments": 3800,
+      "logical_candidates": 412,
+      "unique_representatives": 304,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 41.52,
+        "stitch": 217.65,
+        "score": 19.6
+      },
+      "disk_MiB": 9.06,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4lzf",
+      "budget_h": 200,
+      "input_fragments": 3600,
+      "logical_candidates": 1240,
+      "unique_representatives": 961,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 37.95,
+        "stitch": 167.57,
+        "score": 43.15
+      },
+      "disk_MiB": 9.99,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5ei3",
+      "budget_h": 200,
+      "input_fragments": 3800,
+      "logical_candidates": 160,
+      "unique_representatives": 139,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 75.8,
+        "stitch": 232.92,
+        "score": 7.91
+      },
+      "disk_MiB": 8.95,
+      "resumed_skipped": false
+    }
+  ]
+}

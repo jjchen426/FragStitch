@@ -1,0 +1,9 @@
+pool_id,pdb,auxiliary,length,full_pool_records,unique_pool_sequences,selected_round1,complete_15_model_caches,missing_first_round_af3,verified_input_caches,cached_models_checked,productive_parents,legal_novel_chains,distinct_novel_child_sequences,independent_novel_clusters,newly_sampled_novel_pose_chains,evaluated_actions,allocated_actions,exhausted_directions,directions_with_unassessed,strict_070_violations,qualifies_for_pilot,original_anchor_consensus_parents,single_primary_eligible_parents,rank_flip_rows,top7_flip_rows,end_flip_rows,leave_one_seed_rows,wall_seconds
+3plu_b,3plu,False,18,87,70,15,0,15,0,0,15,550,246,13,18,3840,3840,0,30,0,True,0,0,0,0,0,0,346.17490524612367
+3plu_c,3plu,False,18,54,50,15,0,15,0,0,15,502,255,18,19,3840,3840,0,30,0,True,0,0,0,0,0,0,383.3354971203953
+2cny_b,2cny,False,19,855,647,15,0,15,0,0,15,485,308,5,0,3840,3840,0,16,0,True,0,0,0,0,0,0,1184.1031215954572
+2cny_c,2cny,False,19,845,663,15,2,13,2,30,15,565,307,6,0,3840,3840,0,16,0,True,2,2,0,0,1,6,1967.93326757662
+4lzf_e0,4lzf,False,12,1212,918,15,15,0,15,225,15,705,445,17,3,3840,3840,0,30,0,True,1,1,0,0,0,45,402.3478124216199
+5j3q_e0,5j3q,False,14,406,302,15,15,0,15,225,15,439,247,8,0,3840,3840,0,30,0,True,0,0,12,2,0,45,457.8303756080568
+5ei3_e0,5ei3,False,14,157,132,15,15,0,15,225,15,559,274,11,10,3840,3840,0,30,0,True,5,6,8,0,1,45,508.5533515755087
+2cny_a,2cny,True,19,217,190,15,14,1,14,210,15,439,167,2,0,3840,3840,0,16,0,True,12,12,15,2,0,42,1035.9931049756706

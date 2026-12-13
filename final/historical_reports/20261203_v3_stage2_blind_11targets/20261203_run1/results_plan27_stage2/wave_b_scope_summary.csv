@@ -1,0 +1,4 @@
+arm,scope,n_targets,requested_slots,selected_slots,complete_entries,incomplete_entries,hit_count,high_count,hit_clusters_2p5A,conf_pass_count,conf_pass_wrong_pose_count,full_070_violations,nonempty_targets,hit_targets,hit_at_k_pct,high_at_k_pct
+plan27_stage2_s0__sbb_soft_top100,L<=20,11,1100,861,861,0,350,254,23,482,132,0,11,10,31.818181818181817,23.09090909090909
+plan27_stage2_s0__sbb_soft_top100,L<=15,9,900,828,828,0,349,254,22,481,132,0,9,9,38.77777777777778,28.22222222222222
+plan27_stage2_s0__sbb_soft_top100,L16-20,2,200,33,33,0,1,0,1,1,0,0,2,1,0.5,0.0

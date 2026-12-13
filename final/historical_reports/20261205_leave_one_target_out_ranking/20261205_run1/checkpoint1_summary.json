@@ -1,0 +1,172 @@
+{
+  "completed_utc": "2026-12-05T11:47:22.746546+00:00",
+  "elapsed_seconds": 59.148,
+  "workers": 16,
+  "family_count": 23,
+  "family_links": 0,
+  "training_samples": 4122,
+  "full_pool_candidates": 40264,
+  "union_designs": 1678,
+  "union_prediction_jobs": 1668,
+  "union_archived_input_unavailable": 314,
+  "historical_label_mismatches": 0,
+  "af3_budget": {
+    "v3_if_run_alone": 154,
+    "direct_if_run_alone": 226,
+    "shared_missing": 0,
+    "v3_exclusive": 154,
+    "direct_exclusive": 226,
+    "both_unique": 380
+  },
+  "historical_summary": [
+    {
+      "route": "v3",
+      "bucket": "core_6_15",
+      "targets": 19,
+      "old_p20": 0.47631578947368425,
+      "new_p20": 0.3342105263157895,
+      "delta_p20": -0.14210526315789473,
+      "p20_wins": 3,
+      "p20_ties": 3,
+      "p20_losses": 13,
+      "old_poses": 42,
+      "new_poses": 47,
+      "pose_wins": 8,
+      "pose_ties": 6,
+      "pose_losses": 5
+    },
+    {
+      "route": "v3",
+      "bucket": "long_16_20",
+      "targets": 4,
+      "old_p20": 0.225,
+      "new_p20": 0.21250000000000002,
+      "delta_p20": -0.012499999999999983,
+      "p20_wins": 0,
+      "p20_ties": 3,
+      "p20_losses": 1,
+      "old_poses": 4,
+      "new_poses": 6,
+      "pose_wins": 1,
+      "pose_ties": 3,
+      "pose_losses": 0
+    },
+    {
+      "route": "v3",
+      "bucket": "all_6_20",
+      "targets": 23,
+      "old_p20": 0.43260869565217397,
+      "new_p20": 0.3130434782608696,
+      "delta_p20": -0.11956521739130435,
+      "p20_wins": 3,
+      "p20_ties": 6,
+      "p20_losses": 14,
+      "old_poses": 46,
+      "new_poses": 53,
+      "pose_wins": 9,
+      "pose_ties": 9,
+      "pose_losses": 5
+    },
+    {
+      "route": "direct",
+      "bucket": "core_6_15",
+      "targets": 19,
+      "old_p20": 0.5026315789473684,
+      "new_p20": 0.5421052631578948,
+      "delta_p20": 0.03947368421052631,
+      "p20_wins": 12,
+      "p20_ties": 1,
+      "p20_losses": 6,
+      "old_poses": 51,
+      "new_poses": 65,
+      "pose_wins": 12,
+      "pose_ties": 2,
+      "pose_losses": 5
+    },
+    {
+      "route": "direct",
+      "bucket": "long_16_20",
+      "targets": 4,
+      "old_p20": 0.5125,
+      "new_p20": 0.5875,
+      "delta_p20": 0.07500000000000002,
+      "p20_wins": 2,
+      "p20_ties": 0,
+      "p20_losses": 2,
+      "old_poses": 16,
+      "new_poses": 18,
+      "pose_wins": 3,
+      "pose_ties": 0,
+      "pose_losses": 1
+    },
+    {
+      "route": "direct",
+      "bucket": "all_6_20",
+      "targets": 23,
+      "old_p20": 0.5043478260869565,
+      "new_p20": 0.55,
+      "delta_p20": 0.04565217391304348,
+      "p20_wins": 14,
+      "p20_ties": 1,
+      "p20_losses": 8,
+      "old_poses": 67,
+      "new_poses": 83,
+      "pose_wins": 15,
+      "pose_ties": 2,
+      "pose_losses": 6
+    }
+  ],
+  "gpu_predictions": 0,
+  "disk_bytes": 56217904,
+  "baseline_hit_mismatch_units": 0,
+  "baseline_pose_mismatches": [
+    {
+      "pdb": "4lzf",
+      "route": "direct",
+      "baseline_old_hits": 6,
+      "current_old_hits": 6,
+      "baseline_old_final_poses": 5,
+      "current_old_final_poses": 6,
+      "delta_old_hits": 0,
+      "delta_old_final_poses": 1
+    }
+  ],
+  "coefficient_medians": {
+    "contact_pep_res_frac": -0.06395801887255681,
+    "backbone_geom_outlier_frac": -0.253066979572263,
+    "clashes_per_residue": -0.15446488530472174
+  },
+  "selected_regularizations": {
+    "0.01": 0,
+    "0.1": 23,
+    "1.0": 0
+  },
+  "full_pool_rankings": {
+    "v3": {
+      "new_selected": 425,
+      "new_known_hits": 75,
+      "new_known_nonhits": 196,
+      "new_missing_labels": 154,
+      "new_outside_old100_count": 265,
+      "new_outside_old100_known_hits": 30,
+      "shared_count": 70,
+      "new_only_count": 355,
+      "quota": 460,
+      "pool_unique": 17892
+    },
+    "direct": {
+      "new_selected": 460,
+      "new_known_hits": 142,
+      "new_known_nonhits": 92,
+      "new_missing_labels": 226,
+      "new_outside_old100_count": 358,
+      "new_outside_old100_known_hits": 78,
+      "shared_count": 22,
+      "new_only_count": 438,
+      "quota": 460,
+      "pool_unique": 22372
+    }
+  },
+  "timing_scope": "final cache audit and report recovery; features/models reused",
+  "tests_passed": 19
+}

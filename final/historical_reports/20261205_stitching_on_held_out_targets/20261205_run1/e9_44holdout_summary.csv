@@ -1,0 +1,45 @@
+pdb,priority_12_famous,priority_12_alias,intra_family_transfer_flag,stage_batch,length_bucket,plan05_ledger,native_peptide_length,observed_interface_peptide_count,receptor_length_full,receptor_length_cropped,multi_segment_crop,H_t,existing_8mer_fragments,expected_100H_budget,rfd4_recommended_batch_size,est_direct_rfd4_1gpu_hours,dpep_af3_receptor_json_present,direct_rfd4_3tip_hotspot_ok,direct_rfd4_3tip_hotspot_note,target_uniprot,cath_ids,target_name
+1v1t,False,,,Batch4_L5_EdgeCase,L5,L5_shorter_than_8mer,5,5,162,76,False,13,1300,1300,20,0.31,True,True,ok_3_hydrophobic_tip,O00560,2.30.42.10,SYNTENIN 1
+2hpl,False,,,Batch4_L5_EdgeCase,L5,L5_shorter_than_8mer,5,5,100,100,False,13,1300,1300,20,0.44,True,False,No observed contacting historical TIP atom for 2hpl:A40,Q9JI78,1.20.58.2190,PNGase
+5e33,False,,,Batch4_L5_EdgeCase,L5,L5_shorter_than_8mer,5,5,725,264,True,24,2400,2400,20,4.32,True,True,ok_3_hydrophobic_tip,Q9NY33,3.30.540.30; 3.30.70.2600,Dipeptidyl peptidase 3
+5onp,False,,,Batch4_L5_EdgeCase,L5,L5_shorter_than_8mer,5,5,316,316,False,20,2000,2000,10,5.83,True,True,ok_3_hydrophobic_tip,P43133,1.10.390.10; 3.10.170.10,Thermolysin
+2ymt,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,6,6,122,122,False,18,1800,1800,20,0.84,True,True,ok_3_hydrophobic_tip,O75843,2.60.40.1230,AP-1 COMPLEX SUBUNIT GAMMA-LIKE 2
+3emh,True,WDR5,,Batch1_Priority12_Famous,L6-11,L6_15_primary,6,6,300,300,False,23,2300,2300,10,6.11,True,True,ok_3_hydrophobic_tip,P61964,2.130.10.10,WD repeat-containing protein 5
+4fii,True,PAK4,,Batch1_Priority12_Famous,L6-11,L6_15_primary,6,6,292,292,False,23,2300,2300,10,5.8,True,True,ok_3_hydrophobic_tip,O96013,1.10.510.10; 3.30.200.20,Serine/threonine-protein kinase PAK 4
+5njc,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,6,6,479,330,False,21,2100,2100,10,6.69,True,True,ok_3_hydrophobic_tip,P0AGG8,,Metalloprotease TldD
+3agy,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,7,7,176,79,False,16,1600,1600,20,0.41,True,True,ok_3_hydrophobic_tip,P25685,2.60.260.20,DnaJ homolog subfamily B member 1
+3s9c,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,7,6,234,234,False,28,2800,2800,20,4.09,True,False,No observed contacting historical TIP atom for 3s9c:A154,P18965,2.40.10.10,Vipera russelli proteinase RVV-V gamma
+3shb,True,UHRF1,,Batch1_Priority12_Famous,L6-11,L6_15_primary,7,6,67,67,False,19,1900,1900,20,0.4,True,True,ok_3_hydrophobic_tip,Q96T88,3.30.40.10,E3 ubiquitin-protein ligase UHRF1
+4qbr,True,DNMT3A,,Batch1_Priority12_Famous,L6-11,L6_15_primary,7,7,136,77,False,21,2100,2100,20,0.52,True,True,ok_3_hydrophobic_tip,Q9Y6K1,,DNA (cytosine-5)-methyltransferase 3A
+5i7z,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,7,7,96,96,False,16,1600,1600,20,0.53,True,True,ok_3_hydrophobic_tip,O97111,2.30.42.10,LD29223p
+5lyn,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,7,7,133,133,False,16,1600,1600,20,0.87,True,True,ok_3_hydrophobic_tip,Q12118,1.25.40.10,Small glutamine-rich tetratricopeptide repeat-containing protein 2
+1jd5,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,8,7,105,105,False,18,1800,1800,20,0.69,True,True,ok_3_hydrophobic_tip,Q24306,1.10.1170.10,APOPTOSIS 1 INHIBITOR
+1t74,True,AR,,Batch1_Priority12_Famous,L6-11,L6_15_primary,8,6,249,249,False,14,1400,1400,20,2.31,True,True,ok_3_hydrophobic_tip,O97775,1.10.565.10,Androgen receptor
+1w80,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,8,7,248,135,False,14,1400,1400,20,0.79,True,False,"Expected three hydrophobic hotspots for 1w80, found 2",P17427,2.60.40.1230; 3.30.310.10,ADAPTER-RELATED PROTEIN COMPLEX 2 ALPHA 2 SUBUNIT
+3r42,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,8,8,156,87,False,17,1700,1700,20,0.5,True,True,ok_3_hydrophobic_tip,P25604,3.10.110.10,Suppressor protein STP22 of temperature-sensitive alpha-factor receptor and arginine permease
+4nxr,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,8,8,94,94,False,18,1800,1800,20,0.59,True,False,No observed contacting historical TIP atom for 4nxr:A22,Q13009,2.30.42.10,T-lymphoma invasion and metastasis-inducing protein 1
+1lb6,True,TRAF6,,Batch1_Priority12_Famous,L6-11,L6_15_primary,9,9,155,155,False,19,1900,1900,20,1.36,True,True,ok_3_hydrophobic_tip,Q9Y4K3,2.60.210.10,TNF receptor-associated factor 6
+3i5r,True,PI3K,,Batch1_Priority12_Famous,L6-11,L6_15_primary,9,8,81,81,False,15,1500,1500,20,0.41,True,True,ok_3_hydrophobic_tip,P27986,2.30.30.40,Phosphatidylinositol 3-kinase regulatory subunit alpha
+4bt9,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,9,9,236,236,False,12,1200,1200,20,1.81,True,True,ok_3_hydrophobic_tip,P13674,1.25.40.10; 6.10.140.1460,PROLYL 4-HYDROXYLASE SUBUNIT ALPHA-1
+4pge,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,9,9,274,180,False,34,3400,3400,20,3.16,True,True,ok_3_hydrophobic_tip,P01901,2.60.40.10; 3.30.500.10,"H-2 class I histocompatibility antigen, K-B alpha chain"
+5dai,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,9,8,247,247,False,22,2200,2200,20,3.61,True,True,ok_3_hydrophobic_tip,Q5JF32,3.70.10.10,DNA polymerase sliding clamp 1
+2fka,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,10,6,128,77,False,12,1200,1200,20,0.31,True,False,No observed contacting historical TIP atom for 2fka:A105,P0A2D5,3.40.50.2300,Chemotaxis protein cheY
+2o9v,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,10,10,67,67,False,12,1200,1200,20,0.27,True,True,ok_3_hydrophobic_tip,Q9BX66,2.30.30.40,Ponsin
+5huw,True,Importin-a1,,Batch1_Priority12_Famous,L6-11,L6_15_primary,10,10,423,291,False,27,2700,2700,10,6.95,True,True,ok_3_hydrophobic_tip,P52293,1.25.10.10,Importin subunit alpha-1
+5nqv,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,10,9,180,119,False,21,2100,2100,20,1.0,True,True,ok_3_hydrophobic_tip,Q94AI7,,Protein TOPLESS
+6b27,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,10,9,118,58,False,13,1300,1300,20,0.25,True,True,ok_3_hydrophobic_tip,Q6ZMT1,2.30.30.40,SH3 and cysteine-rich domain-containing protein 2
+1r17,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,11,11,321,321,False,37,3700,3700,10,11.51,True,True,ok_3_hydrophobic_tip,Q9KI13,2.60.40.1280; 2.60.40.1290,fibrinogen-binding protein SdrG
+2qos,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,11,11,173,173,False,26,2600,2600,20,2.3,True,True,ok_3_hydrophobic_tip,P07360,2.40.128.20,"Complement component 8, gamma polypeptide"
+3g2s,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,11,9,146,121,False,17,1700,1700,20,0.84,True,True,ok_3_hydrophobic_tip,Q9UJY5,1.25.40.90,ADP-ribosylation factor-binding protein GGA1
+4xc2,True,GABARAP,intra_family_ATG8_transfer_with_dev_5d94_LC3B,Batch1_Priority12_Famous,L6-11,L6_15_primary,11,11,116,116,False,24,2400,2400,20,1.11,True,False,No observed contacting historical TIP atom for 4xc2:A49,O95166,3.10.20.90,GABA(A) receptor-associated protein
+5crw,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,11,9,242,88,False,14,1400,1400,20,0.44,True,False,No observed contacting historical TIP atom for 5crw:A15,P55059,3.40.30.10,Protein disulfide-isomerase
+5xhz,False,,,Batch2_Remaining_L6_15,L6-11,L6_15_primary,11,11,60,60,False,20,2000,2000,20,0.4,True,True,ok_3_hydrophobic_tip,Q8R550,2.30.30.40,SH3 domain-containing kinase-binding protein 1
+2cch,True,Cyclin A2,,Batch1_Priority12_Famous,L12-15,L6_15_primary,12,12,260,260,False,17,1700,1700,20,3.13,True,True,ok_3_hydrophobic_tip,P20248,1.10.472.10,CYCLIN A2
+4j2c,False,,,Batch2_Remaining_L6_15,L12-15,L6_15_primary,12,9,108,108,False,18,1800,1800,20,0.76,True,True,ok_3_hydrophobic_tip,O43752,1.20.58.90,Syntaxin-6
+2v8c,False,,,Batch2_Remaining_L6_15,L12-15,L6_15_primary,13,13,139,139,False,13,1300,1300,20,0.82,True,True,ok_3_hydrophobic_tip,Q9JJV2,3.30.450.30,PROFILIN-2
+4lk9,True,KAT6A,,Batch1_Priority12_Famous,L12-15,L6_15_primary,13,11,126,126,False,27,2700,2700,20,1.45,True,True,ok_3_hydrophobic_tip,Q92794,3.30.40.10,Histone acetyltransferase KAT6A
+4oyk,True,RNF31,,Batch1_Priority12_Famous,L12-15,L6_15_primary,13,9,173,116,False,17,1700,1700,20,0.81,True,True,ok_3_hydrophobic_tip,Q96EP0,1.20.58.2190,E3 ubiquitin-protein ligase RNF31
+4uqy,False,,,Batch2_Remaining_L6_15,L12-15,L6_15_primary,13,13,257,257,False,28,2800,2800,20,5.08,True,True,ok_3_hydrophobic_tip,Q9I746,1.25.40.10,HSIE1
+3h1z,False,,,Batch2_Remaining_L6_15,L12-15,L6_15_primary,15,14,233,121,False,23,2300,2300,20,1.19,True,True,ok_3_hydrophobic_tip,P62944,2.60.40.1150; 3.30.310.10,AP-2 complex subunit beta-1
+4dg3,False,,,Batch3_L16_20_Ledger,L16-20,L16_20_separate_ledger,19,15,337,311,False,35,3500,3500,10,10.76,True,True,ok_3_hydrophobic_tip,P05132,1.10.510.10; 3.30.200.20,cAMP-dependent protein kinase catalytic subunit alpha
+2xpn,False,,,Batch3_L16_20_Ledger,L16-20,L16_20_separate_ledger,20,15,138,89,False,23,2300,2300,20,0.83,True,False,No observed contacting historical TIP atom for 2xpn:A111,Q8SUS7,1.20.930.10,IWS1

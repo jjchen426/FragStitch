@@ -1,0 +1,844 @@
+{
+  "generated_utc": "2026-12-05T01:08:45.817635+00:00",
+  "n_targets": 44,
+  "wall_seconds": 18847.07,
+  "strict_070_violations_total": 0,
+  "targets": [
+    {
+      "pdb": "1v1t",
+      "native_peptide_length": 5,
+      "length_bucket": "L5",
+      "plan05_ledger": "L5_shorter_than_8mer",
+      "intra_family_transfer_flag": "",
+      "H_t": 13,
+      "input_8mer_fragments": 1300,
+      "logical_candidates": 8348,
+      "unique_representatives": 2130,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 14.28,
+        "stitch": 67.15,
+        "score": 155.95
+      },
+      "disk_MiB": 13.41,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "2hpl",
+      "native_peptide_length": 5,
+      "length_bucket": "L5",
+      "plan05_ledger": "L5_shorter_than_8mer",
+      "intra_family_transfer_flag": "",
+      "H_t": 13,
+      "input_8mer_fragments": 1300,
+      "logical_candidates": 7113,
+      "unique_representatives": 1455,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 17.58,
+        "stitch": 69.05,
+        "score": 91.41
+      },
+      "disk_MiB": 12.01,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5e33",
+      "native_peptide_length": 5,
+      "length_bucket": "L5",
+      "plan05_ledger": "L5_shorter_than_8mer",
+      "intra_family_transfer_flag": "",
+      "H_t": 24,
+      "input_8mer_fragments": 2400,
+      "logical_candidates": 8947,
+      "unique_representatives": 573,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 73.58,
+        "stitch": 151.09,
+        "score": 817.31
+      },
+      "disk_MiB": 16.56,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5onp",
+      "native_peptide_length": 5,
+      "length_bucket": "L5",
+      "plan05_ledger": "L5_shorter_than_8mer",
+      "intra_family_transfer_flag": "",
+      "H_t": 20,
+      "input_8mer_fragments": 2000,
+      "logical_candidates": 8726,
+      "unique_representatives": 912,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 73.91,
+        "stitch": 142.74,
+        "score": 555.56
+      },
+      "disk_MiB": 15.8,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "2ymt",
+      "native_peptide_length": 6,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 18,
+      "input_8mer_fragments": 1800,
+      "logical_candidates": 8400,
+      "unique_representatives": 1314,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 26.73,
+        "stitch": 80.95,
+        "score": 292.51
+      },
+      "disk_MiB": 14.71,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "3emh",
+      "native_peptide_length": 6,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 23,
+      "input_8mer_fragments": 2300,
+      "logical_candidates": 7806,
+      "unique_representatives": 2328,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 75.31,
+        "stitch": 89.81,
+        "score": 443.54
+      },
+      "disk_MiB": 15.56,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4fii",
+      "native_peptide_length": 6,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 23,
+      "input_8mer_fragments": 2300,
+      "logical_candidates": 8130,
+      "unique_representatives": 2066,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 74.67,
+        "stitch": 109.82,
+        "score": 283.2
+      },
+      "disk_MiB": 15.8,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5njc",
+      "native_peptide_length": 6,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 21,
+      "input_8mer_fragments": 2100,
+      "logical_candidates": 8966,
+      "unique_representatives": 1205,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 72.21,
+        "stitch": 102.11,
+        "score": 631.68
+      },
+      "disk_MiB": 15.97,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "3agy",
+      "native_peptide_length": 7,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 16,
+      "input_8mer_fragments": 1600,
+      "logical_candidates": 8474,
+      "unique_representatives": 1214,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 17.44,
+        "stitch": 72.02,
+        "score": 553.6
+      },
+      "disk_MiB": 13.99,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "3s9c",
+      "native_peptide_length": 7,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 28,
+      "input_8mer_fragments": 2800,
+      "logical_candidates": 7866,
+      "unique_representatives": 2460,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 74.06,
+        "stitch": 117.3,
+        "score": 246.79
+      },
+      "disk_MiB": 16.72,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "3shb",
+      "native_peptide_length": 7,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 19,
+      "input_8mer_fragments": 1900,
+      "logical_candidates": 8228,
+      "unique_representatives": 962,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 18.64,
+        "stitch": 99.37,
+        "score": 478.95
+      },
+      "disk_MiB": 14.52,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4qbr",
+      "native_peptide_length": 7,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 21,
+      "input_8mer_fragments": 2100,
+      "logical_candidates": 8471,
+      "unique_representatives": 1482,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 22.23,
+        "stitch": 124.71,
+        "score": 666.19
+      },
+      "disk_MiB": 15.26,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5i7z",
+      "native_peptide_length": 7,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 16,
+      "input_8mer_fragments": 1600,
+      "logical_candidates": 8733,
+      "unique_representatives": 752,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 19.41,
+        "stitch": 96.14,
+        "score": 696.51
+      },
+      "disk_MiB": 14.52,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5lyn",
+      "native_peptide_length": 7,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 16,
+      "input_8mer_fragments": 1600,
+      "logical_candidates": 7855,
+      "unique_representatives": 683,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 26.46,
+        "stitch": 49.85,
+        "score": 179.96
+      },
+      "disk_MiB": 13.27,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "1jd5",
+      "native_peptide_length": 8,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 18,
+      "input_8mer_fragments": 1800,
+      "logical_candidates": 8079,
+      "unique_representatives": 1597,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 24.17,
+        "stitch": 104.11,
+        "score": 394.15
+      },
+      "disk_MiB": 14.54,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "1t74",
+      "native_peptide_length": 8,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 14,
+      "input_8mer_fragments": 1400,
+      "logical_candidates": 8318,
+      "unique_representatives": 473,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 38.97,
+        "stitch": 60.22,
+        "score": 274.93
+      },
+      "disk_MiB": 14.18,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "1w80",
+      "native_peptide_length": 8,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 14,
+      "input_8mer_fragments": 1400,
+      "logical_candidates": 6171,
+      "unique_representatives": 1585,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 23.99,
+        "stitch": 62.49,
+        "score": 83.13
+      },
+      "disk_MiB": 11.26,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "3r42",
+      "native_peptide_length": 8,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 17,
+      "input_8mer_fragments": 1700,
+      "logical_candidates": 7162,
+      "unique_representatives": 1773,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 19.55,
+        "stitch": 80.7,
+        "score": 198.88
+      },
+      "disk_MiB": 13.13,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4nxr",
+      "native_peptide_length": 8,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 18,
+      "input_8mer_fragments": 1800,
+      "logical_candidates": 8450,
+      "unique_representatives": 1779,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 22.26,
+        "stitch": 89.11,
+        "score": 521.74
+      },
+      "disk_MiB": 14.73,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "1lb6",
+      "native_peptide_length": 9,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 19,
+      "input_8mer_fragments": 1900,
+      "logical_candidates": 7960,
+      "unique_representatives": 1651,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 35.76,
+        "stitch": 193.95,
+        "score": 503.67
+      },
+      "disk_MiB": 15.01,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "3i5r",
+      "native_peptide_length": 9,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 15,
+      "input_8mer_fragments": 1500,
+      "logical_candidates": 6974,
+      "unique_representatives": 864,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 16.73,
+        "stitch": 119.71,
+        "score": 210.7
+      },
+      "disk_MiB": 12.79,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4bt9",
+      "native_peptide_length": 9,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 12,
+      "input_8mer_fragments": 1200,
+      "logical_candidates": 6801,
+      "unique_representatives": 903,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 31.84,
+        "stitch": 129.29,
+        "score": 54.21
+      },
+      "disk_MiB": 11.99,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4pge",
+      "native_peptide_length": 9,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 34,
+      "input_8mer_fragments": 3400,
+      "logical_candidates": 4514,
+      "unique_representatives": 857,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 72.26,
+        "stitch": 207.22,
+        "score": 188.81
+      },
+      "disk_MiB": 13.67,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5dai",
+      "native_peptide_length": 9,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 22,
+      "input_8mer_fragments": 2200,
+      "logical_candidates": 4322,
+      "unique_representatives": 1786,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 59.69,
+        "stitch": 187.98,
+        "score": 97.69
+      },
+      "disk_MiB": 11.2,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "2fka",
+      "native_peptide_length": 10,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 12,
+      "input_8mer_fragments": 1200,
+      "logical_candidates": 381,
+      "unique_representatives": 188,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 13.79,
+        "stitch": 157.44,
+        "score": 5.96
+      },
+      "disk_MiB": 3.3,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "2o9v",
+      "native_peptide_length": 10,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 12,
+      "input_8mer_fragments": 1200,
+      "logical_candidates": 2477,
+      "unique_representatives": 878,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 11.98,
+        "stitch": 127.8,
+        "score": 44.94
+      },
+      "disk_MiB": 6.43,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5huw",
+      "native_peptide_length": 10,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 27,
+      "input_8mer_fragments": 2700,
+      "logical_candidates": 3849,
+      "unique_representatives": 2164,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 84.02,
+        "stitch": 154.03,
+        "score": 167.16
+      },
+      "disk_MiB": 12.16,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5nqv",
+      "native_peptide_length": 10,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 21,
+      "input_8mer_fragments": 2100,
+      "logical_candidates": 3192,
+      "unique_representatives": 1113,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 31.3,
+        "stitch": 128.52,
+        "score": 67.85
+      },
+      "disk_MiB": 9.39,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "6b27",
+      "native_peptide_length": 10,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 13,
+      "input_8mer_fragments": 1300,
+      "logical_candidates": 2687,
+      "unique_representatives": 873,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 12.12,
+        "stitch": 124.84,
+        "score": 78.56
+      },
+      "disk_MiB": 6.93,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "1r17",
+      "native_peptide_length": 11,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 37,
+      "input_8mer_fragments": 3700,
+      "logical_candidates": 3730,
+      "unique_representatives": 1845,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 129.07,
+        "stitch": 286.59,
+        "score": 1451.91
+      },
+      "disk_MiB": 14.65,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "2qos",
+      "native_peptide_length": 11,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 26,
+      "input_8mer_fragments": 2600,
+      "logical_candidates": 1989,
+      "unique_representatives": 1057,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 52.59,
+        "stitch": 223.52,
+        "score": 73.19
+      },
+      "disk_MiB": 8.88,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "3g2s",
+      "native_peptide_length": 11,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 17,
+      "input_8mer_fragments": 1700,
+      "logical_candidates": 1767,
+      "unique_representatives": 488,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 25.46,
+        "stitch": 127.27,
+        "score": 65.41
+      },
+      "disk_MiB": 6.63,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4xc2",
+      "native_peptide_length": 11,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "intra_family_ATG8_transfer_with_dev_5d94_LC3B",
+      "H_t": 24,
+      "input_8mer_fragments": 2400,
+      "logical_candidates": 1469,
+      "unique_representatives": 475,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 35.59,
+        "stitch": 188.13,
+        "score": 286.43
+      },
+      "disk_MiB": 7.92,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5crw",
+      "native_peptide_length": 11,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 14,
+      "input_8mer_fragments": 1400,
+      "logical_candidates": 791,
+      "unique_representatives": 493,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 16.67,
+        "stitch": 132.99,
+        "score": 19.95
+      },
+      "disk_MiB": 4.39,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "5xhz",
+      "native_peptide_length": 11,
+      "length_bucket": "L6-11",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 20,
+      "input_8mer_fragments": 2000,
+      "logical_candidates": 2280,
+      "unique_representatives": 737,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 18.82,
+        "stitch": 131.05,
+        "score": 207.06
+      },
+      "disk_MiB": 8.05,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "2cch",
+      "native_peptide_length": 12,
+      "length_bucket": "L12-15",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 17,
+      "input_8mer_fragments": 1700,
+      "logical_candidates": 112,
+      "unique_representatives": 66,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 47.45,
+        "stitch": 141.19,
+        "score": 3.87
+      },
+      "disk_MiB": 4.33,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4j2c",
+      "native_peptide_length": 12,
+      "length_bucket": "L12-15",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 18,
+      "input_8mer_fragments": 1800,
+      "logical_candidates": 532,
+      "unique_representatives": 423,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 24.68,
+        "stitch": 157.94,
+        "score": 13.87
+      },
+      "disk_MiB": 4.99,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "2v8c",
+      "native_peptide_length": 13,
+      "length_bucket": "L12-15",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 13,
+      "input_8mer_fragments": 1300,
+      "logical_candidates": 1252,
+      "unique_representatives": 462,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 21.26,
+        "stitch": 122.51,
+        "score": 33.75
+      },
+      "disk_MiB": 5.1,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4lk9",
+      "native_peptide_length": 13,
+      "length_bucket": "L12-15",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 27,
+      "input_8mer_fragments": 2700,
+      "logical_candidates": 723,
+      "unique_representatives": 638,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 41.44,
+        "stitch": 180.52,
+        "score": 90.64
+      },
+      "disk_MiB": 7.28,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4oyk",
+      "native_peptide_length": 13,
+      "length_bucket": "L12-15",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 17,
+      "input_8mer_fragments": 1700,
+      "logical_candidates": 42,
+      "unique_representatives": 34,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 24.63,
+        "stitch": 129.26,
+        "score": 3.0
+      },
+      "disk_MiB": 3.92,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4uqy",
+      "native_peptide_length": 13,
+      "length_bucket": "L12-15",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 28,
+      "input_8mer_fragments": 2800,
+      "logical_candidates": 410,
+      "unique_representatives": 344,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 76.44,
+        "stitch": 169.25,
+        "score": 13.01
+      },
+      "disk_MiB": 7.09,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "3h1z",
+      "native_peptide_length": 15,
+      "length_bucket": "L12-15",
+      "plan05_ledger": "L6_15_primary",
+      "intra_family_transfer_flag": "",
+      "H_t": 23,
+      "input_8mer_fragments": 2300,
+      "logical_candidates": 154,
+      "unique_representatives": 132,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 32.71,
+        "stitch": 137.79,
+        "score": 9.03
+      },
+      "disk_MiB": 5.36,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "4dg3",
+      "native_peptide_length": 19,
+      "length_bucket": "L16-20",
+      "plan05_ledger": "L16_20_separate_ledger",
+      "intra_family_transfer_flag": "",
+      "H_t": 35,
+      "input_8mer_fragments": 3500,
+      "logical_candidates": 26,
+      "unique_representatives": 26,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 123.33,
+        "stitch": 175.68,
+        "score": 3.19
+      },
+      "disk_MiB": 8.05,
+      "resumed_skipped": false
+    },
+    {
+      "pdb": "2xpn",
+      "native_peptide_length": 20,
+      "length_bucket": "L16-20",
+      "plan05_ledger": "L16_20_separate_ledger",
+      "intra_family_transfer_flag": "",
+      "H_t": 23,
+      "input_8mer_fragments": 2300,
+      "logical_candidates": 23,
+      "unique_representatives": 22,
+      "strict_070_violations": 0,
+      "stage_timings_s": {
+        "prepare": 27.37,
+        "stitch": 159.18,
+        "score": 2.28
+      },
+      "disk_MiB": 5.1,
+      "resumed_skipped": false
+    }
+  ]
+}

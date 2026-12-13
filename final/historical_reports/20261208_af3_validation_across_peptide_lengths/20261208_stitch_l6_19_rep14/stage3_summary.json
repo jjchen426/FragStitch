@@ -1,0 +1,31 @@
+{
+  "completed_utc": "2026-12-09T06:09:17.955817+00:00",
+  "code_version": {
+    "engine": {
+      "commit": "a600a014eba7835f4c301307dc83c7536986a23e",
+      "tag": "v3.3-rama-score-ready",
+      "dirty": false
+    },
+    "parent_repo": {
+      "commit": "c848fd5cec9f23fc94743e702727d23233245b1e",
+      "tag": null,
+      "dirty": true
+    }
+  },
+  "total_selected_slots": 1134,
+  "total_unique_predictions": 1123,
+  "total_hits": 374,
+  "total_highs": 284,
+  "total_hits_torsion_lt60": 248,
+  "lengths_with_hit_h5": 10,
+  "lengths_with_hit_best": 10,
+  "l13_19_paired_totals": {
+    "h5_hits": 76,
+    "h8_hits": 34,
+    "h5_highs": 57,
+    "h8_highs": 15,
+    "h5_af3_clusters": 11,
+    "h8_af3_clusters": 9
+  },
+  "eval_seconds": 14.58
+}

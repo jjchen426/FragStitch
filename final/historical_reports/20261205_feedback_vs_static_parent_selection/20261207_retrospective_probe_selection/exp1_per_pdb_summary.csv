@@ -1,0 +1,6 @@
+pdb,pools,pool_count,ceiling_chains_2p5A_mean,ceiling_reps_2p5A_mean,ceiling_window_2p5A_mean,A_added_2p5A_mean,B_added_2p5A_mean,B0_added_2p5A_mean,delta_B_minus_A_2p5A,delta_B0_minus_A_2p5A,delta_B_minus_B0_2p5A,A_added_2p0A_mean,B_added_2p0A_mean,B0_added_2p0A_mean,delta_B_minus_A_2p0A,A_hits_mean,B_hits_mean,B0_hits_mean
+2cny,"2cny_b,2cny_c",2,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.5,11.5,11.5
+3plu,"3plu_b,3plu_c",2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.5,1.0
+4lzf,4lzf_e0,1,4.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,2.0
+5ei3,5ei3_e0,1,5.0,5.0,2.0,1.0,2.0,1.0,1.0,0.0,1.0,1.0,2.0,1.0,1.0,4.0,4.0,4.0
+5j3q,5j3q_e0,1,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

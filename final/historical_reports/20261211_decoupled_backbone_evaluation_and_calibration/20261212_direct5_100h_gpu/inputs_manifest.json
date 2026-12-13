@@ -1,0 +1,235 @@
+{
+  "5i7z": {
+    "pdb": "5i7z",
+    "target_length": 7,
+    "H_t": 16,
+    "total_100H": 1600,
+    "receptor_length": 96,
+    "receptor_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs/5i7z.cif",
+    "segments": [
+      {
+        "chain": "A",
+        "length": 96
+      }
+    ],
+    "hotspots": [
+      {
+        "amino_acid": "Y",
+        "hotspot_id": "A18",
+        "input_chain": "A",
+        "internal_residue": 18,
+        "selected_atom": "CD2",
+        "sidechain_peptide_atom_pairs": 27,
+        "selected_atom_min_distance_A": 3.7838
+      },
+      {
+        "amino_acid": "F",
+        "hotspot_id": "A17",
+        "input_chain": "A",
+        "internal_residue": 17,
+        "selected_atom": "CZ",
+        "sidechain_peptide_atom_pairs": 14,
+        "selected_atom_min_distance_A": 3.4541
+      },
+      {
+        "amino_acid": "L",
+        "hotspot_id": "A74",
+        "input_chain": "A",
+        "internal_residue": 74,
+        "selected_atom": "CD2",
+        "sidechain_peptide_atom_pairs": 8,
+        "selected_atom_min_distance_A": 3.8065
+      }
+    ],
+    "yaml_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261211_decoupled_backbone_evaluation_and_calibration/20261212_direct5_100h_gpu/inputs/5i7z/input.yaml"
+  },
+  "2cch": {
+    "pdb": "2cch",
+    "target_length": 12,
+    "H_t": 17,
+    "total_100H": 1700,
+    "receptor_length": 260,
+    "receptor_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs/2cch.cif",
+    "segments": [
+      {
+        "chain": "A",
+        "length": 260
+      }
+    ],
+    "hotspots": [
+      {
+        "amino_acid": "Y",
+        "hotspot_id": "A108",
+        "input_chain": "A",
+        "internal_residue": 108,
+        "selected_atom": "OH",
+        "sidechain_peptide_atom_pairs": 40,
+        "selected_atom_min_distance_A": 3.3108
+      },
+      {
+        "amino_acid": "W",
+        "hotspot_id": "A45",
+        "input_chain": "A",
+        "internal_residue": 45,
+        "selected_atom": "CD1",
+        "sidechain_peptide_atom_pairs": 15,
+        "selected_atom_min_distance_A": 3.6952
+      },
+      {
+        "amino_acid": "M",
+        "hotspot_id": "A38",
+        "input_chain": "A",
+        "internal_residue": 38,
+        "selected_atom": "SD",
+        "sidechain_peptide_atom_pairs": 12,
+        "selected_atom_min_distance_A": 3.7034
+      }
+    ],
+    "yaml_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261211_decoupled_backbone_evaluation_and_calibration/20261212_direct5_100h_gpu/inputs/2cch/input.yaml"
+  },
+  "4uqy": {
+    "pdb": "4uqy",
+    "target_length": 13,
+    "H_t": 28,
+    "total_100H": 2800,
+    "receptor_length": 257,
+    "receptor_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261123_rfd4_tsr_k1_linear/inputs/4uqy.cif",
+    "segments": [
+      {
+        "chain": "A",
+        "length": 257
+      }
+    ],
+    "hotspots": [
+      {
+        "amino_acid": "W",
+        "hotspot_id": "A226",
+        "input_chain": "A",
+        "internal_residue": 226,
+        "selected_atom": "CZ3",
+        "sidechain_peptide_atom_pairs": 44,
+        "selected_atom_min_distance_A": 3.5084
+      },
+      {
+        "amino_acid": "W",
+        "hotspot_id": "A142",
+        "input_chain": "A",
+        "internal_residue": 142,
+        "selected_atom": "CH2",
+        "sidechain_peptide_atom_pairs": 38,
+        "selected_atom_min_distance_A": 3.5183
+      },
+      {
+        "amino_acid": "F",
+        "hotspot_id": "A125",
+        "input_chain": "A",
+        "internal_residue": 125,
+        "selected_atom": "CE2",
+        "sidechain_peptide_atom_pairs": 11,
+        "selected_atom_min_distance_A": 3.5959
+      }
+    ],
+    "yaml_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261211_decoupled_backbone_evaluation_and_calibration/20261212_direct5_100h_gpu/inputs/4uqy/input.yaml"
+  },
+  "4iga": {
+    "pdb": "4iga",
+    "target_length": 16,
+    "H_t": 13,
+    "total_100H": 1300,
+    "receptor_length": 116,
+    "receptor_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261208_af3_validation_across_peptide_lengths/20261208_rfd4_regen_missing_lengths/inputs/4iga/receptor.cif",
+    "segments": [
+      {
+        "chain": "A",
+        "length": 116,
+        "source_chain": "A",
+        "source_start": "3",
+        "source_end": "118"
+      }
+    ],
+    "hotspots": [
+      {
+        "amino_acid": "V",
+        "hotspot_id": "A101",
+        "input_chain": "A",
+        "internal_residue": 101,
+        "selected_atom": "CG1",
+        "sidechain_peptide_atom_pairs": 8,
+        "selected_atom_min_distance_A": 3.798
+      },
+      {
+        "amino_acid": "V",
+        "hotspot_id": "A88",
+        "input_chain": "A",
+        "internal_residue": 88,
+        "selected_atom": "CG1",
+        "sidechain_peptide_atom_pairs": 7,
+        "selected_atom_min_distance_A": 3.8145
+      },
+      {
+        "amino_acid": "I",
+        "hotspot_id": "A92",
+        "input_chain": "A",
+        "internal_residue": 92,
+        "selected_atom": "CG2",
+        "sidechain_peptide_atom_pairs": 6,
+        "selected_atom_min_distance_A": 3.611
+      }
+    ],
+    "yaml_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261211_decoupled_backbone_evaluation_and_calibration/20261212_direct5_100h_gpu/inputs/4iga/input.yaml"
+  },
+  "6dei": {
+    "pdb": "6dei",
+    "target_length": 17,
+    "H_t": 23,
+    "total_100H": 2300,
+    "receptor_length": 105,
+    "receptor_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261208_af3_validation_across_peptide_lengths/20261208_rfd4_regen_missing_lengths/inputs/6dei/receptor.cif",
+    "segments": [
+      {
+        "chain": "A",
+        "length": 53,
+        "source_chain": "B",
+        "source_start": "71",
+        "source_end": "123"
+      },
+      {
+        "chain": "B",
+        "length": 52,
+        "source_chain": "B",
+        "source_start": "130",
+        "source_end": "181"
+      }
+    ],
+    "hotspots": [
+      {
+        "amino_acid": "I",
+        "hotspot_id": "B115",
+        "input_chain": "A",
+        "internal_residue": 45,
+        "selected_atom": "CD1",
+        "sidechain_peptide_atom_pairs": 13,
+        "selected_atom_min_distance_A": 3.7616
+      },
+      {
+        "amino_acid": "Y",
+        "hotspot_id": "B80",
+        "input_chain": "A",
+        "internal_residue": 10,
+        "selected_atom": "CE2",
+        "sidechain_peptide_atom_pairs": 13,
+        "selected_atom_min_distance_A": 3.7014
+      },
+      {
+        "amino_acid": "V",
+        "hotspot_id": "B137",
+        "input_chain": "B",
+        "internal_residue": 8,
+        "selected_atom": "CG1",
+        "sidechain_peptide_atom_pairs": 10,
+        "selected_atom_min_distance_A": 3.5967
+      }
+    ],
+    "yaml_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261211_decoupled_backbone_evaluation_and_calibration/20261212_direct5_100h_gpu/inputs/6dei/input.yaml"
+  }
+}

@@ -1,0 +1,816 @@
+{
+  "generated_at": "2026-12-04T19:04:16.377987+00:00",
+  "targets": [
+    "1ywo",
+    "3obq",
+    "4lzf"
+  ],
+  "gpus_planned": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "boltzgen_checkpoint": "/home/junjiechen/model_weights/boltzgen/models--boltzgen--boltzgen-1/snapshots/c1be29e1f82ffcc72264f64b993c43fb4e0d17f0/boltzgen1_diverse.ckpt",
+  "boltzgen_moldir": "/home/junjiechen/model_weights/boltz/mols",
+  "sampling_steps": 500,
+  "recycling_steps": 3,
+  "samples_per_hotspot": 100,
+  "fragment_length": 8,
+  "estimate": {
+    "basis": "Empirical local RTX 4090 boltzgen/20261116_linear_5mer timings scaled by ((L_rec+L_pep)/(L_rec+5))^2",
+    "total_samples": 9400,
+    "summed_gpu_hours": 3.18,
+    "est_wall_minutes_8gpu": 23.9,
+    "est_wall_hours_8gpu": 0.4,
+    "per_target": {
+      "1ywo": {
+        "empirical_5mer_1gpu_min": 15.3,
+        "est_8mer_1gpu_min": 16.9,
+        "est_direct_1gpu_min": 16.9
+      },
+      "3obq": {
+        "empirical_5mer_1gpu_min": 46.1,
+        "est_8mer_1gpu_min": 48.0,
+        "est_direct_1gpu_min": 48.6
+      },
+      "4lzf": {
+        "empirical_5mer_1gpu_min": 26.7,
+        "est_8mer_1gpu_min": 28.8,
+        "est_direct_1gpu_min": 31.7
+      }
+    }
+  },
+  "targets_meta": {
+    "1ywo": {
+      "spec": {
+        "pdb": "1ywo",
+        "target_length": 8,
+        "hotspot_count": 13,
+        "hotspot_nums": [
+          7,
+          9,
+          12,
+          13,
+          15,
+          16,
+          33,
+          34,
+          35,
+          47,
+          49,
+          51,
+          52
+        ],
+        "hotspots_v3": [
+          "A:7",
+          "A:9",
+          "A:12",
+          "A:13",
+          "A:15",
+          "A:16",
+          "A:33",
+          "A:34",
+          "A:35",
+          "A:47",
+          "A:49",
+          "A:51",
+          "A:52"
+        ],
+        "receptor_length": 55,
+        "crop_end": 55,
+        "source_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/1ywo.cif",
+        "phase2_settings_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave2_tight_factorial_10k/search/07_06/targets/1ywo/settings.json",
+        "phase2_neutral_receptor_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v2/trials/ablation/02_p0_0b_v1_on_v2_10k/shared_inputs_12targets/1ywo/shared/input.json.gz"
+      },
+      "verified_receptor_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/receptors/1ywo.cif",
+      "receptor_cif_max_diff_A": 0.0,
+      "arms": {
+        "8mer": {
+          "complex_id": "1ywo_8mer",
+          "input_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/8mer/input.yaml",
+          "groups_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/8mer/hotspot_groups.yaml",
+          "raw_root": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/1ywo",
+          "peptide_length": 8,
+          "batch_size": 100,
+          "n_design_ids": 13,
+          "expected_samples": 1300,
+          "groups": [
+            {
+              "id": "group00",
+              "task_id": "1ywo_8mer__group00",
+              "design_ids": [
+                "1ywo_A7"
+              ],
+              "seed": 42,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/1ywo/shards/00"
+            },
+            {
+              "id": "group01",
+              "task_id": "1ywo_8mer__group01",
+              "design_ids": [
+                "1ywo_A9",
+                "1ywo_A12"
+              ],
+              "seed": 43,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/1ywo/shards/01"
+            },
+            {
+              "id": "group02",
+              "task_id": "1ywo_8mer__group02",
+              "design_ids": [
+                "1ywo_A13"
+              ],
+              "seed": 44,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/1ywo/shards/02"
+            },
+            {
+              "id": "group03",
+              "task_id": "1ywo_8mer__group03",
+              "design_ids": [
+                "1ywo_A15",
+                "1ywo_A16"
+              ],
+              "seed": 45,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/1ywo/shards/03"
+            },
+            {
+              "id": "group04",
+              "task_id": "1ywo_8mer__group04",
+              "design_ids": [
+                "1ywo_A33",
+                "1ywo_A34"
+              ],
+              "seed": 46,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/1ywo/shards/04"
+            },
+            {
+              "id": "group05",
+              "task_id": "1ywo_8mer__group05",
+              "design_ids": [
+                "1ywo_A35"
+              ],
+              "seed": 47,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/1ywo/shards/05"
+            },
+            {
+              "id": "group06",
+              "task_id": "1ywo_8mer__group06",
+              "design_ids": [
+                "1ywo_A47",
+                "1ywo_A49"
+              ],
+              "seed": 48,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/1ywo/shards/06"
+            },
+            {
+              "id": "group07",
+              "task_id": "1ywo_8mer__group07",
+              "design_ids": [
+                "1ywo_A51",
+                "1ywo_A52"
+              ],
+              "seed": 49,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/1ywo/shards/07"
+            }
+          ],
+          "check_files": [
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A7.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A9.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A12.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A13.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A15.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A16.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A33.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A34.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A35.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A47.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A49.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A51.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_A52.yaml"
+          ]
+        },
+        "direct": {
+          "complex_id": "1ywo_direct",
+          "input_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/direct/input.yaml",
+          "groups_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/direct/hotspot_groups.yaml",
+          "raw_root": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/1ywo",
+          "peptide_length": 8,
+          "batch_size": 100,
+          "n_design_ids": 13,
+          "expected_samples": 1300,
+          "groups": [
+            {
+              "id": "group00",
+              "task_id": "1ywo_direct__group00",
+              "design_ids": [
+                "1ywo_direct_s00"
+              ],
+              "seed": 1042,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/1ywo/shards/00"
+            },
+            {
+              "id": "group01",
+              "task_id": "1ywo_direct__group01",
+              "design_ids": [
+                "1ywo_direct_s01",
+                "1ywo_direct_s02"
+              ],
+              "seed": 1043,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/1ywo/shards/01"
+            },
+            {
+              "id": "group02",
+              "task_id": "1ywo_direct__group02",
+              "design_ids": [
+                "1ywo_direct_s03"
+              ],
+              "seed": 1044,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/1ywo/shards/02"
+            },
+            {
+              "id": "group03",
+              "task_id": "1ywo_direct__group03",
+              "design_ids": [
+                "1ywo_direct_s04",
+                "1ywo_direct_s05"
+              ],
+              "seed": 1045,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/1ywo/shards/03"
+            },
+            {
+              "id": "group04",
+              "task_id": "1ywo_direct__group04",
+              "design_ids": [
+                "1ywo_direct_s06",
+                "1ywo_direct_s07"
+              ],
+              "seed": 1046,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/1ywo/shards/04"
+            },
+            {
+              "id": "group05",
+              "task_id": "1ywo_direct__group05",
+              "design_ids": [
+                "1ywo_direct_s08"
+              ],
+              "seed": 1047,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/1ywo/shards/05"
+            },
+            {
+              "id": "group06",
+              "task_id": "1ywo_direct__group06",
+              "design_ids": [
+                "1ywo_direct_s09",
+                "1ywo_direct_s10"
+              ],
+              "seed": 1048,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/1ywo/shards/06"
+            },
+            {
+              "id": "group07",
+              "task_id": "1ywo_direct__group07",
+              "design_ids": [
+                "1ywo_direct_s11",
+                "1ywo_direct_s12"
+              ],
+              "seed": 1049,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/1ywo/shards/07"
+            }
+          ],
+          "check_files": [
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/1ywo/yaml_checks/1ywo_direct.yaml"
+          ]
+        }
+      }
+    },
+    "3obq": {
+      "spec": {
+        "pdb": "3obq",
+        "target_length": 9,
+        "hotspot_count": 16,
+        "hotspot_nums": [
+          33,
+          54,
+          59,
+          63,
+          64,
+          65,
+          66,
+          67,
+          88,
+          90,
+          91,
+          135,
+          137,
+          138,
+          139,
+          141
+        ],
+        "hotspots_v3": [
+          "A:33",
+          "A:54",
+          "A:59",
+          "A:63",
+          "A:64",
+          "A:65",
+          "A:66",
+          "A:67",
+          "A:88",
+          "A:90",
+          "A:91",
+          "A:135",
+          "A:137",
+          "A:138",
+          "A:139",
+          "A:141"
+        ],
+        "receptor_length": 141,
+        "crop_end": 141,
+        "source_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/3obq.cif",
+        "phase2_settings_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave2_tight_factorial_10k/search/07_06/targets/3obq/settings.json",
+        "phase2_neutral_receptor_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v2/trials/ablation/02_p0_0b_v1_on_v2_10k/shared_inputs_12targets/3obq/shared/input.json.gz"
+      },
+      "verified_receptor_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/receptors/3obq.cif",
+      "receptor_cif_max_diff_A": 0.0,
+      "arms": {
+        "8mer": {
+          "complex_id": "3obq_8mer",
+          "input_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/8mer/input.yaml",
+          "groups_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/8mer/hotspot_groups.yaml",
+          "raw_root": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/3obq",
+          "peptide_length": 8,
+          "batch_size": 100,
+          "n_design_ids": 16,
+          "expected_samples": 1600,
+          "groups": [
+            {
+              "id": "group00",
+              "task_id": "3obq_8mer__group00",
+              "design_ids": [
+                "3obq_A33",
+                "3obq_A54"
+              ],
+              "seed": 142,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/3obq/shards/00"
+            },
+            {
+              "id": "group01",
+              "task_id": "3obq_8mer__group01",
+              "design_ids": [
+                "3obq_A59",
+                "3obq_A63"
+              ],
+              "seed": 143,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/3obq/shards/01"
+            },
+            {
+              "id": "group02",
+              "task_id": "3obq_8mer__group02",
+              "design_ids": [
+                "3obq_A64",
+                "3obq_A65"
+              ],
+              "seed": 144,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/3obq/shards/02"
+            },
+            {
+              "id": "group03",
+              "task_id": "3obq_8mer__group03",
+              "design_ids": [
+                "3obq_A66",
+                "3obq_A67"
+              ],
+              "seed": 145,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/3obq/shards/03"
+            },
+            {
+              "id": "group04",
+              "task_id": "3obq_8mer__group04",
+              "design_ids": [
+                "3obq_A88",
+                "3obq_A90"
+              ],
+              "seed": 146,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/3obq/shards/04"
+            },
+            {
+              "id": "group05",
+              "task_id": "3obq_8mer__group05",
+              "design_ids": [
+                "3obq_A91",
+                "3obq_A135"
+              ],
+              "seed": 147,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/3obq/shards/05"
+            },
+            {
+              "id": "group06",
+              "task_id": "3obq_8mer__group06",
+              "design_ids": [
+                "3obq_A137",
+                "3obq_A138"
+              ],
+              "seed": 148,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/3obq/shards/06"
+            },
+            {
+              "id": "group07",
+              "task_id": "3obq_8mer__group07",
+              "design_ids": [
+                "3obq_A139",
+                "3obq_A141"
+              ],
+              "seed": 149,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/3obq/shards/07"
+            }
+          ],
+          "check_files": [
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A33.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A54.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A59.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A63.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A64.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A65.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A66.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A67.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A88.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A90.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A91.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A135.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A137.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A138.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A139.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_A141.yaml"
+          ]
+        },
+        "direct": {
+          "complex_id": "3obq_direct",
+          "input_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/direct/input.yaml",
+          "groups_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/direct/hotspot_groups.yaml",
+          "raw_root": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/3obq",
+          "peptide_length": 9,
+          "batch_size": 100,
+          "n_design_ids": 16,
+          "expected_samples": 1600,
+          "groups": [
+            {
+              "id": "group00",
+              "task_id": "3obq_direct__group00",
+              "design_ids": [
+                "3obq_direct_s00",
+                "3obq_direct_s01"
+              ],
+              "seed": 1142,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/3obq/shards/00"
+            },
+            {
+              "id": "group01",
+              "task_id": "3obq_direct__group01",
+              "design_ids": [
+                "3obq_direct_s02",
+                "3obq_direct_s03"
+              ],
+              "seed": 1143,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/3obq/shards/01"
+            },
+            {
+              "id": "group02",
+              "task_id": "3obq_direct__group02",
+              "design_ids": [
+                "3obq_direct_s04",
+                "3obq_direct_s05"
+              ],
+              "seed": 1144,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/3obq/shards/02"
+            },
+            {
+              "id": "group03",
+              "task_id": "3obq_direct__group03",
+              "design_ids": [
+                "3obq_direct_s06",
+                "3obq_direct_s07"
+              ],
+              "seed": 1145,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/3obq/shards/03"
+            },
+            {
+              "id": "group04",
+              "task_id": "3obq_direct__group04",
+              "design_ids": [
+                "3obq_direct_s08",
+                "3obq_direct_s09"
+              ],
+              "seed": 1146,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/3obq/shards/04"
+            },
+            {
+              "id": "group05",
+              "task_id": "3obq_direct__group05",
+              "design_ids": [
+                "3obq_direct_s10",
+                "3obq_direct_s11"
+              ],
+              "seed": 1147,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/3obq/shards/05"
+            },
+            {
+              "id": "group06",
+              "task_id": "3obq_direct__group06",
+              "design_ids": [
+                "3obq_direct_s12",
+                "3obq_direct_s13"
+              ],
+              "seed": 1148,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/3obq/shards/06"
+            },
+            {
+              "id": "group07",
+              "task_id": "3obq_direct__group07",
+              "design_ids": [
+                "3obq_direct_s14",
+                "3obq_direct_s15"
+              ],
+              "seed": 1149,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/3obq/shards/07"
+            }
+          ],
+          "check_files": [
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/3obq/yaml_checks/3obq_direct.yaml"
+          ]
+        }
+      }
+    },
+    "4lzf": {
+      "spec": {
+        "pdb": "4lzf",
+        "target_length": 12,
+        "hotspot_count": 18,
+        "hotspot_nums": [
+          7,
+          8,
+          9,
+          11,
+          13,
+          24,
+          26,
+          27,
+          28,
+          30,
+          32,
+          40,
+          42,
+          44,
+          46,
+          47,
+          51,
+          53
+        ],
+        "hotspots_v3": [
+          "A:7",
+          "A:8",
+          "A:9",
+          "A:11",
+          "A:13",
+          "A:24",
+          "A:26",
+          "A:27",
+          "A:28",
+          "A:30",
+          "A:32",
+          "A:40",
+          "A:42",
+          "A:44",
+          "A:46",
+          "A:47",
+          "A:51",
+          "A:53"
+        ],
+        "receptor_length": 73,
+        "crop_end": 73,
+        "source_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261116_linear_dataset/inputs/4lzf.cif",
+        "phase2_settings_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v2/trials/ablation/18_phase2_wave2_tight_factorial_10k/search/07_06/targets/4lzf/settings.json",
+        "phase2_neutral_receptor_path": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v2/trials/ablation/02_p0_0b_v1_on_v2_10k/shared_inputs_12targets/4lzf/shared/input.json.gz"
+      },
+      "verified_receptor_cif": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/receptors/4lzf.cif",
+      "receptor_cif_max_diff_A": 0.0,
+      "arms": {
+        "8mer": {
+          "complex_id": "4lzf_8mer",
+          "input_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/8mer/input.yaml",
+          "groups_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/8mer/hotspot_groups.yaml",
+          "raw_root": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/4lzf",
+          "peptide_length": 8,
+          "batch_size": 100,
+          "n_design_ids": 18,
+          "expected_samples": 1800,
+          "groups": [
+            {
+              "id": "group00",
+              "task_id": "4lzf_8mer__group00",
+              "design_ids": [
+                "4lzf_A7",
+                "4lzf_A8"
+              ],
+              "seed": 242,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/4lzf/shards/00"
+            },
+            {
+              "id": "group01",
+              "task_id": "4lzf_8mer__group01",
+              "design_ids": [
+                "4lzf_A9",
+                "4lzf_A11"
+              ],
+              "seed": 243,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/4lzf/shards/01"
+            },
+            {
+              "id": "group02",
+              "task_id": "4lzf_8mer__group02",
+              "design_ids": [
+                "4lzf_A13",
+                "4lzf_A24"
+              ],
+              "seed": 244,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/4lzf/shards/02"
+            },
+            {
+              "id": "group03",
+              "task_id": "4lzf_8mer__group03",
+              "design_ids": [
+                "4lzf_A26",
+                "4lzf_A27",
+                "4lzf_A28"
+              ],
+              "seed": 245,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/4lzf/shards/03"
+            },
+            {
+              "id": "group04",
+              "task_id": "4lzf_8mer__group04",
+              "design_ids": [
+                "4lzf_A30",
+                "4lzf_A32"
+              ],
+              "seed": 246,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/4lzf/shards/04"
+            },
+            {
+              "id": "group05",
+              "task_id": "4lzf_8mer__group05",
+              "design_ids": [
+                "4lzf_A40",
+                "4lzf_A42"
+              ],
+              "seed": 247,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/4lzf/shards/05"
+            },
+            {
+              "id": "group06",
+              "task_id": "4lzf_8mer__group06",
+              "design_ids": [
+                "4lzf_A44",
+                "4lzf_A46"
+              ],
+              "seed": 248,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/4lzf/shards/06"
+            },
+            {
+              "id": "group07",
+              "task_id": "4lzf_8mer__group07",
+              "design_ids": [
+                "4lzf_A47",
+                "4lzf_A51",
+                "4lzf_A53"
+              ],
+              "seed": 249,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/8mer/4lzf/shards/07"
+            }
+          ],
+          "check_files": [
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A7.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A8.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A9.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A11.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A13.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A24.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A26.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A27.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A28.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A30.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A32.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A40.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A42.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A44.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A46.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A47.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A51.yaml",
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_A53.yaml"
+          ]
+        },
+        "direct": {
+          "complex_id": "4lzf_direct",
+          "input_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/direct/input.yaml",
+          "groups_yaml": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/direct/hotspot_groups.yaml",
+          "raw_root": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/4lzf",
+          "peptide_length": 12,
+          "batch_size": 100,
+          "n_design_ids": 18,
+          "expected_samples": 1800,
+          "groups": [
+            {
+              "id": "group00",
+              "task_id": "4lzf_direct__group00",
+              "design_ids": [
+                "4lzf_direct_s00",
+                "4lzf_direct_s01"
+              ],
+              "seed": 1242,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/4lzf/shards/00"
+            },
+            {
+              "id": "group01",
+              "task_id": "4lzf_direct__group01",
+              "design_ids": [
+                "4lzf_direct_s02",
+                "4lzf_direct_s03"
+              ],
+              "seed": 1243,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/4lzf/shards/01"
+            },
+            {
+              "id": "group02",
+              "task_id": "4lzf_direct__group02",
+              "design_ids": [
+                "4lzf_direct_s04",
+                "4lzf_direct_s05"
+              ],
+              "seed": 1244,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/4lzf/shards/02"
+            },
+            {
+              "id": "group03",
+              "task_id": "4lzf_direct__group03",
+              "design_ids": [
+                "4lzf_direct_s06",
+                "4lzf_direct_s07",
+                "4lzf_direct_s08"
+              ],
+              "seed": 1245,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/4lzf/shards/03"
+            },
+            {
+              "id": "group04",
+              "task_id": "4lzf_direct__group04",
+              "design_ids": [
+                "4lzf_direct_s09",
+                "4lzf_direct_s10"
+              ],
+              "seed": 1246,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/4lzf/shards/04"
+            },
+            {
+              "id": "group05",
+              "task_id": "4lzf_direct__group05",
+              "design_ids": [
+                "4lzf_direct_s11",
+                "4lzf_direct_s12"
+              ],
+              "seed": 1247,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/4lzf/shards/05"
+            },
+            {
+              "id": "group06",
+              "task_id": "4lzf_direct__group06",
+              "design_ids": [
+                "4lzf_direct_s13",
+                "4lzf_direct_s14"
+              ],
+              "seed": 1248,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/4lzf/shards/06"
+            },
+            {
+              "id": "group07",
+              "task_id": "4lzf_direct__group07",
+              "design_ids": [
+                "4lzf_direct_s15",
+                "4lzf_direct_s16",
+                "4lzf_direct_s17"
+              ],
+              "seed": 1249,
+              "raw_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/generation/direct/4lzf/shards/07"
+            }
+          ],
+          "check_files": [
+            "/home/junjiechen/work/AFscreening/runs/rfdscreening/fragment_stitch_v3/trials/plan05_transfer_and_holdout/e8_boltzgen/specs/4lzf/yaml_checks/4lzf_direct.yaml"
+          ]
+        }
+      }
+    }
+  }
+}

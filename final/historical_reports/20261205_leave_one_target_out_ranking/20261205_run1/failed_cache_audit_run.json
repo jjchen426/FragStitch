@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "failed_utc": "2026-12-05T11:43:03.190552+00:00",
+  "error": "AssertionError('Historical label validation failed for 2187 records')",
+  "af3_jobs_launched": 0
+}

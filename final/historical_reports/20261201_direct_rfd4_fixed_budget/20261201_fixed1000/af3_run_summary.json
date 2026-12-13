@@ -1,0 +1,2485 @@
+{
+  "total_unique_pairs": 2421,
+  "existing_new_complete_pairs": 522,
+  "reused_pairs": 144,
+  "new_pairs": 2277,
+  "pending_pairs": 1755,
+  "rejected_caches": [],
+  "evaluation_entries": 4506,
+  "complete": true,
+  "incomplete": [],
+  "wall_seconds": 9203.58787654899,
+  "shards": [
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 1458.5,
+      "pdb": "6g5g",
+      "shard": 1,
+      "tag": "6g5g_s1"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 1464.57,
+      "pdb": "6g5g",
+      "shard": 7,
+      "tag": "6g5g_s7"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 1467.61,
+      "pdb": "6g5g",
+      "shard": 3,
+      "tag": "6g5g_s3"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 1472.99,
+      "pdb": "6g5g",
+      "shard": 2,
+      "tag": "6g5g_s2"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 1477.51,
+      "pdb": "6g5g",
+      "shard": 0,
+      "tag": "6g5g_s0"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 1479.02,
+      "pdb": "6g5g",
+      "shard": 5,
+      "tag": "6g5g_s5"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 1484.03,
+      "pdb": "6g5g",
+      "shard": 4,
+      "tag": "6g5g_s4"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 1485.57,
+      "pdb": "6g5g",
+      "shard": 6,
+      "tag": "6g5g_s6"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 409.78,
+      "pdb": "5v3r",
+      "shard": 0,
+      "tag": "5v3r_s0"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 411.31,
+      "pdb": "5v3r",
+      "shard": 1,
+      "tag": "5v3r_s1"
+    },
+    {
+      "gpu": 5,
+      "count": 3,
+      "seconds": 560.12,
+      "pdb": "6g5g",
+      "shard": 13,
+      "tag": "6g5g_s13"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 362.35,
+      "pdb": "5v3r",
+      "shard": 2,
+      "tag": "5v3r_s2"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 359.65,
+      "pdb": "5v3r",
+      "shard": 3,
+      "tag": "5v3r_s3"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 400.45,
+      "pdb": "5v3r",
+      "shard": 4,
+      "tag": "5v3r_s4"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 359.67,
+      "pdb": "5v3r",
+      "shard": 5,
+      "tag": "5v3r_s5"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 360.17,
+      "pdb": "5v3r",
+      "shard": 6,
+      "tag": "5v3r_s6"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 357.65,
+      "pdb": "5v3r",
+      "shard": 7,
+      "tag": "5v3r_s7"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 1386.1,
+      "pdb": "6g5g",
+      "shard": 8,
+      "tag": "6g5g_s8"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 1390.06,
+      "pdb": "6g5g",
+      "shard": 10,
+      "tag": "6g5g_s10"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 1394.13,
+      "pdb": "6g5g",
+      "shard": 9,
+      "tag": "6g5g_s9"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 1423.17,
+      "pdb": "6g5g",
+      "shard": 11,
+      "tag": "6g5g_s11"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 1438.19,
+      "pdb": "6g5g",
+      "shard": 12,
+      "tag": "6g5g_s12"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 359.38,
+      "pdb": "5v3r",
+      "shard": 8,
+      "tag": "5v3r_s8"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 361.67,
+      "pdb": "5v3r",
+      "shard": 9,
+      "tag": "5v3r_s9"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 358.78,
+      "pdb": "5v3r",
+      "shard": 10,
+      "tag": "5v3r_s10"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 314.54,
+      "pdb": "5wfv",
+      "shard": 0,
+      "tag": "5wfv_s0"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 319.24,
+      "pdb": "5wfv",
+      "shard": 1,
+      "tag": "5wfv_s1"
+    },
+    {
+      "gpu": 3,
+      "count": 7,
+      "seconds": 368.74,
+      "pdb": "5v3r",
+      "shard": 12,
+      "tag": "5v3r_s12"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 320.81,
+      "pdb": "5wfv",
+      "shard": 2,
+      "tag": "5wfv_s2"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 404.99,
+      "pdb": "5v3r",
+      "shard": 11,
+      "tag": "5v3r_s11"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 313.82,
+      "pdb": "5wfv",
+      "shard": 3,
+      "tag": "5wfv_s3"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 316.37,
+      "pdb": "5wfv",
+      "shard": 4,
+      "tag": "5wfv_s4"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 270.36,
+      "pdb": "5wfv",
+      "shard": 6,
+      "tag": "5wfv_s6"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 310.57,
+      "pdb": "5wfv",
+      "shard": 5,
+      "tag": "5wfv_s5"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 270.72,
+      "pdb": "5wfv",
+      "shard": 7,
+      "tag": "5wfv_s7"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 270.09,
+      "pdb": "5wfv",
+      "shard": 9,
+      "tag": "5wfv_s9"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 313.02,
+      "pdb": "5wfv",
+      "shard": 8,
+      "tag": "5wfv_s8"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 275.53,
+      "pdb": "5wfv",
+      "shard": 11,
+      "tag": "5wfv_s11"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 316.23,
+      "pdb": "5wfv",
+      "shard": 10,
+      "tag": "5wfv_s10"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 278.79,
+      "pdb": "5gu4",
+      "shard": 0,
+      "tag": "5gu4_s0"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 271.33,
+      "pdb": "5gu4",
+      "shard": 1,
+      "tag": "5gu4_s1"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 274.59,
+      "pdb": "5gu4",
+      "shard": 2,
+      "tag": "5gu4_s2"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 275.26,
+      "pdb": "5gu4",
+      "shard": 3,
+      "tag": "5gu4_s3"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 276.09,
+      "pdb": "5gu4",
+      "shard": 4,
+      "tag": "5gu4_s4"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 284.36,
+      "pdb": "5gu4",
+      "shard": 5,
+      "tag": "5gu4_s5"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 270.41,
+      "pdb": "1rxz",
+      "shard": 0,
+      "tag": "1rxz_s0"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 279.21,
+      "pdb": "5gu4",
+      "shard": 6,
+      "tag": "5gu4_s6"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 280.11,
+      "pdb": "1rxz",
+      "shard": 1,
+      "tag": "1rxz_s1"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 266.06,
+      "pdb": "1rxz",
+      "shard": 2,
+      "tag": "1rxz_s2"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 270.96,
+      "pdb": "1rxz",
+      "shard": 3,
+      "tag": "1rxz_s3"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 268.21,
+      "pdb": "1rxz",
+      "shard": 4,
+      "tag": "1rxz_s4"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 216.52,
+      "pdb": "1rxz",
+      "shard": 7,
+      "tag": "1rxz_s7"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 271.56,
+      "pdb": "1rxz",
+      "shard": 5,
+      "tag": "1rxz_s5"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 272.6,
+      "pdb": "1rxz",
+      "shard": 6,
+      "tag": "1rxz_s6"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 257.8,
+      "pdb": "1rxz",
+      "shard": 9,
+      "tag": "1rxz_s9"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 270.12,
+      "pdb": "1rxz",
+      "shard": 8,
+      "tag": "1rxz_s8"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 213.24,
+      "pdb": "1rxz",
+      "shard": 10,
+      "tag": "1rxz_s10"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 214.77,
+      "pdb": "1rxz",
+      "shard": 11,
+      "tag": "1rxz_s11"
+    },
+    {
+      "gpu": 0,
+      "count": 6,
+      "seconds": 212.16,
+      "pdb": "5wfv",
+      "shard": 12,
+      "tag": "5wfv_s12"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 214.76,
+      "pdb": "1rxz",
+      "shard": 13,
+      "tag": "1rxz_s13"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 249.66,
+      "pdb": "1rxz",
+      "shard": 12,
+      "tag": "1rxz_s12"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 245.5,
+      "pdb": "4r5i",
+      "shard": 0,
+      "tag": "4r5i_s0"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 250.32,
+      "pdb": "4r5i",
+      "shard": 1,
+      "tag": "4r5i_s1"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 255.89,
+      "pdb": "4r5i",
+      "shard": 2,
+      "tag": "4r5i_s2"
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 4,
+      "gpu": 5,
+      "tag": "4r5i_s4",
+      "count": 4,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "mkllsf",
+        "mkllsy",
+        "mklltf",
+        "mkllth"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 164.14185738563538,
+      "first_input_created_utc": "2026-12-01T03:16:48.371043+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:32.512901+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 9,
+      "gpu": 6,
+      "tag": "4r5i_s9",
+      "count": 0,
+      "attempted_count": 8,
+      "completed_sequences": [],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 43.31649112701416,
+      "first_input_created_utc": "2026-12-01T03:19:03.208569+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:46.525060+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 3,
+      "gpu": 7,
+      "tag": "4r5i_s3",
+      "count": 7,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "malnap",
+        "mdlltf",
+        "melnap",
+        "mfhlty",
+        "mfylth",
+        "mhylth",
+        "mhylty"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 214.60642862319946,
+      "first_input_created_utc": "2026-12-01T03:16:15.682674+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:50.289102+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 6,
+      "gpu": 1,
+      "tag": "4r5i_s6",
+      "count": 3,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "mlylel",
+        "mlyltf",
+        "mlyltl"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 139.58158016204834,
+      "first_input_created_utc": "2026-12-01T03:17:28.955502+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:48.537082+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 8,
+      "gpu": 3,
+      "tag": "4r5i_s8",
+      "count": 0,
+      "attempted_count": 8,
+      "completed_sequences": [],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 31.396355628967285,
+      "first_input_created_utc": "2026-12-01T03:18:43.332343+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:14.728699+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 10,
+      "gpu": 4,
+      "tag": "4r5i_s10",
+      "count": 0,
+      "attempted_count": 8,
+      "completed_sequences": [],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 30.408344745635986,
+      "first_input_created_utc": "2026-12-01T03:19:11.236660+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:41.645004+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 5,
+      "gpu": 0,
+      "tag": "4r5i_s5",
+      "count": 2,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "mkyltl",
+        "mlhlsf"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 128.84145832061768,
+      "first_input_created_utc": "2026-12-01T03:17:27.867490+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:36.708948+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "pdb": "4r5i",
+      "shard": 7,
+      "gpu": 2,
+      "tag": "4r5i_s7",
+      "count": 2,
+      "attempted_count": 8,
+      "completed_sequences": [
+        "mplvkk",
+        "mplvlp"
+      ],
+      "status": "interrupted",
+      "observed_wall_seconds_lower_bound": 128.15345072746277,
+      "first_input_created_utc": "2026-12-01T03:17:40.699635+00:00",
+      "last_log_write_utc": "2026-12-01T03:19:48.853086+00:00",
+      "timing_note": "Exact termination time was not recorded; seconds is intentionally absent."
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 197.69,
+      "pdb": "4r5i",
+      "shard": 0,
+      "tag": "4r5i_s0"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 195.12,
+      "pdb": "4r5i",
+      "shard": 1,
+      "tag": "4r5i_s1"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 196.48,
+      "pdb": "4r5i",
+      "shard": 2,
+      "tag": "4r5i_s2"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 196.1,
+      "pdb": "4r5i",
+      "shard": 3,
+      "tag": "4r5i_s3"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 238.23,
+      "pdb": "4r5i",
+      "shard": 4,
+      "tag": "4r5i_s4"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 198.64,
+      "pdb": "4r5i",
+      "shard": 5,
+      "tag": "4r5i_s5"
+    },
+    {
+      "gpu": 6,
+      "count": 6,
+      "seconds": 174.73,
+      "pdb": "1rxz",
+      "shard": 0,
+      "tag": "1rxz_s0"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 235.42,
+      "pdb": "5fml",
+      "shard": 0,
+      "tag": "5fml_s0"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 233.25,
+      "pdb": "5fml",
+      "shard": 1,
+      "tag": "5fml_s1"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 236.52,
+      "pdb": "5fml",
+      "shard": 2,
+      "tag": "5fml_s2"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 244.74,
+      "pdb": "5fml",
+      "shard": 3,
+      "tag": "5fml_s3"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 238.96,
+      "pdb": "5fml",
+      "shard": 4,
+      "tag": "5fml_s4"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 239.44,
+      "pdb": "5fml",
+      "shard": 5,
+      "tag": "5fml_s5"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 243.96,
+      "pdb": "5fml",
+      "shard": 6,
+      "tag": "5fml_s6"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 195.08,
+      "pdb": "5fml",
+      "shard": 7,
+      "tag": "5fml_s7"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 241.51,
+      "pdb": "5fml",
+      "shard": 8,
+      "tag": "5fml_s8"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 184.45,
+      "pdb": "5fml",
+      "shard": 9,
+      "tag": "5fml_s9"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 187.61,
+      "pdb": "5fml",
+      "shard": 10,
+      "tag": "5fml_s10"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 187.14,
+      "pdb": "5fml",
+      "shard": 11,
+      "tag": "5fml_s11"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 186.22,
+      "pdb": "5fml",
+      "shard": 12,
+      "tag": "5fml_s12"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 183.69,
+      "pdb": "5fml",
+      "shard": 13,
+      "tag": "5fml_s13"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 222.55,
+      "pdb": "3emw",
+      "shard": 0,
+      "tag": "3emw_s0"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 226.27,
+      "pdb": "3emw",
+      "shard": 1,
+      "tag": "3emw_s1"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 226.81,
+      "pdb": "3emw",
+      "shard": 2,
+      "tag": "3emw_s2"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 222.99,
+      "pdb": "3emw",
+      "shard": 3,
+      "tag": "3emw_s3"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 231.31,
+      "pdb": "3emw",
+      "shard": 4,
+      "tag": "3emw_s4"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 228.21,
+      "pdb": "3emw",
+      "shard": 5,
+      "tag": "3emw_s5"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 231.47,
+      "pdb": "3emw",
+      "shard": 6,
+      "tag": "3emw_s6"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 230.47,
+      "pdb": "3emw",
+      "shard": 7,
+      "tag": "3emw_s7"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 221.03,
+      "pdb": "3emw",
+      "shard": 8,
+      "tag": "3emw_s8"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 189.66,
+      "pdb": "3emw",
+      "shard": 9,
+      "tag": "3emw_s9"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 182.33,
+      "pdb": "3emw",
+      "shard": 10,
+      "tag": "3emw_s10"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 179.67,
+      "pdb": "3emw",
+      "shard": 11,
+      "tag": "3emw_s11"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 177.2,
+      "pdb": "3emw",
+      "shard": 12,
+      "tag": "3emw_s12"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 242.16,
+      "pdb": "5ei3",
+      "shard": 0,
+      "tag": "5ei3_s0"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 239.51,
+      "pdb": "5ei3",
+      "shard": 1,
+      "tag": "5ei3_s1"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 234.66,
+      "pdb": "5ei3",
+      "shard": 2,
+      "tag": "5ei3_s2"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 237.36,
+      "pdb": "5ei3",
+      "shard": 3,
+      "tag": "5ei3_s3"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 235.33,
+      "pdb": "5ei3",
+      "shard": 4,
+      "tag": "5ei3_s4"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 239.05,
+      "pdb": "5ei3",
+      "shard": 5,
+      "tag": "5ei3_s5"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 228.44,
+      "pdb": "5ei3",
+      "shard": 6,
+      "tag": "5ei3_s6"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 229.06,
+      "pdb": "5ei3",
+      "shard": 7,
+      "tag": "5ei3_s7"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 184.13,
+      "pdb": "5ei3",
+      "shard": 8,
+      "tag": "5ei3_s8"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 184.53,
+      "pdb": "5ei3",
+      "shard": 9,
+      "tag": "5ei3_s9"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 181.89,
+      "pdb": "5ei3",
+      "shard": 10,
+      "tag": "5ei3_s10"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 182.08,
+      "pdb": "5ei3",
+      "shard": 11,
+      "tag": "5ei3_s11"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 183.19,
+      "pdb": "5ei3",
+      "shard": 12,
+      "tag": "5ei3_s12"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 184.05,
+      "pdb": "5ei3",
+      "shard": 13,
+      "tag": "5ei3_s13"
+    },
+    {
+      "gpu": 6,
+      "count": 7,
+      "seconds": 168.95,
+      "pdb": "5fml",
+      "shard": 14,
+      "tag": "5fml_s14"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 195.53,
+      "pdb": "1czy",
+      "shard": 0,
+      "tag": "1czy_s0"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 205.48,
+      "pdb": "1czy",
+      "shard": 1,
+      "tag": "1czy_s1"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 201.03,
+      "pdb": "1czy",
+      "shard": 2,
+      "tag": "1czy_s2"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 201.46,
+      "pdb": "1czy",
+      "shard": 3,
+      "tag": "1czy_s3"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 206.23,
+      "pdb": "1czy",
+      "shard": 4,
+      "tag": "1czy_s4"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 204.99,
+      "pdb": "1czy",
+      "shard": 5,
+      "tag": "1czy_s5"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 204.91,
+      "pdb": "1czy",
+      "shard": 6,
+      "tag": "1czy_s6"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 194.33,
+      "pdb": "1czy",
+      "shard": 7,
+      "tag": "1czy_s7"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 155.45,
+      "pdb": "1czy",
+      "shard": 8,
+      "tag": "1czy_s8"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 154.55,
+      "pdb": "1czy",
+      "shard": 9,
+      "tag": "1czy_s9"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 155.65,
+      "pdb": "1czy",
+      "shard": 10,
+      "tag": "1czy_s10"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 155.37,
+      "pdb": "1czy",
+      "shard": 11,
+      "tag": "1czy_s11"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 188.58,
+      "pdb": "4lzf",
+      "shard": 0,
+      "tag": "4lzf_s0"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 194.84,
+      "pdb": "4lzf",
+      "shard": 1,
+      "tag": "4lzf_s1"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 195.26,
+      "pdb": "4lzf",
+      "shard": 2,
+      "tag": "4lzf_s2"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 189.39,
+      "pdb": "4lzf",
+      "shard": 3,
+      "tag": "4lzf_s3"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 190.05,
+      "pdb": "4lzf",
+      "shard": 4,
+      "tag": "4lzf_s4"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 193.53,
+      "pdb": "4lzf",
+      "shard": 5,
+      "tag": "4lzf_s5"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 201.08,
+      "pdb": "4lzf",
+      "shard": 6,
+      "tag": "4lzf_s6"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 197.61,
+      "pdb": "4lzf",
+      "shard": 7,
+      "tag": "4lzf_s7"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 154.58,
+      "pdb": "4lzf",
+      "shard": 8,
+      "tag": "4lzf_s8"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 146.25,
+      "pdb": "4lzf",
+      "shard": 9,
+      "tag": "4lzf_s9"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 146.3,
+      "pdb": "4lzf",
+      "shard": 10,
+      "tag": "4lzf_s10"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 150.8,
+      "pdb": "4lzf",
+      "shard": 11,
+      "tag": "4lzf_s11"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 144.59,
+      "pdb": "4lzf",
+      "shard": 12,
+      "tag": "4lzf_s12"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 145.34,
+      "pdb": "4lzf",
+      "shard": 13,
+      "tag": "4lzf_s13"
+    },
+    {
+      "gpu": 5,
+      "count": 5,
+      "seconds": 131.28,
+      "pdb": "5ei3",
+      "shard": 14,
+      "tag": "5ei3_s14"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 191.69,
+      "pdb": "1f47",
+      "shard": 0,
+      "tag": "1f47_s0"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 187.06,
+      "pdb": "1f47",
+      "shard": 1,
+      "tag": "1f47_s1"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 190.46,
+      "pdb": "1f47",
+      "shard": 2,
+      "tag": "1f47_s2"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 188.69,
+      "pdb": "1f47",
+      "shard": 3,
+      "tag": "1f47_s3"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 187.39,
+      "pdb": "1f47",
+      "shard": 4,
+      "tag": "1f47_s4"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 183.25,
+      "pdb": "1f47",
+      "shard": 5,
+      "tag": "1f47_s5"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 186.88,
+      "pdb": "1f47",
+      "shard": 6,
+      "tag": "1f47_s6"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 188.26,
+      "pdb": "1f47",
+      "shard": 7,
+      "tag": "1f47_s7"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 146.14,
+      "pdb": "1f47",
+      "shard": 8,
+      "tag": "1f47_s8"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 144.09,
+      "pdb": "1f47",
+      "shard": 9,
+      "tag": "1f47_s9"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 143.1,
+      "pdb": "1f47",
+      "shard": 10,
+      "tag": "1f47_s10"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 144.0,
+      "pdb": "1f47",
+      "shard": 11,
+      "tag": "1f47_s11"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 178.94,
+      "pdb": "3obq",
+      "shard": 0,
+      "tag": "3obq_s0"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 174.61,
+      "pdb": "3obq",
+      "shard": 1,
+      "tag": "3obq_s1"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 182.89,
+      "pdb": "3obq",
+      "shard": 2,
+      "tag": "3obq_s2"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 182.58,
+      "pdb": "3obq",
+      "shard": 3,
+      "tag": "3obq_s3"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 189.53,
+      "pdb": "3obq",
+      "shard": 4,
+      "tag": "3obq_s4"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 185.71,
+      "pdb": "3obq",
+      "shard": 5,
+      "tag": "3obq_s5"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 182.11,
+      "pdb": "3obq",
+      "shard": 6,
+      "tag": "3obq_s6"
+    },
+    {
+      "gpu": 4,
+      "count": 4,
+      "seconds": 116.1,
+      "pdb": "3emw",
+      "shard": 13,
+      "tag": "3emw_s13"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 175.2,
+      "pdb": "2cny",
+      "shard": 0,
+      "tag": "2cny_s0"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 169.76,
+      "pdb": "2cny",
+      "shard": 1,
+      "tag": "2cny_s1"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 177.34,
+      "pdb": "2cny",
+      "shard": 2,
+      "tag": "2cny_s2"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 175.46,
+      "pdb": "2cny",
+      "shard": 3,
+      "tag": "2cny_s3"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 181.8,
+      "pdb": "2cny",
+      "shard": 4,
+      "tag": "2cny_s4"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 181.33,
+      "pdb": "2cny",
+      "shard": 5,
+      "tag": "2cny_s5"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 177.06,
+      "pdb": "2cny",
+      "shard": 6,
+      "tag": "2cny_s6"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 175.74,
+      "pdb": "2cny",
+      "shard": 7,
+      "tag": "2cny_s7"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 131.25,
+      "pdb": "2cny",
+      "shard": 8,
+      "tag": "2cny_s8"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 163.12,
+      "pdb": "2cny",
+      "shard": 9,
+      "tag": "2cny_s9"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 129.69,
+      "pdb": "2cny",
+      "shard": 10,
+      "tag": "2cny_s10"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 133.65,
+      "pdb": "2cny",
+      "shard": 11,
+      "tag": "2cny_s11"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 180.82,
+      "pdb": "2vzg",
+      "shard": 0,
+      "tag": "2vzg_s0"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 183.36,
+      "pdb": "2vzg",
+      "shard": 1,
+      "tag": "2vzg_s1"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 185.7,
+      "pdb": "2vzg",
+      "shard": 2,
+      "tag": "2vzg_s2"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 183.06,
+      "pdb": "2vzg",
+      "shard": 3,
+      "tag": "2vzg_s3"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 175.78,
+      "pdb": "2vzg",
+      "shard": 4,
+      "tag": "2vzg_s4"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 179.62,
+      "pdb": "2vzg",
+      "shard": 5,
+      "tag": "2vzg_s5"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 185.74,
+      "pdb": "2vzg",
+      "shard": 6,
+      "tag": "2vzg_s6"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 183.97,
+      "pdb": "2vzg",
+      "shard": 7,
+      "tag": "2vzg_s7"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 166.46,
+      "pdb": "2vzg",
+      "shard": 8,
+      "tag": "2vzg_s8"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 136.15,
+      "pdb": "2vzg",
+      "shard": 9,
+      "tag": "2vzg_s9"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 133.31,
+      "pdb": "2vzg",
+      "shard": 10,
+      "tag": "2vzg_s10"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 131.87,
+      "pdb": "2vzg",
+      "shard": 11,
+      "tag": "2vzg_s11"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 131.19,
+      "pdb": "2xcb",
+      "shard": 0,
+      "tag": "2xcb_s0"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 133.5,
+      "pdb": "2xcb",
+      "shard": 1,
+      "tag": "2xcb_s1"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 137.31,
+      "pdb": "2xcb",
+      "shard": 2,
+      "tag": "2xcb_s2"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 132.83,
+      "pdb": "2xcb",
+      "shard": 3,
+      "tag": "2xcb_s3"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 131.89,
+      "pdb": "2xcb",
+      "shard": 4,
+      "tag": "2xcb_s4"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 131.64,
+      "pdb": "2xcb",
+      "shard": 5,
+      "tag": "2xcb_s5"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 133.46,
+      "pdb": "2xcb",
+      "shard": 6,
+      "tag": "2xcb_s6"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 131.31,
+      "pdb": "2xcb",
+      "shard": 7,
+      "tag": "2xcb_s7"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 131.9,
+      "pdb": "2xcb",
+      "shard": 8,
+      "tag": "2xcb_s8"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 134.73,
+      "pdb": "2xcb",
+      "shard": 9,
+      "tag": "2xcb_s9"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 133.38,
+      "pdb": "2xcb",
+      "shard": 10,
+      "tag": "2xcb_s10"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 133.27,
+      "pdb": "2xcb",
+      "shard": 11,
+      "tag": "2xcb_s11"
+    },
+    {
+      "gpu": 0,
+      "count": 3,
+      "seconds": 99.34,
+      "pdb": "4r5i",
+      "shard": 6,
+      "tag": "4r5i_s6"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 173.99,
+      "pdb": "5j3q",
+      "shard": 0,
+      "tag": "5j3q_s0"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 174.07,
+      "pdb": "5j3q",
+      "shard": 1,
+      "tag": "5j3q_s1"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 173.95,
+      "pdb": "5j3q",
+      "shard": 2,
+      "tag": "5j3q_s2"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 178.64,
+      "pdb": "5j3q",
+      "shard": 3,
+      "tag": "5j3q_s3"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 173.03,
+      "pdb": "5j3q",
+      "shard": 4,
+      "tag": "5j3q_s4"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 179.83,
+      "pdb": "5j3q",
+      "shard": 5,
+      "tag": "5j3q_s5"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 182.57,
+      "pdb": "5j3q",
+      "shard": 6,
+      "tag": "5j3q_s6"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 179.42,
+      "pdb": "5j3q",
+      "shard": 7,
+      "tag": "5j3q_s7"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 134.25,
+      "pdb": "5j3q",
+      "shard": 8,
+      "tag": "5j3q_s8"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 133.45,
+      "pdb": "5j3q",
+      "shard": 9,
+      "tag": "5j3q_s9"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 129.4,
+      "pdb": "5j3q",
+      "shard": 10,
+      "tag": "5j3q_s10"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 162.76,
+      "pdb": "5j3q",
+      "shard": 11,
+      "tag": "5j3q_s11"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 135.21,
+      "pdb": "5j3q",
+      "shard": 12,
+      "tag": "5j3q_s12"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 136.96,
+      "pdb": "5j3q",
+      "shard": 13,
+      "tag": "5j3q_s13"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 173.47,
+      "pdb": "6e5x",
+      "shard": 0,
+      "tag": "6e5x_s0"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 177.2,
+      "pdb": "6e5x",
+      "shard": 1,
+      "tag": "6e5x_s1"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 178.15,
+      "pdb": "6e5x",
+      "shard": 2,
+      "tag": "6e5x_s2"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 178.42,
+      "pdb": "6e5x",
+      "shard": 3,
+      "tag": "6e5x_s3"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 176.88,
+      "pdb": "6e5x",
+      "shard": 4,
+      "tag": "6e5x_s4"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 171.67,
+      "pdb": "6e5x",
+      "shard": 5,
+      "tag": "6e5x_s5"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 171.02,
+      "pdb": "6e5x",
+      "shard": 6,
+      "tag": "6e5x_s6"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 173.99,
+      "pdb": "6e5x",
+      "shard": 7,
+      "tag": "6e5x_s7"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 135.59,
+      "pdb": "6e5x",
+      "shard": 8,
+      "tag": "6e5x_s8"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 131.85,
+      "pdb": "6e5x",
+      "shard": 9,
+      "tag": "6e5x_s9"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 134.95,
+      "pdb": "6e5x",
+      "shard": 10,
+      "tag": "6e5x_s10"
+    },
+    {
+      "gpu": 3,
+      "count": 7,
+      "seconds": 148.36,
+      "pdb": "2cny",
+      "shard": 12,
+      "tag": "2cny_s12"
+    },
+    {
+      "gpu": 2,
+      "count": 5,
+      "seconds": 105.65,
+      "pdb": "4lzf",
+      "shard": 14,
+      "tag": "4lzf_s14"
+    },
+    {
+      "gpu": 4,
+      "count": 7,
+      "seconds": 126.55,
+      "pdb": "2vzg",
+      "shard": 12,
+      "tag": "2vzg_s12"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 168.58,
+      "pdb": "5d94",
+      "shard": 0,
+      "tag": "5d94_s0"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 178.54,
+      "pdb": "5d94",
+      "shard": 1,
+      "tag": "5d94_s1"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 178.32,
+      "pdb": "5d94",
+      "shard": 2,
+      "tag": "5d94_s2"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 179.46,
+      "pdb": "5d94",
+      "shard": 3,
+      "tag": "5d94_s3"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 177.12,
+      "pdb": "5d94",
+      "shard": 4,
+      "tag": "5d94_s4"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 182.7,
+      "pdb": "5d94",
+      "shard": 5,
+      "tag": "5d94_s5"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 176.43,
+      "pdb": "5d94",
+      "shard": 6,
+      "tag": "5d94_s6"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 172.85,
+      "pdb": "5d94",
+      "shard": 7,
+      "tag": "5d94_s7"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 134.69,
+      "pdb": "5d94",
+      "shard": 8,
+      "tag": "5d94_s8"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 132.13,
+      "pdb": "5d94",
+      "shard": 9,
+      "tag": "5d94_s9"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 132.97,
+      "pdb": "5d94",
+      "shard": 10,
+      "tag": "5d94_s10"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 165.03,
+      "pdb": "5d94",
+      "shard": 11,
+      "tag": "5d94_s11"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 129.38,
+      "pdb": "5d94",
+      "shard": 12,
+      "tag": "5d94_s12"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 165.9,
+      "pdb": "1ywo",
+      "shard": 0,
+      "tag": "1ywo_s0"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 161.11,
+      "pdb": "1ywo",
+      "shard": 1,
+      "tag": "1ywo_s1"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 161.05,
+      "pdb": "1ywo",
+      "shard": 2,
+      "tag": "1ywo_s2"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 162.85,
+      "pdb": "1ywo",
+      "shard": 3,
+      "tag": "1ywo_s3"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 166.54,
+      "pdb": "3plu",
+      "shard": 0,
+      "tag": "3plu_s0"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 166.29,
+      "pdb": "3plu",
+      "shard": 1,
+      "tag": "3plu_s1"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 163.31,
+      "pdb": "3plu",
+      "shard": 2,
+      "tag": "3plu_s2"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 162.15,
+      "pdb": "3plu",
+      "shard": 3,
+      "tag": "3plu_s3"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 144.61,
+      "pdb": "3plu",
+      "shard": 4,
+      "tag": "3plu_s4"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 115.09,
+      "pdb": "3plu",
+      "shard": 5,
+      "tag": "3plu_s5"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 109.62,
+      "pdb": "3plu",
+      "shard": 6,
+      "tag": "3plu_s6"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 107.78,
+      "pdb": "3plu",
+      "shard": 7,
+      "tag": "3plu_s7"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 109.6,
+      "pdb": "3plu",
+      "shard": 8,
+      "tag": "3plu_s8"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 113.45,
+      "pdb": "3plu",
+      "shard": 9,
+      "tag": "3plu_s9"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 108.61,
+      "pdb": "3plu",
+      "shard": 10,
+      "tag": "3plu_s10"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 109.05,
+      "pdb": "3plu",
+      "shard": 11,
+      "tag": "3plu_s11"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 110.26,
+      "pdb": "3plu",
+      "shard": 12,
+      "tag": "3plu_s12"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 112.76,
+      "pdb": "3plu",
+      "shard": 13,
+      "tag": "3plu_s13"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 116.64,
+      "pdb": "4m5s",
+      "shard": 0,
+      "tag": "4m5s_s0"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 110.53,
+      "pdb": "4m5s",
+      "shard": 1,
+      "tag": "4m5s_s1"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 115.21,
+      "pdb": "4m5s",
+      "shard": 2,
+      "tag": "4m5s_s2"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 111.12,
+      "pdb": "4m5s",
+      "shard": 3,
+      "tag": "4m5s_s3"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 113.05,
+      "pdb": "4m5s",
+      "shard": 4,
+      "tag": "4m5s_s4"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 110.67,
+      "pdb": "4m5s",
+      "shard": 5,
+      "tag": "4m5s_s5"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 111.55,
+      "pdb": "4m5s",
+      "shard": 6,
+      "tag": "4m5s_s6"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 111.15,
+      "pdb": "4m5s",
+      "shard": 7,
+      "tag": "4m5s_s7"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 114.49,
+      "pdb": "4m5s",
+      "shard": 8,
+      "tag": "4m5s_s8"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 112.42,
+      "pdb": "4m5s",
+      "shard": 9,
+      "tag": "4m5s_s9"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 110.89,
+      "pdb": "4m5s",
+      "shard": 10,
+      "tag": "4m5s_s10"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 110.75,
+      "pdb": "4m5s",
+      "shard": 11,
+      "tag": "4m5s_s11"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 109.42,
+      "pdb": "6h7b",
+      "shard": 0,
+      "tag": "6h7b_s0"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 109.59,
+      "pdb": "6h7b",
+      "shard": 1,
+      "tag": "6h7b_s1"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 110.33,
+      "pdb": "6h7b",
+      "shard": 2,
+      "tag": "6h7b_s2"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 108.69,
+      "pdb": "6h7b",
+      "shard": 3,
+      "tag": "6h7b_s3"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 109.91,
+      "pdb": "6h7b",
+      "shard": 4,
+      "tag": "6h7b_s4"
+    },
+    {
+      "gpu": 1,
+      "count": 8,
+      "seconds": 108.19,
+      "pdb": "6h7b",
+      "shard": 5,
+      "tag": "6h7b_s5"
+    },
+    {
+      "gpu": 2,
+      "count": 8,
+      "seconds": 108.8,
+      "pdb": "6h7b",
+      "shard": 6,
+      "tag": "6h7b_s6"
+    },
+    {
+      "gpu": 0,
+      "count": 8,
+      "seconds": 109.37,
+      "pdb": "6h7b",
+      "shard": 7,
+      "tag": "6h7b_s7"
+    },
+    {
+      "gpu": 6,
+      "count": 8,
+      "seconds": 109.61,
+      "pdb": "6h7b",
+      "shard": 8,
+      "tag": "6h7b_s8"
+    },
+    {
+      "gpu": 3,
+      "count": 8,
+      "seconds": 108.96,
+      "pdb": "6h7b",
+      "shard": 9,
+      "tag": "6h7b_s9"
+    },
+    {
+      "gpu": 5,
+      "count": 8,
+      "seconds": 113.47,
+      "pdb": "6h7b",
+      "shard": 10,
+      "tag": "6h7b_s10"
+    },
+    {
+      "gpu": 7,
+      "count": 8,
+      "seconds": 109.2,
+      "pdb": "6h7b",
+      "shard": 11,
+      "tag": "6h7b_s11"
+    },
+    {
+      "gpu": 4,
+      "count": 8,
+      "seconds": 109.59,
+      "pdb": "6h7b",
+      "shard": 12,
+      "tag": "6h7b_s12"
+    },
+    {
+      "gpu": 1,
+      "count": 5,
+      "seconds": 102.06,
+      "pdb": "1f47",
+      "shard": 12,
+      "tag": "1f47_s12"
+    },
+    {
+      "gpu": 2,
+      "count": 7,
+      "seconds": 100.21,
+      "pdb": "6h7b",
+      "shard": 13,
+      "tag": "6h7b_s13"
+    },
+    {
+      "gpu": 0,
+      "count": 5,
+      "seconds": 100.32,
+      "pdb": "2xcb",
+      "shard": 12,
+      "tag": "2xcb_s12"
+    },
+    {
+      "gpu": 6,
+      "count": 5,
+      "seconds": 95.51,
+      "pdb": "6e5x",
+      "shard": 11,
+      "tag": "6e5x_s11"
+    },
+    {
+      "gpu": 3,
+      "count": 4,
+      "seconds": 83.18,
+      "pdb": "5j3q",
+      "shard": 14,
+      "tag": "5j3q_s14"
+    },
+    {
+      "gpu": 5,
+      "count": 4,
+      "seconds": 83.26,
+      "pdb": "5d94",
+      "shard": 13,
+      "tag": "5d94_s13"
+    },
+    {
+      "gpu": 7,
+      "count": 1,
+      "seconds": 65.27,
+      "pdb": "5gu4",
+      "shard": 0,
+      "tag": "5gu4_s0"
+    },
+    {
+      "gpu": 1,
+      "count": 4,
+      "seconds": 71.47,
+      "pdb": "3plu",
+      "shard": 14,
+      "tag": "3plu_s14"
+    },
+    {
+      "gpu": 4,
+      "count": 2,
+      "seconds": 56.84,
+      "pdb": "1ywo",
+      "shard": 4,
+      "tag": "1ywo_s4"
+    },
+    {
+      "gpu": 2,
+      "count": 1,
+      "seconds": 48.7,
+      "pdb": "3obq",
+      "shard": 7,
+      "tag": "3obq_s7"
+    },
+    {
+      "gpu": 6,
+      "count": 1,
+      "seconds": 46.25,
+      "pdb": "4m5s",
+      "shard": 12,
+      "tag": "4m5s_s12"
+    }
+  ]
+}

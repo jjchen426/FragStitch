@@ -1,0 +1,305 @@
+{
+  "count": 42,
+  "by_target": {
+    "3obq": 5,
+    "4m5s": 4,
+    "6h7b": 18,
+    "4lzf": 15
+  },
+  "entries": [
+    {
+      "pdb": "3obq",
+      "sequence": "SAGEAPPWP",
+      "rank": 32,
+      "cand_idx": 1159,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "3obq",
+      "sequence": "DSSPSAPSE",
+      "rank": 35,
+      "cand_idx": 1334,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "3obq",
+      "sequence": "PPLPGELAP",
+      "rank": 45,
+      "cand_idx": 933,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "3obq",
+      "sequence": "SPDPGTLAS",
+      "rank": 46,
+      "cand_idx": 945,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "3obq",
+      "sequence": "SLLDPAPLA",
+      "rank": 48,
+      "cand_idx": 968,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "4m5s",
+      "sequence": "SSSPLPVDHP",
+      "rank": 27,
+      "cand_idx": 925,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "4m5s",
+      "sequence": "SSHPLPVERP",
+      "rank": 29,
+      "cand_idx": 948,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "4m5s",
+      "sequence": "ERVLSIPSVP",
+      "rank": 49,
+      "cand_idx": 1509,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4m5s",
+      "sequence": "MRVLSIPLLP",
+      "rank": 50,
+      "cand_idx": 1562,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "PLWEETSFRLP",
+      "rank": 21,
+      "cand_idx": 1328,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "SLWDENPYPKL",
+      "rank": 29,
+      "cand_idx": 1452,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "SLWDENPDPKL",
+      "rank": 30,
+      "cand_idx": 1683,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "SFHYEETDLRL",
+      "rank": 31,
+      "cand_idx": 981,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "TPLNPEAEPYS",
+      "rank": 32,
+      "cand_idx": 989,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "SFSWEDTSLRL",
+      "rank": 33,
+      "cand_idx": 990,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "HFHYEETSLRL",
+      "rank": 34,
+      "cand_idx": 995,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "HFSFEETDLSL",
+      "rank": 37,
+      "cand_idx": 1107,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "TPLNPNAPPYR",
+      "rank": 39,
+      "cand_idx": 1166,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "HFHFEETDLKL",
+      "rank": 40,
+      "cand_idx": 1184,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "FSFESLPDVHL",
+      "rank": 41,
+      "cand_idx": 1190,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "SFSFEDTDLKL",
+      "rank": 42,
+      "cand_idx": 1201,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "SHWEEHPDVHL",
+      "rank": 43,
+      "cand_idx": 1204,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "FSFESLPDVKL",
+      "rank": 44,
+      "cand_idx": 1225,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "HFSWEDTDLRV",
+      "rank": 45,
+      "cand_idx": 1227,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "SFSFEPTDLKL",
+      "rank": 47,
+      "cand_idx": 1272,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "HFSFEETTLSL",
+      "rank": 48,
+      "cand_idx": 1273,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "6h7b",
+      "sequence": "HFTFEETDLTL",
+      "rank": 49,
+      "cand_idx": 1287,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "STAPAHPANSED",
+      "rank": 23,
+      "cand_idx": 934,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "EEAEEPETAPES",
+      "rank": 24,
+      "cand_idx": 956,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "EEAEEPETAPAH",
+      "rank": 25,
+      "cand_idx": 964,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "PFPEPTPADYFR",
+      "rank": 26,
+      "cand_idx": 993,
+      "source_wave": "historical_1k"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "LLPEAPPAGAGR",
+      "rank": 28,
+      "cand_idx": 1016,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "SSAPALPDLPES",
+      "rank": 29,
+      "cand_idx": 1024,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "PYPEPTPAHYFR",
+      "rank": 31,
+      "cand_idx": 1056,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "SHPPPPHHPPES",
+      "rank": 32,
+      "cand_idx": 1066,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "SAEEPETAPPLP",
+      "rank": 33,
+      "cand_idx": 1068,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "ELPEPTPAHYYR",
+      "rank": 36,
+      "cand_idx": 1118,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "PAPEPEPAPPPP",
+      "rank": 39,
+      "cand_idx": 1135,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "EEAEEPETAPTP",
+      "rank": 40,
+      "cand_idx": 1169,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "ESAEEPETAPAH",
+      "rank": 44,
+      "cand_idx": 1199,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "PAELPEPAPPLP",
+      "rank": 46,
+      "cand_idx": 1237,
+      "source_wave": "e0_topup"
+    },
+    {
+      "pdb": "4lzf",
+      "sequence": "ETAEEPETAPAQ",
+      "rank": 49,
+      "cand_idx": 1269,
+      "source_wave": "e0_topup"
+    }
+  ]
+}

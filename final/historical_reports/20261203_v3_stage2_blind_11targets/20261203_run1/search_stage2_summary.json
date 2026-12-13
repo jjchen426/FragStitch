@@ -1,0 +1,120 @@
+{
+  "status": "completed",
+  "targets": 11,
+  "suite_wall_s": 308.02,
+  "total_logical": 31829,
+  "total_geom": 29436,
+  "total_cpu_s": 8739.58,
+  "per_target": [
+    {
+      "pdb": "4r5i",
+      "length": 6,
+      "skipped": false,
+      "logical": 8865,
+      "geom": 8693,
+      "evals": 10000,
+      "wall_s": 123.45,
+      "cpu_s": 321.17
+    },
+    {
+      "pdb": "3emw",
+      "length": 7,
+      "skipped": false,
+      "logical": 6201,
+      "geom": 5651,
+      "evals": 10000,
+      "wall_s": 74.49,
+      "cpu_s": 400.3
+    },
+    {
+      "pdb": "2xcb",
+      "length": 8,
+      "skipped": false,
+      "logical": 6273,
+      "geom": 5485,
+      "evals": 10000,
+      "wall_s": 62.66,
+      "cpu_s": 370.79
+    },
+    {
+      "pdb": "5wfv",
+      "length": 9,
+      "skipped": false,
+      "logical": 5251,
+      "geom": 4588,
+      "evals": 10000,
+      "wall_s": 139.62,
+      "cpu_s": 838.13
+    },
+    {
+      "pdb": "4m5s",
+      "length": 10,
+      "skipped": false,
+      "logical": 3282,
+      "geom": 3090,
+      "evals": 10000,
+      "wall_s": 171.14,
+      "cpu_s": 934.76
+    },
+    {
+      "pdb": "1rxz",
+      "length": 11,
+      "skipped": false,
+      "logical": 1566,
+      "geom": 1540,
+      "evals": 10000,
+      "wall_s": 160.28,
+      "cpu_s": 941.71
+    },
+    {
+      "pdb": "5d94",
+      "length": 12,
+      "skipped": false,
+      "logical": 166,
+      "geom": 166,
+      "evals": 10000,
+      "wall_s": 186.21,
+      "cpu_s": 873.27
+    },
+    {
+      "pdb": "5v3r",
+      "length": 13,
+      "skipped": false,
+      "logical": 35,
+      "geom": 35,
+      "evals": 10000,
+      "wall_s": 126.8,
+      "cpu_s": 859.22
+    },
+    {
+      "pdb": "5ei3",
+      "length": 14,
+      "skipped": false,
+      "logical": 157,
+      "geom": 155,
+      "evals": 10000,
+      "wall_s": 184.55,
+      "cpu_s": 1112.81
+    },
+    {
+      "pdb": "6g5g",
+      "length": 18,
+      "skipped": false,
+      "logical": 5,
+      "geom": 5,
+      "evals": 10000,
+      "wall_s": 158.34,
+      "cpu_s": 1082.99
+    },
+    {
+      "pdb": "5fml",
+      "length": 19,
+      "skipped": false,
+      "logical": 28,
+      "geom": 28,
+      "evals": 10000,
+      "wall_s": 150.07,
+      "cpu_s": 1004.43
+    }
+  ]
+}

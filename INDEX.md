@@ -29,9 +29,34 @@ grep -rlF --include='*.sh' 'benchmark/' experiments
 rg -g 'README.md' '^# \[进行中\]' experiments
 ```
 
-## 三、旧仓历史与出处对照
+## 三、已结案与暂停历史拼接实验索引（`experiments/2026-12/` + `final/historical_reports/`）
 
-- **历史总索引（保留于旧仓）**：`/home/junjiechen/work/AFscreening/method_development/rfdscreening/INDEX.md`（检索 17 项 `locked`、2 项 `paused` 历史片段拼接实验、`surface/` 表面扫描与旧版外层演进稿 `fragment_stitch/EVOLUTION_V1_TO_V3.md`）。
-- **原活动实验位置**：`/home/junjiechen/work/AFscreening/method_development/rfdscreening/fragment_stitch/experiments/20261212_streamlined_v3_14target_10k_benchmark/`（来源提交 `AFscreening@84a4879`）。
-- **引擎内层演进稿**：随 `engine/` 子模块提供，位于 [engine/EVOLUTION_V1_TO_V3.md](engine/EVOLUTION_V1_TO_V3.md)（与旧仓外层历史稿分别保留）。
-- **共享只读资产与工具说明**：[shared/README.md](shared/README.md) · [tools/README.md](tools/README.md)。
+全部 19 项历史片段拼接实验已按“单一复现入口 `run.py` + 版本/结论 `README.md` + 归档报告 `final/historical_reports/`”收束进本仓；有用正/负结果原始数据保留于 `runs/`，已验证错误或中止支线的原始数据已清理并沉淀报告。完整演进决策链见 [doc/evolution_and_conclusions.md](doc/evolution_and_conclusions.md)，归档报告总目录见 [final/historical_reports/README.md](final/historical_reports/README.md)。
+
+| 实验目录（`experiments/2026-12/`） | 状态 | 引擎版本 | 原始数据去向 | 入口 |
+| :--- | :---: | :---: | :--- | :--- |
+| `20261211_decoupled_backbone_evaluation_and_calibration` | `locked` | `da0a817` | 保留（Wave 2 随在跑作业结束迁入） | [README](experiments/2026-12/20261211_decoupled_backbone_evaluation_and_calibration/README.md) · [run.py](experiments/2026-12/20261211_decoupled_backbone_evaluation_and_calibration/run.py) |
+| `20261210_typed_dp_navigation_and_trimmed_roots` | `locked` | `f65d6d4` | 保留有用运行于 `runs/`（已清错误 `b2_v1`） | [README](experiments/2026-12/20261210_typed_dp_navigation_and_trimmed_roots/README.md) · [run.py](experiments/2026-12/20261210_typed_dp_navigation_and_trimmed_roots/run.py) |
+| `20261210_upstream_seam_accounting_and_loss_audit` | `locked` | `575b466` | 保留于 `runs/` | [README](experiments/2026-12/20261210_upstream_seam_accounting_and_loss_audit/README.md) · [run.py](experiments/2026-12/20261210_upstream_seam_accounting_and_loss_audit/run.py) |
+| `20261210_strain_tier_scoring_and_overlap_relaxation` | `locked` | `653849a` | 保留于 `runs/` | [README](experiments/2026-12/20261210_strain_tier_scoring_and_overlap_relaxation/README.md) · [run.py](experiments/2026-12/20261210_strain_tier_scoring_and_overlap_relaxation/run.py) |
+| `20261209_direct_prescreen_and_overlap_priority` | `locked` | `653849a` | 保留（Wave 2 随软链底座迁入） | [README](experiments/2026-12/20261209_direct_prescreen_and_overlap_priority/README.md) · [run.py](experiments/2026-12/20261209_direct_prescreen_and_overlap_priority/run.py) |
+| `20261208_af3_validation_across_peptide_lengths` | `locked` | `a322c96` | 保留（Wave 2 随 41,300 软链底座迁入） | [README](experiments/2026-12/20261208_af3_validation_across_peptide_lengths/README.md) · [run.py](experiments/2026-12/20261208_af3_validation_across_peptide_lengths/run.py) |
+| `20261208_score_layer_rama_filter` | `locked` | `a322c96` | 保留于 `runs/` | [README](experiments/2026-12/20261208_score_layer_rama_filter/README.md) · [run.py](experiments/2026-12/20261208_score_layer_rama_filter/run.py) |
+| `20261205_hotspot_expansion_for_long_peptides` | `locked` | `37707d8` | 保留（Wave 2 随软链底座迁入） | [README](experiments/2026-12/20261205_hotspot_expansion_for_long_peptides/README.md) · [run.py](experiments/2026-12/20261205_hotspot_expansion_for_long_peptides/run.py) |
+| `20261205_feedback_vs_static_parent_selection` | `locked` | `37707d8` | 保留于 `runs/` | [README](experiments/2026-12/20261205_feedback_vs_static_parent_selection/README.md) · [run.py](experiments/2026-12/20261205_feedback_vs_static_parent_selection/run.py) |
+| `20261205_leave_one_target_out_ranking` | `locked` | `37707d8` | 保留于 `runs/` | [README](experiments/2026-12/20261205_leave_one_target_out_ranking/README.md) · [run.py](experiments/2026-12/20261205_leave_one_target_out_ranking/run.py) |
+| `20261205_sampling_budget_and_method_mix` | `locked` | `37707d8` | 保留于 `runs/` | [README](experiments/2026-12/20261205_sampling_budget_and_method_mix/README.md) · [run.py](experiments/2026-12/20261205_sampling_budget_and_method_mix/run.py) |
+| `20261205_stitching_with_boltzgen_fragments` | `locked` | `37707d8` | 保留于 `runs/` | [README](experiments/2026-12/20261205_stitching_with_boltzgen_fragments/README.md) · [run.py](experiments/2026-12/20261205_stitching_with_boltzgen_fragments/run.py) |
+| `20261205_partial_diffusion_vs_original_backbones` | `locked` | `37707d8` | 保留于 `runs/` | [README](experiments/2026-12/20261205_partial_diffusion_vs_original_backbones/README.md) · [run.py](experiments/2026-12/20261205_partial_diffusion_vs_original_backbones/run.py) |
+| `20261205_search_rules_and_candidate_yield` | `locked` | `37707d8` | 保留于 `runs/` | [README](experiments/2026-12/20261205_search_rules_and_candidate_yield/README.md) · [run.py](experiments/2026-12/20261205_search_rules_and_candidate_yield/run.py) |
+| `20261205_bridging_gaps_between_fragments` | `paused` | `37707d8` | 已清原始数据（报告留存 `final/`） | [README](experiments/2026-12/20261205_bridging_gaps_between_fragments/README.md) · [run.py](experiments/2026-12/20261205_bridging_gaps_between_fragments/run.py) |
+| `20261205_stitching_on_held_out_targets` | `paused` | `37707d8` | 已清原始数据（报告留存 `final/`） | [README](experiments/2026-12/20261205_stitching_on_held_out_targets/README.md) · [run.py](experiments/2026-12/20261205_stitching_on_held_out_targets/run.py) |
+| `20261204_stitching_vs_direct_at_equal_budget` | `locked` | `37707d8` | 保留于 `runs/` | [README](experiments/2026-12/20261204_stitching_vs_direct_at_equal_budget/README.md) · [run.py](experiments/2026-12/20261204_stitching_vs_direct_at_equal_budget/run.py) |
+| `20261203_v3_stage2_blind_11targets` | `locked` | `37707d8` | 保留于 `runs/` | [README](experiments/2026-12/20261203_v3_stage2_blind_11targets/README.md) · [run.py](experiments/2026-12/20261203_v3_stage2_blind_11targets/run.py) |
+| `20261201_direct_rfd4_fixed_budget` | `locked` | `37707d8` | 保留于 `runs/` | [README](experiments/2026-12/20261201_direct_rfd4_fixed_budget/README.md) · [run.py](experiments/2026-12/20261201_direct_rfd4_fixed_budget/run.py) |
+
+## 四、专题计划、周报与共享资产入口
+
+- **专题研究方案（01–09）与总纲**：[doc/rfdscreening.md](doc/rfdscreening.md) · `doc/plans/` · [55 靶干净线性来源池底表](doc/usable_linear_dataset_55targets.md) · `doc/reports/`（BBscreening 与片段拼接周报）。
+- **共享只读资产与工具说明**：[shared/README.md](shared/README.md) · [shared/PROTOCOL.md](shared/PROTOCOL.md) · [tools/README.md](tools/README.md)。
+- **旧仓在跑作业交接说明**：`AFscreening` 仅留存 `full_surface` 相关代码与成果；当前仍在旧仓运行的 `allcl_all28_mpnn`（`PID 3986305`）完成后，将连同剩余 5 个在跑关联底座与 `runs/shared/` 整树切换至本仓。

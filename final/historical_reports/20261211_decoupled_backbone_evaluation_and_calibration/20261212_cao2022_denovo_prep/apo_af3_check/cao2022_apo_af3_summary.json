@@ -1,0 +1,260 @@
+{
+  "created_utc": "2026-12-11T19:33:04.978877+00:00",
+  "n_sites": 13,
+  "n_fold_ok_lt2A": 9,
+  "max_global_ca_rmsd_A": 52.511,
+  "max_hotspot_ca_rmsd_A": 53.989,
+  "wall_seconds": 198.73,
+  "sites": [
+    {
+      "site_id": "h3_ha_4fnk",
+      "protein_id": "H3_HA",
+      "receptor_length": 172,
+      "af3_unpaired_msa_depth": 822,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 52.511,
+      "global_bb_rmsd_A": 52.406,
+      "hotspot_ca_rmsd_A": 53.989,
+      "mean_plddt": 79.89,
+      "hotspot_mean_plddt": 77.64,
+      "fold_ok_ca_lt2A": false
+    },
+    {
+      "site_id": "trka_1www",
+      "protein_id": "TrkA",
+      "receptor_length": 101,
+      "af3_unpaired_msa_depth": 1426,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 0.486,
+      "global_bb_rmsd_A": 0.492,
+      "hotspot_ca_rmsd_A": 0.296,
+      "mean_plddt": 90.84,
+      "hotspot_mean_plddt": 86.59,
+      "fold_ok_ca_lt2A": true
+    },
+    {
+      "site_id": "fgfr2_1ev2",
+      "protein_id": "FGFR2",
+      "receptor_length": 114,
+      "af3_unpaired_msa_depth": 2599,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 2.955,
+      "global_bb_rmsd_A": 2.949,
+      "hotspot_ca_rmsd_A": 1.809,
+      "mean_plddt": 87.25,
+      "hotspot_mean_plddt": 87.03,
+      "fold_ok_ca_lt2A": false
+    },
+    {
+      "site_id": "egfrn_1mox",
+      "protein_id": "EGFR",
+      "receptor_length": 165,
+      "af3_unpaired_msa_depth": 5772,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 1.139,
+      "global_bb_rmsd_A": 1.13,
+      "hotspot_ca_rmsd_A": 0.44,
+      "mean_plddt": 91.32,
+      "hotspot_mean_plddt": 96.02,
+      "fold_ok_ca_lt2A": true
+    },
+    {
+      "site_id": "egfrc_4uv7",
+      "protein_id": "EGFR",
+      "receptor_length": 171,
+      "af3_unpaired_msa_depth": 6440,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 1.034,
+      "global_bb_rmsd_A": 1.029,
+      "hotspot_ca_rmsd_A": 1.491,
+      "mean_plddt": 96.85,
+      "hotspot_mean_plddt": 97.07,
+      "fold_ok_ca_lt2A": true
+    },
+    {
+      "site_id": "pdgfr_3mjg",
+      "protein_id": "PDGFR",
+      "receptor_length": 202,
+      "af3_unpaired_msa_depth": 2769,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 2.129,
+      "global_bb_rmsd_A": 2.074,
+      "hotspot_ca_rmsd_A": 1.622,
+      "mean_plddt": 91.37,
+      "hotspot_mean_plddt": 86.52,
+      "fold_ok_ca_lt2A": false
+    },
+    {
+      "site_id": "ir_4zxb",
+      "protein_id": "IR",
+      "receptor_length": 156,
+      "af3_unpaired_msa_depth": 6430,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 0.739,
+      "global_bb_rmsd_A": 0.704,
+      "hotspot_ca_rmsd_A": 0.254,
+      "mean_plddt": 95.38,
+      "hotspot_mean_plddt": 98.21,
+      "fold_ok_ca_lt2A": true
+    },
+    {
+      "site_id": "igf1r_5u8r",
+      "protein_id": "IGF1R",
+      "receptor_length": 151,
+      "af3_unpaired_msa_depth": 5525,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 1.409,
+      "global_bb_rmsd_A": 1.42,
+      "hotspot_ca_rmsd_A": 0.437,
+      "mean_plddt": 94.08,
+      "hotspot_mean_plddt": 96.94,
+      "fold_ok_ca_lt2A": true
+    },
+    {
+      "site_id": "tie2_2gy7",
+      "protein_id": "TIE2",
+      "receptor_length": 188,
+      "af3_unpaired_msa_depth": 377,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 1.35,
+      "global_bb_rmsd_A": 1.381,
+      "hotspot_ca_rmsd_A": 1.045,
+      "mean_plddt": 90.55,
+      "hotspot_mean_plddt": 96.25,
+      "fold_ok_ca_lt2A": true
+    },
+    {
+      "site_id": "il7ra_3di3",
+      "protein_id": "IL-7Ra",
+      "receptor_length": 193,
+      "af3_unpaired_msa_depth": 610,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 0.842,
+      "global_bb_rmsd_A": 0.846,
+      "hotspot_ca_rmsd_A": 0.779,
+      "mean_plddt": 97.54,
+      "hotspot_mean_plddt": 96.11,
+      "fold_ok_ca_lt2A": true
+    },
+    {
+      "site_id": "cd3d_1xiw",
+      "protein_id": "CD3d",
+      "receptor_length": 71,
+      "af3_unpaired_msa_depth": 169,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 2.08,
+      "global_bb_rmsd_A": 2.052,
+      "hotspot_ca_rmsd_A": 2.278,
+      "mean_plddt": 89.54,
+      "hotspot_mean_plddt": 91.64,
+      "fold_ok_ca_lt2A": false
+    },
+    {
+      "site_id": "tgfb_3kfd",
+      "protein_id": "TGFb",
+      "receptor_length": 112,
+      "af3_unpaired_msa_depth": 6839,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 1.078,
+      "global_bb_rmsd_A": 1.129,
+      "hotspot_ca_rmsd_A": 1.211,
+      "mean_plddt": 93.29,
+      "hotspot_mean_plddt": 96.32,
+      "fold_ok_ca_lt2A": true
+    },
+    {
+      "site_id": "virb8_4o3v",
+      "protein_id": "VirB8",
+      "receptor_length": 142,
+      "af3_unpaired_msa_depth": 79,
+      "af3_n_templates": 4,
+      "global_ca_rmsd_A": 1.221,
+      "global_bb_rmsd_A": 1.237,
+      "hotspot_ca_rmsd_A": 0.313,
+      "mean_plddt": 95.03,
+      "hotspot_mean_plddt": 97.9,
+      "fold_ok_ca_lt2A": true
+    }
+  ],
+  "template_pin_remediation": {
+    "h3_ha_4fnk": {
+      "nomsa_ex": {
+        "global_ca_rmsd_A": 52.122,
+        "hotspot_ca_rmsd_A": 53.153
+      },
+      "msa_crys": {
+        "global_ca_rmsd_A": 5.678,
+        "hotspot_ca_rmsd_A": 1.824
+      },
+      "nomsa_crys": {
+        "global_ca_rmsd_A": 52.719,
+        "hotspot_ca_rmsd_A": 53.707
+      }
+    },
+    "fgfr2_1ev2": {
+      "nomsa_ex": {
+        "global_ca_rmsd_A": 4.449,
+        "hotspot_ca_rmsd_A": 2.775
+      },
+      "msa_crys": {
+        "global_ca_rmsd_A": 2.894,
+        "hotspot_ca_rmsd_A": 1.783
+      },
+      "nomsa_crys": {
+        "global_ca_rmsd_A": 3.944,
+        "hotspot_ca_rmsd_A": 2.369
+      }
+    },
+    "pdgfr_3mjg": {
+      "nomsa_ex": {
+        "global_ca_rmsd_A": 16.709,
+        "hotspot_ca_rmsd_A": 15.53
+      },
+      "msa_crys": {
+        "global_ca_rmsd_A": 1.358,
+        "hotspot_ca_rmsd_A": 1.257
+      },
+      "nomsa_crys": {
+        "global_ca_rmsd_A": 0.571,
+        "hotspot_ca_rmsd_A": 0.331
+      }
+    },
+    "cd3d_1xiw": {
+      "nomsa_ex": {
+        "global_ca_rmsd_A": 2.324,
+        "hotspot_ca_rmsd_A": 2.2
+      },
+      "msa_crys": {
+        "global_ca_rmsd_A": 1.405,
+        "hotspot_ca_rmsd_A": 0.737
+      },
+      "nomsa_crys": {
+        "global_ca_rmsd_A": 1.502,
+        "hotspot_ca_rmsd_A": 0.757
+      }
+    }
+  },
+  "n_hotspot_ok_lt2A_with_msa_crys": 13,
+  "n_global_ok_lt2A_with_msa_crys": 11,
+  "masked_crystal_pin_verified": {
+    "cd3d_1xiw": {
+      "global_ca_rmsd_A": 1.718,
+      "hotspot_ca_rmsd_A": 2.198
+    },
+    "fgfr2_1ev2": {
+      "global_ca_rmsd_A": 2.929,
+      "hotspot_ca_rmsd_A": 1.72
+    }
+  },
+  "n_hotspot_ok_lt2A_with_masked_msa_crys": 12,
+  "n_global_ok_lt2A_with_masked_msa_crys": 11,
+  "masked_apo_hotspot_gt2A_sites": [
+    "cd3d_1xiw"
+  ],
+  "crystal_pinned_sites": [
+    "h3_ha_4fnk",
+    "pdgfr_3mjg",
+    "cd3d_1xiw",
+    "fgfr2_1ev2"
+  ]
+}
