@@ -105,8 +105,8 @@ benchmark:
     checkpoint: /home/junjiechen/install/RFdiffusion/models/Complex_base_ckpt.pt
     diffusion_steps: 50
 dataset:
-  source_dir: ../../../../../dataset/cyclic_targets
-  representatives_dir: ../../../../../dataset/cyclic_targets/homology/nonredundant
+  source_dir: ../../../../../AFscreening/dataset/cyclic_targets
+  representatives_dir: ../../../../../AFscreening/dataset/cyclic_targets/homology/nonredundant
 selection:
   peptide_length_exclusive_max: 20
   peptide_contact_fraction_min: 0.8

@@ -174,18 +174,29 @@ class ReferenceAnalysisTest(unittest.TestCase):
                      if row["hotspot_id"] == "A11" and row["sample_index"] == "0")
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
+            old_br = "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark"
+            new_br = str(HERE.parents[2] / "runs/bbscreening_benchmark")
             settings = common.read_run_settings(run)
+            if isinstance(settings.get("inputs_dir"), str):
+                settings["inputs_dir"] = settings["inputs_dir"].replace(old_br, new_br)
             settings.update(output_dir=str(root), final_dir=str(root / "final"))
             common.write_yaml(root / "settings.yaml", settings)
             destination = root / "results/analysis/2vzg"
             destination.mkdir(parents=True)
-            task.update(row={**task["row"], "run_root": str(root)}, results_dir=str(destination),
-                        summary_path=str(root / "summary.yaml"), generated_glob=saved["generated_path"])
+            gen_path = saved["generated_path"].replace(old_br, new_br)
+            row = {
+                k: (v.replace(old_br, new_br) if isinstance(v, str) else v)
+                for k, v in task["row"].items()
+            }
+            row["run_root"] = str(root)
+            task.update(row=row, results_dir=str(destination),
+                        summary_path=str(root / "summary.yaml"), generated_glob=gen_path)
             common.write_yaml(root / "task.yaml", task)
             with contextlib.redirect_stdout(io.StringIO()):
                 analysis.analyze_task(root / "task.yaml", summarize=False)
             actual = common.read_csv(destination / "samples.csv")[0]
-            self.assertEqual(actual, saved)
+            expected_saved = {**saved, "generated_path": gen_path}
+            self.assertEqual(actual, expected_saved)
             for name in ("sample_window_rmsd.csv.gz", "sample_residue_rmsd.csv.gz"):
                 expected = [row for row in common.read_csv(original / name)
                             if row["hotspot_id"] == "A11" and row["sample_index"] == "0"]
