@@ -24,8 +24,14 @@ case "$MODE" in
     PYTHONPATH="$ROOT/engine/src" \
       "$FOUNDRY_PY" -m unittest discover -s "$ROOT/engine/tests" -p "test_*.py" "$@"
     ;;
+  allcluster)
+    "$FOUNDRY_PY" "$HERE/run_allcluster_all28_mpnn_af3.py" "$@"
+    ;;
+  p0-audit)
+    "$FOUNDRY_PY" "$HERE/run_p0_unified_audit.py" "$@"
+    ;;
   *)
-    echo "Usage: $0 [status|test-audit|test-engine]" >&2
+    echo "Usage: $0 [status|test-audit|test-engine|allcluster|p0-audit]" >&2
     exit 2
     ;;
 esac

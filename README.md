@@ -1,6 +1,6 @@
 # FragStitch
 
-`FragStitch` 是线性与环状多肽片段拼接方法研发与天然骨架召回基准（`bbscreening_benchmark`）的独立开发仓库。成熟应用、旧全表面扫描（`src/rfdscreening_full_surface/`）与历史实验复现保留在同级旧仓 `/home/junjiechen/work/AFscreening`。
+`FragStitch` 是线性与环状多肽片段拼接方法研发与天然骨架召回基准（`bbscreening_benchmark`）的独立开发仓库。成熟应用与旧全表面扫描（`src/rfdscreening_full_surface/`、`surface/`）保留在同级旧仓 `/home/junjiechen/work/AFscreening`（已对迁出前提交打附注标签 `archive/rfdscreening-pre-fragstitch-cutover-20261214`）。
 
 ## 目录结构
 

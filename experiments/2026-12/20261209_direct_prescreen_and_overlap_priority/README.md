@@ -5,7 +5,7 @@
 - **核心引擎版本**：`653849a8199bfaa59f045865b079b7ab7959b2ae`（标签 / 分支：`v3.4-strain-tier-ready`；该提交对象已内置于本仓 `engine/`，重跑时经 `git archive` 导出至临时目录，不改动活跃 `engine/`）
 - **原脚本来源提交**：`AFscreening@84a4879aa6d0461c27bd4cf241e4da4bae346766`（原路径：`method_development/rfdscreening/fragment_stitch/experiments/20261209_direct_prescreen_and_overlap_priority/`）
 - **Python 环境**：`/home/junjiechen/miniforge3/envs/foundry/bin/python`
-- **原始数据处置**：只读底座数据正被旧仓共享软链或在跑作业 `PID 3986305` 引用，当前原位留存于 `AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261209_direct_prescreen_and_overlap_priority/`，待在跑作业结束后于 Wave 2 整树迁入 `FragStitch/runs/`。
+- **原始数据处置**：有效原始数据已整树迁入本仓 `runs/2026-12/20261209_direct_prescreen_and_overlap_priority/`（Git 忽略），内部及跨实验软链已全部更新为本仓相对路径。
 
 ## 一、实验目的
 
@@ -13,7 +13,7 @@
 
 ## 二、核心结论
 
-关键正向+诊断结论：长肽纯重叠 AF3 命中 74.9%（134/179）远高于高应变直连 12.6%，揭示高应变挤占缺陷；同时为 `20261211` 提供 469 条 `prepare` 软链底座（待 Wave 2 迁入）。
+关键正向+诊断结论：长肽纯重叠 AF3 命中 74.9%（134/179）远高于高应变直连 12.6%，揭示高应变挤占缺陷；同时为本仓 `20261211` 提供 469 条 `prepare` 软链底座。
 
 更完整的跨实验决策链与对照口径见 [演进与历史结论总表](../../../doc/evolution_and_conclusions.md) 与 [架构与评价口径](../../../doc/architecture_and_metrics.md)。
 

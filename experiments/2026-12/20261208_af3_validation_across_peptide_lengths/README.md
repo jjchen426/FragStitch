@@ -5,7 +5,7 @@
 - **核心引擎版本**：`a322c96b306c6e2e93c6525d2f3f76db464db5ac`（标签 / 分支：`v3.3-rama-score-ready`；该提交对象已内置于本仓 `engine/`，重跑时经 `git archive` 导出至临时目录，不改动活跃 `engine/`）
 - **原脚本来源提交**：`AFscreening@84a4879aa6d0461c27bd4cf241e4da4bae346766`（原路径：`method_development/rfdscreening/fragment_stitch/experiments/20261208_af3_validation_across_peptide_lengths/`）
 - **Python 环境**：`/home/junjiechen/miniforge3/envs/foundry/bin/python`
-- **原始数据处置**：只读底座数据正被旧仓共享软链或在跑作业 `PID 3986305` 引用，当前原位留存于 `AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261208_af3_validation_across_peptide_lengths/`，待在跑作业结束后于 Wave 2 整树迁入 `FragStitch/runs/`。
+- **原始数据处置**：有效原始数据已整树迁入本仓 `runs/2026-12/20261208_af3_validation_across_peptide_lengths/`（Git 忽略），内部及 `runs/shared/` 软链已全部更新为本仓相对路径。
 
 ## 一、实验目的
 
@@ -13,7 +13,7 @@
 
 ## 二、核心结论
 
-核心正向资产与只读底座：产出 55 靶干净来源池（`shared/fragments/` 含 41,300 条软链指向本目录运行体，待 Wave 2 随共享资产一起迁入 `FragStitch/runs/`）。
+核心正向资产与只读底座：产出 55 靶干净来源池（本仓 `runs/shared/fragments/` 含 41,300 条软链指向本目录运行体）。
 
 更完整的跨实验决策链与对照口径见 [演进与历史结论总表](../../../doc/evolution_and_conclusions.md) 与 [架构与评价口径](../../../doc/architecture_and_metrics.md)。
 

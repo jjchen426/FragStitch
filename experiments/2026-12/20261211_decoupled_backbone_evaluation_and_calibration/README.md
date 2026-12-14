@@ -5,7 +5,7 @@
 - **核心引擎版本**：`da0a8179cbb22d52212aff6eca73688f7082d655`（标签 / 分支：`archive/fragment-stitch-v3-1211-20261212`；该提交对象已内置于本仓 `engine/`，重跑时经 `git archive` 导出至临时目录，不改动活跃 `engine/`）
 - **原脚本来源提交**：`AFscreening@84a4879aa6d0461c27bd4cf241e4da4bae346766`（原路径：`method_development/rfdscreening/fragment_stitch/experiments/20261211_decoupled_backbone_evaluation_and_calibration/`）
 - **Python 环境**：`/home/junjiechen/miniforge3/envs/foundry/bin/python`
-- **原始数据处置**：只读底座数据正被旧仓共享软链或在跑作业 `PID 3986305` 引用，当前原位留存于 `AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261211_decoupled_backbone_evaluation_and_calibration/`，待在跑作业结束后于 Wave 2 整树迁入 `FragStitch/runs/`。
+- **原始数据处置**：有效原始数据已整树迁入本仓 `runs/2026-12/20261211_decoupled_backbone_evaluation_and_calibration/`（Git 忽略），内部及跨实验软链已全部更新为本仓相对路径。
 
 ## 一、实验目的
 
@@ -13,7 +13,7 @@
 
 ## 二、核心结论
 
-现役前代完整基线（`archive/fragment-stitch-v3-1211-20261212`）：全 14 长度达标，确立 `Geom_OK`/`Interface_OK`/`full_070` 物理门控（`0/14` 临界反例验证）与 `L6–9 balanced_roots` 负结论；当前仍在被在跑作业 PID `3986305` 只读消费，待作业结束后于 Wave 2 整树迁入 `FragStitch/runs/`。
+现役前代完整基线（`archive/fragment-stitch-v3-1211-20261212`）：全 14 长度达标，确立 `Geom_OK`/`Interface_OK`/`full_070` 物理门控（`0/14` 临界反例验证）与 `L6–9 balanced_roots` 负结论；其运行底座已完整迁入本仓 `runs/2026-12/`。
 
 更完整的跨实验决策链与对照口径见 [演进与历史结论总表](../../../doc/evolution_and_conclusions.md) 与 [架构与评价口径](../../../doc/architecture_and_metrics.md)。
 

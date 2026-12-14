@@ -18,11 +18,11 @@
         "A"
       ],
       "receptor_length": 479,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/5njc/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/5njc/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/5njc",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/5njc/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/5njc/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/5njc",
       "rfd4_8mer_count": 2100,
-      "native_direct_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_6mer/results/5njc",
+      "native_direct_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_6mer/results/5njc",
       "hotspots": [
         "A:182",
         "A:254",
@@ -83,11 +83,11 @@
         "A"
       ],
       "receptor_length": 299,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4leb/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4leb/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4leb",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4leb/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4leb/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4leb",
       "rfd4_8mer_count": 2000,
-      "native_direct_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_7mer/results/4leb",
+      "native_direct_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_7mer/results/4leb",
       "hotspots": [
         "A:20",
         "A:21",
@@ -146,11 +146,11 @@
         "A"
       ],
       "receptor_length": 332,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/2fgr/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/2fgr/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/2fgr",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/2fgr/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/2fgr/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/2fgr",
       "rfd4_8mer_count": 1100,
-      "native_direct_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/2fgr",
+      "native_direct_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/2fgr",
       "hotspots": [
         "A:2",
         "A:3",
@@ -191,11 +191,11 @@
         "A"
       ],
       "receptor_length": 180,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/5nqv/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/5nqv/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/5nqv",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/5nqv/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/5nqv/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/5nqv",
       "rfd4_8mer_count": 2100,
-      "native_direct_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_10mer/results/5nqv",
+      "native_direct_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_10mer/results/5nqv",
       "hotspots": [
         "A:68",
         "A:71",
@@ -256,11 +256,11 @@
         "A"
       ],
       "receptor_length": 118,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/6b27/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/6b27/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/6b27",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/6b27/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/6b27/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/6b27",
       "rfd4_8mer_count": 1300,
-      "native_direct_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_10mer/results/6b27",
+      "native_direct_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_10mer/results/6b27",
       "hotspots": [
         "A:8",
         "A:9",
@@ -305,9 +305,9 @@
         "A"
       ],
       "receptor_length": 127,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4z2o/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4z2o/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4z2o",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4z2o/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4z2o/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4z2o",
       "rfd4_8mer_count": 2200,
       "native_direct_dir": null,
       "hotspots": [
@@ -372,9 +372,9 @@
         "A"
       ],
       "receptor_length": 155,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4lzf/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4lzf/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4lzf",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4lzf/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4lzf/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4lzf",
       "rfd4_8mer_count": 1800,
       "native_direct_dir": null,
       "hotspots": [
@@ -431,9 +431,9 @@
         "A"
       ],
       "receptor_length": 173,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4oyk/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4oyk/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4oyk",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4oyk/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4oyk/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4oyk",
       "rfd4_8mer_count": 1700,
       "native_direct_dir": null,
       "hotspots": [
@@ -488,9 +488,9 @@
         "A"
       ],
       "receptor_length": 357,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/5v3r/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/5v3r/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/5v3r",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/5v3r/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/5v3r/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/5v3r",
       "rfd4_8mer_count": 1500,
       "native_direct_dir": null,
       "hotspots": [
@@ -541,9 +541,9 @@
         "A"
       ],
       "receptor_length": 233,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/3h1z/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/3h1z/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/3h1z",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/3h1z/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/3h1z/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/3h1z",
       "rfd4_8mer_count": 2300,
       "native_direct_dir": null,
       "hotspots": [
@@ -610,9 +610,9 @@
         "A"
       ],
       "receptor_length": 159,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4txr/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4txr/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4txr",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4txr/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4txr/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4txr",
       "rfd4_8mer_count": 2000,
       "native_direct_dir": null,
       "hotspots": [
@@ -673,9 +673,9 @@
         "A"
       ],
       "receptor_length": 137,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4xek/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/4xek/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4xek",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4xek/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/4xek/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/4xek",
       "rfd4_8mer_count": 1800,
       "native_direct_dir": null,
       "hotspots": [
@@ -732,9 +732,9 @@
         "A"
       ],
       "receptor_length": 109,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/1yfn/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/1yfn/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/1yfn",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/1yfn/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/1yfn/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/1yfn",
       "rfd4_8mer_count": 2400,
       "native_direct_dir": null,
       "hotspots": [
@@ -803,9 +803,9 @@
         "A"
       ],
       "receptor_length": 201,
-      "target_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/2nnu/receptor.cif",
-      "reference_file": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/shared/20261208_unified71_inputs/2nnu/reference.cif",
-      "rfd4_8mer_dir": "/home/junjiechen/work/AFscreening/runs/rfdscreening/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/2nnu",
+      "target_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/2nnu/receptor.cif",
+      "reference_file": "runs/bbscreening_benchmark/shared/20261208_unified71_inputs/2nnu/reference.cif",
+      "rfd4_8mer_dir": "runs/bbscreening_benchmark/rfd4/20261208_unified71_rfd4_8mer/results/2nnu",
       "rfd4_8mer_count": 2000,
       "native_direct_dir": null,
       "hotspots": [

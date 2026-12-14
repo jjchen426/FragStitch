@@ -5,7 +5,7 @@
 - **核心引擎版本**：`37707d833b5ea9b677366fb2610637050793580a`（标签 / 分支：`v3.2-stage1-frozen`；该提交对象已内置于本仓 `engine/`，重跑时经 `git archive` 导出至临时目录，不改动活跃 `engine/`）
 - **原脚本来源提交**：`AFscreening@84a4879aa6d0461c27bd4cf241e4da4bae346766`（原路径：`method_development/rfdscreening/fragment_stitch/experiments/20261205_hotspot_expansion_for_long_peptides/`）
 - **Python 环境**：`/home/junjiechen/miniforge3/envs/foundry/bin/python`
-- **原始数据处置**：只读底座数据正被旧仓共享软链或在跑作业 `PID 3986305` 引用，当前原位留存于 `AFscreening/runs/rfdscreening/fragment_stitch/experiments/20261205_hotspot_expansion_for_long_peptides/`，待在跑作业结束后于 Wave 2 整树迁入 `FragStitch/runs/`。
+- **原始数据处置**：有效原始数据已整树迁入本仓 `runs/2026-12/20261205_hotspot_expansion_for_long_peptides/`（Git 忽略），内部及 `runs/shared/` 软链已全部更新为本仓相对路径。
 
 ## 一、实验目的
 
@@ -13,7 +13,7 @@
 
 ## 二、核心结论
 
-正向证据与共享底座：扩热点使 3plu 候选由 0 升至 87、2cny 由 217 升至 855；其 `recovered_outer_8mer/` 被 `shared/fragments/` 软链引用（待 Wave 2 随共享资产一起迁入 `FragStitch/runs/`）。
+正向证据与共享底座：扩热点使 3plu 候选由 0 升至 87、2cny 由 217 升至 855；其 `recovered_outer_8mer/` 被本仓 `runs/shared/fragments/` 软链引用。
 
 更完整的跨实验决策链与对照口径见 [演进与历史结论总表](../../../doc/evolution_and_conclusions.md) 与 [架构与评价口径](../../../doc/architecture_and_metrics.md)。
 
